@@ -1,1010 +1,1192 @@
 {
- "generated_at": "2026-12-05T03:45:48+00:00",
- "asof": "2026-12-05",
- "universe_size": 12084,
- "scanned": 6764,
- "candidates": 2980,
- "flagged_options_flow": 0,
+ "generated_at": "2026-12-08T07:47:26+00:00",
+ "asof": "2026-12-08",
+ "universe_size": 12088,
+ "scanned": 6767,
+ "candidates": 1772,
+ "flagged_options_flow": 23,
  "disclaimer": "Statistical anomaly screen, not investment advice. Anomalies mark unusual behavior, not guaranteed appreciation. Do your own research.",
  "results": [
   {
-   "ticker": "S",
-   "name": "SentinelOne, Inc. Class A Common Stock",
+   "ticker": "MOD",
+   "name": "Modexus Solutions, Inc. Common Stock",
    "is_etf": false,
-   "close": 31.89,
-   "final_score": 0.895,
-   "composite": 0.895,
-   "options_bonus": 0.0,
+   "close": 189.06,
+   "final_score": 0.9009,
+   "composite": 0.7884,
+   "options_bonus": 0.1125,
    "signals": {
-    "volume": 0.848,
-    "momentum": 0.808,
-    "relative_strength": 0.994,
-    "ml_outlier": 0.998
-   },
-   "stats": {
-    "ret_1d": 0.1998,
-    "ret_5d": 0.261,
-    "ret_20d": 0.4888,
-    "gap_pct": 0.0989,
-    "dist_52w_high": 0.0,
-    "vol_z": 3.6771,
-    "dollar_vol_ratio": 5.6918,
-    "dollar_volume": 1337383660.4034
-   }
-  },
-  {
-   "ticker": "SI",
-   "name": "Shoulder Innovations, Inc. Common Stock",
-   "is_etf": false,
-   "close": 26.55,
-   "final_score": 0.8186,
-   "composite": 0.8186,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.866,
-    "momentum": 0.543,
-    "relative_strength": 0.989,
-    "ml_outlier": 0.991
-   },
-   "stats": {
-    "ret_1d": 0.0994,
-    "ret_5d": 0.2168,
-    "ret_20d": 0.3034,
-    "gap_pct": 0.0137,
-    "dist_52w_high": 0.0,
-    "vol_z": 3.4051,
-    "dollar_vol_ratio": 8.9882,
-    "dollar_volume": 20515184.4105
-   }
-  },
-  {
-   "ticker": "ATRC",
-   "name": "AtriCure, Inc. - Common Stock",
-   "is_etf": false,
-   "close": 66.02,
-   "final_score": 0.8154,
-   "composite": 0.8154,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.522,
-    "momentum": 0.882,
-    "relative_strength": 0.991,
-    "ml_outlier": 0.98
-   },
-   "stats": {
-    "ret_1d": 0.2389,
-    "ret_5d": 0.1945,
-    "ret_20d": 0.0773,
-    "gap_pct": 0.0507,
-    "dist_52w_high": 0.0,
-    "vol_z": 2.0211,
-    "dollar_vol_ratio": 3.3399,
-    "dollar_volume": 153905816.1743
-   }
-  },
-  {
-   "ticker": "SBIT",
-   "name": "ProShares UltraShort Bitcoin ETF",
-   "is_etf": true,
-   "close": 79.6,
-   "final_score": 0.7986,
-   "composite": 0.7986,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.608,
-    "momentum": 0.724,
+    "volume": 0.849,
+    "momentum": 0.447,
     "relative_strength": 0.998,
-    "ml_outlier": 0.998
-   },
-   "stats": {
-    "ret_1d": 0.146,
-    "ret_5d": 0.4224,
-    "ret_20d": 1.2185,
-    "gap_pct": 0.0289,
-    "dist_52w_high": 0.0,
-    "vol_z": 1.9983,
-    "dollar_vol_ratio": 6.1323,
-    "dollar_volume": 269278834.8381
-   }
-  },
-  {
-   "ticker": "DOCU",
-   "name": "DocuSign, Inc. - Common Stock",
-   "is_etf": false,
-   "close": 88.28,
-   "final_score": 0.7912,
-   "composite": 0.7912,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.838,
-    "momentum": 0.489,
-    "relative_strength": 0.978,
-    "ml_outlier": 0.987
-   },
-   "stats": {
-    "ret_1d": 0.1507,
-    "ret_5d": 0.0938,
-    "ret_20d": 0.1186,
-    "gap_pct": 0.143,
-    "dist_52w_high": 0.0,
-    "vol_z": 3.777,
-    "dollar_vol_ratio": 4.9991,
-    "dollar_volume": 893005155.6519
-   }
-  },
-  {
-   "ticker": "SWBI",
-   "name": "Smith & Wesson Brands, Inc. - Common Stock",
-   "is_etf": false,
-   "close": 16.49,
-   "final_score": 0.791,
-   "composite": 0.791,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.928,
-    "momentum": 0.438,
-    "relative_strength": 0.934,
-    "ml_outlier": 0.972
-   },
-   "stats": {
-    "ret_1d": 0.0037,
-    "ret_5d": 0.0942,
-    "ret_20d": 0.1499,
-    "gap_pct": 0.0578,
-    "dist_52w_high": 0.0,
-    "vol_z": 5.003,
-    "dollar_vol_ratio": 6.8203,
-    "dollar_volume": 54294973.2464
-   }
-  },
-  {
-   "ticker": "ALVO",
-   "name": "Alvotech - Ordinary Shares",
-   "is_etf": false,
-   "close": 4.21,
-   "final_score": 0.781,
-   "composite": 0.781,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.941,
-    "momentum": 0.347,
-    "relative_strength": 0.978,
-    "ml_outlier": 0.996
-   },
-   "stats": {
-    "ret_1d": 0.1926,
-    "ret_5d": 0.1409,
-    "ret_20d": -0.0747,
-    "gap_pct": 0.1955,
-    "dist_52w_high": -0.3154,
-    "vol_z": 4.5297,
-    "dollar_vol_ratio": 9.3634,
-    "dollar_volume": 43288904.3922
-   }
-  },
-  {
-   "ticker": "BYND",
-   "name": "Beyond Meat, Inc. - Common stock",
-   "is_etf": false,
-   "close": 7.95,
-   "final_score": 0.7787,
-   "composite": 0.7787,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.892,
-    "momentum": 0.373,
-    "relative_strength": 0.997,
-    "ml_outlier": 0.999
-   },
-   "stats": {
-    "ret_1d": 0.2231,
-    "ret_5d": 0.7208,
-    "ret_20d": 0.3119,
-    "gap_pct": 0.0169,
-    "dist_52w_high": -0.8022,
-    "vol_z": 3.9191,
-    "dollar_vol_ratio": 7.2763,
-    "dollar_volume": 53761873.7102
-   }
-  },
-  {
-   "ticker": "MOBI",
-   "name": "Mobia Medical, Inc. - Common Stock",
-   "is_etf": false,
-   "close": 18.18,
-   "final_score": 0.7636,
-   "composite": 0.7636,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.753,
-    "momentum": 0.467,
-    "relative_strength": 0.993,
-    "ml_outlier": 0.994
-   },
-   "stats": {
-    "ret_1d": 0.1147,
-    "ret_5d": 0.2625,
-    "ret_20d": 0.6117,
-    "gap_pct": 0.0166,
-    "dist_52w_high": 0.0,
-    "vol_z": 2.7088,
-    "dollar_vol_ratio": 7.0383,
-    "dollar_volume": 13985874.2348
-   }
-  },
-  {
-   "ticker": "OBIO",
-   "name": "Orchestra BioMed Holdings, Inc. - Ordinary Shares",
-   "is_etf": false,
-   "close": 8.89,
-   "final_score": 0.761,
-   "composite": 0.761,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.629,
-    "momentum": 0.581,
-    "relative_strength": 0.995,
-    "ml_outlier": 0.996
-   },
-   "stats": {
-    "ret_1d": 0.1239,
-    "ret_5d": 0.3308,
-    "ret_20d": 0.5819,
-    "gap_pct": 0.0,
-    "dist_52w_high": 0.0,
-    "vol_z": 2.1889,
-    "dollar_vol_ratio": 5.3816,
-    "dollar_volume": 11836146.4571
-   }
-  },
-  {
-   "ticker": "SGHT",
-   "name": "Sight Sciences, Inc. - Common Stock",
-   "is_etf": false,
-   "close": 12.88,
-   "final_score": 0.7604,
-   "composite": 0.7604,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.804,
-    "momentum": 0.438,
-    "relative_strength": 0.978,
-    "ml_outlier": 0.962
-   },
-   "stats": {
-    "ret_1d": 0.0412,
-    "ret_5d": 0.1328,
-    "ret_20d": 0.3197,
-    "gap_pct": 0.004,
-    "dist_52w_high": 0.0,
-    "vol_z": 3.1507,
-    "dollar_vol_ratio": 6.195,
-    "dollar_volume": 18972240.1686
-   }
-  },
-  {
-   "ticker": "TPYP",
-   "name": "Tortoise North American Pipeline ETF",
-   "is_etf": true,
-   "close": 43.54,
-   "final_score": 0.7532,
-   "composite": 0.7532,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.969,
-    "momentum": 0.345,
-    "relative_strength": 0.845,
-    "ml_outlier": 0.949
-   },
-   "stats": {
-    "ret_1d": 0.0023,
-    "ret_5d": 0.0409,
-    "ret_20d": 0.0682,
-    "gap_pct": 0.0012,
-    "dist_52w_high": -0.0136,
-    "vol_z": 5.7818,
-    "dollar_vol_ratio": 10.396,
-    "dollar_volume": 14594608.3069
-   }
-  },
-  {
-   "ticker": "WNTR",
-   "name": "YieldMax MSTR Short Option Income Strategy ETF",
-   "is_etf": true,
-   "close": 24.55,
-   "final_score": 0.7386,
-   "composite": 0.7386,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.663,
-    "momentum": 0.485,
-    "relative_strength": 0.991,
-    "ml_outlier": 0.98
-   },
-   "stats": {
-    "ret_1d": 0.0628,
-    "ret_5d": 0.158,
-    "ret_20d": 0.6004,
-    "gap_pct": -0.0013,
-    "dist_52w_high": 0.0,
-    "vol_z": 2.2261,
-    "dollar_vol_ratio": 6.7988,
-    "dollar_volume": 13394479.5837
-   }
-  },
-  {
-   "ticker": "PSNY",
-   "name": "Polestar Automotive Holding UK Limited - Class A ADS",
-   "is_etf": false,
-   "close": 2.83,
-   "final_score": 0.7383,
-   "composite": 0.7383,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.834,
-    "momentum": 0.312,
-    "relative_strength": 0.98,
-    "ml_outlier": 0.992
-   },
-   "stats": {
-    "ret_1d": 0.2864,
-    "ret_5d": 0.1694,
-    "ret_20d": -0.3047,
-    "gap_pct": 0.0182,
-    "dist_52w_high": -0.8784,
-    "vol_z": 3.719,
-    "dollar_vol_ratio": 5.0154,
-    "dollar_volume": 6786339.817
-   }
-  },
-  {
-   "ticker": "CHPT",
-   "name": "ChargePoint Holdings, Inc. Common Stock",
-   "is_etf": false,
-   "close": 9.4,
-   "final_score": 0.737,
-   "composite": 0.737,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.966,
-    "momentum": 0.23,
-    "relative_strength": 0.903,
-    "ml_outlier": 0.988
-   },
-   "stats": {
-    "ret_1d": 0.1137,
-    "ret_5d": 0.0491,
-    "ret_20d": -0.1423,
-    "gap_pct": 0.2962,
-    "dist_52w_high": -0.2486,
-    "vol_z": 5.5187,
-    "dollar_vol_ratio": 10.193,
-    "dollar_volume": 87822316.436
-   }
-  },
-  {
-   "ticker": "ANVS",
-   "name": "Annovis Bio, Inc. Common Stock",
-   "is_etf": false,
-   "close": 1.61,
-   "final_score": 0.7351,
-   "composite": 0.7351,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.64,
-    "momentum": 0.478,
-    "relative_strength": 0.999,
     "ml_outlier": 1.0
    },
    "stats": {
-    "ret_1d": 0.1838,
-    "ret_5d": 0.809,
-    "ret_20d": 1.403,
-    "gap_pct": 0.0441,
-    "dist_52w_high": -0.6843,
-    "vol_z": 1.9637,
-    "dollar_vol_ratio": 9.6305,
-    "dollar_volume": 10765748.0957
-   }
-  },
-  {
-   "ticker": "BV",
-   "name": "BrightView Holdings, Inc. Common Stock",
-   "is_etf": false,
-   "close": 10.26,
-   "final_score": 0.7321,
-   "composite": 0.7321,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.732,
-    "momentum": 0.427,
-    "relative_strength": 0.941,
-    "ml_outlier": 0.98
+    "ret_1d": 0.3259,
+    "ret_5d": 0.3206,
+    "ret_20d": 0.9569,
+    "gap_pct": 0.457,
+    "dist_52w_high": -0.3839,
+    "vol_z": 3.3513,
+    "dollar_vol_ratio": 7.6936,
+    "dollar_volume": 1804804548.6938
    },
-   "stats": {
-    "ret_1d": 0.095,
-    "ret_5d": 0.1413,
-    "ret_20d": -0.129,
-    "gap_pct": 0.0363,
-    "dist_52w_high": -0.3091,
-    "vol_z": 3.1973,
-    "dollar_vol_ratio": 3.6434,
-    "dollar_volume": 39922686.8906
-   }
-  },
-  {
-   "ticker": "SAIC",
-   "name": "Science Applications International Corporation - Common Stock",
-   "is_etf": false,
-   "close": 169.67,
-   "final_score": 0.7301,
-   "composite": 0.7301,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.786,
-    "momentum": 0.398,
-    "relative_strength": 0.946,
-    "ml_outlier": 0.93
-   },
-   "stats": {
-    "ret_1d": 0.0029,
-    "ret_5d": 0.122,
-    "ret_20d": 0.1553,
-    "gap_pct": 0.0074,
-    "dist_52w_high": 0.0,
-    "vol_z": 3.563,
-    "dollar_vol_ratio": 3.9867,
-    "dollar_volume": 228613355.5328
-   }
-  },
-  {
-   "ticker": "SILC",
-   "name": "Silicom Ltd - Ordinary Shares",
-   "is_etf": false,
-   "close": 40.97,
-   "final_score": 0.7278,
-   "composite": 0.7278,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.819,
-    "momentum": 0.279,
-    "relative_strength": 0.996,
-    "ml_outlier": 0.996
-   },
-   "stats": {
-    "ret_1d": 0.0782,
-    "ret_5d": 0.5679,
-    "ret_20d": 0.5519,
-    "gap_pct": -0.0076,
-    "dist_52w_high": -0.3354,
-    "vol_z": 3.4544,
-    "dollar_vol_ratio": 5.3349,
-    "dollar_volume": 36979523.1018
-   }
-  },
-  {
-   "ticker": "BITI",
-   "name": "ProShares Short Bitcoin ETF",
-   "is_etf": true,
-   "close": 56.68,
-   "final_score": 0.722,
-   "composite": 0.722,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.576,
-    "momentum": 0.517,
-    "relative_strength": 0.99,
-    "ml_outlier": 0.979
-   },
-   "stats": {
-    "ret_1d": 0.0719,
-    "ret_5d": 0.1716,
-    "ret_20d": 0.476,
-    "gap_pct": 0.0148,
-    "dist_52w_high": 0.0,
-    "vol_z": 2.0997,
-    "dollar_vol_ratio": 4.2443,
-    "dollar_volume": 103611040.5579
-   }
-  },
-  {
-   "ticker": "CARL",
-   "name": "Carlsmed, Inc. - Common Stock",
-   "is_etf": false,
-   "close": 25.7,
-   "final_score": 0.7085,
-   "composite": 0.7085,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.532,
-    "momentum": 0.507,
-    "relative_strength": 0.994,
-    "ml_outlier": 0.99
-   },
-   "stats": {
-    "ret_1d": 0.074,
-    "ret_5d": 0.2934,
-    "ret_20d": 0.6775,
-    "gap_pct": -0.0142,
-    "dist_52w_high": 0.0,
-    "vol_z": 1.6113,
-    "dollar_vol_ratio": 6.0371,
-    "dollar_volume": 8807390.2615
-   }
-  },
-  {
-   "ticker": "HAKY",
-   "name": "Amplify HACK Cybersecurity Covered Call ETF",
-   "is_etf": true,
-   "close": 34.69,
-   "final_score": 0.7058,
-   "composite": 0.7058,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.629,
-    "momentum": 0.455,
-    "relative_strength": 0.968,
-    "ml_outlier": 0.935
-   },
-   "stats": {
-    "ret_1d": 0.014,
-    "ret_5d": 0.1459,
-    "ret_20d": 0.2514,
-    "gap_pct": 0.0023,
-    "dist_52w_high": 0.0,
-    "vol_z": 2.3188,
-    "dollar_vol_ratio": 4.5383,
-    "dollar_volume": 2462989.9025
+   "options_flow": {
+    "call_volume": 34451.0,
+    "put_volume": 12946.0,
+    "call_vol_oi_ratio": 22.27,
+    "call_put_ratio": 2.661,
+    "otm_call_share": 0.904
    }
   },
   {
    "ticker": "BAH",
    "name": "Booz Allen Hamilton Holding Corporation Common Stock",
    "is_etf": false,
-   "close": 102.49,
-   "final_score": 0.705,
-   "composite": 0.705,
-   "options_bonus": 0.0,
+   "close": 105.71,
+   "final_score": 0.884,
+   "composite": 0.7565,
+   "options_bonus": 0.1275,
    "signals": {
-    "volume": 0.594,
-    "momentum": 0.482,
-    "relative_strength": 0.967,
-    "ml_outlier": 0.944
+    "volume": 0.722,
+    "momentum": 0.486,
+    "relative_strength": 0.988,
+    "ml_outlier": 0.983
    },
    "stats": {
-    "ret_1d": 0.0452,
-    "ret_5d": 0.1535,
-    "ret_20d": 0.1553,
-    "gap_pct": 0.0096,
+    "ret_1d": 0.0314,
+    "ret_5d": 0.2107,
+    "ret_20d": 0.247,
+    "gap_pct": 0.0228,
     "dist_52w_high": 0.0,
-    "vol_z": 2.4424,
-    "dollar_vol_ratio": 3.1809,
-    "dollar_volume": 440092050.827
+    "vol_z": 2.9481,
+    "dollar_vol_ratio": 4.1828,
+    "dollar_volume": 578698818.988
+   },
+   "options_flow": {
+    "call_volume": 1765.0,
+    "put_volume": 377.0,
+    "call_vol_oi_ratio": 126.071,
+    "call_put_ratio": 4.682,
+    "otm_call_share": 0.29
    }
   },
   {
-   "ticker": "JAGX",
-   "name": "Jaguar Health, Inc. - Common Stock",
+   "ticker": "LAES",
+   "name": "SEALSQ Corp - Ordinary Shares",
    "is_etf": false,
-   "close": 8.48,
-   "final_score": 0.6931,
-   "composite": 0.6931,
-   "options_bonus": 0.0,
+   "close": 3.72,
+   "final_score": 0.8697,
+   "composite": 0.7197,
+   "options_bonus": 0.15,
    "signals": {
-    "volume": 0.882,
-    "momentum": 0.104,
-    "relative_strength": 0.99,
+    "volume": 0.799,
+    "momentum": 0.268,
+    "relative_strength": 0.999,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.1039,
+    "ret_5d": 1.1379,
+    "ret_20d": 1.8182,
+    "gap_pct": 0.0727,
+    "dist_52w_high": -0.2819,
+    "vol_z": 2.6781,
+    "dollar_vol_ratio": 32.2178,
+    "dollar_volume": 247745677.9054
+   },
+   "options_flow": {
+    "call_volume": 44378.0,
+    "put_volume": 9698.0,
+    "call_vol_oi_ratio": 44378000000000.0,
+    "call_put_ratio": 4.576,
+    "otm_call_share": 0.782
+   }
+  },
+  {
+   "ticker": "OCS",
+   "name": "Oculis Holding AG - Ordinary shares",
+   "is_etf": false,
+   "close": 8.98,
+   "final_score": 0.8344,
+   "composite": 0.6844,
+   "options_bonus": 0.15,
+   "signals": {
+    "volume": 0.996,
+    "momentum": 0.0,
+    "relative_strength": 0.951,
+    "ml_outlier": 0.978
+   },
+   "stats": {
+    "ret_1d": -0.0066,
+    "ret_5d": 0.0478,
+    "ret_20d": 0.1989,
+    "gap_pct": -0.0044,
+    "dist_52w_high": -0.725,
+    "vol_z": 7.8115,
+    "dollar_vol_ratio": 24.2349,
+    "dollar_volume": 57136145.0874
+   },
+   "options_flow": {
+    "call_volume": 117.0,
+    "put_volume": 26.0,
+    "call_vol_oi_ratio": 19.5,
+    "call_put_ratio": 4.5,
+    "otm_call_share": 0.906
+   }
+  },
+  {
+   "ticker": "XTND",
+   "name": "Xtend AI Robotics, Inc. Common Stock",
+   "is_etf": false,
+   "close": 2.45,
+   "final_score": 0.8265,
+   "composite": 0.699,
+   "options_bonus": 0.1275,
+   "signals": {
+    "volume": 0.599,
+    "momentum": 0.398,
+    "relative_strength": 0.999,
+    "ml_outlier": 1.0
+   },
+   "stats": {
+    "ret_1d": 0.3315,
+    "ret_5d": 0.5217,
+    "ret_20d": 1.45,
+    "gap_pct": -0.0054,
+    "dist_52w_high": -0.6042,
+    "vol_z": 2.0185,
+    "dollar_vol_ratio": 5.543,
+    "dollar_volume": 16876335.3285
+   },
+   "options_flow": {
+    "call_volume": 7907.0,
+    "put_volume": 1029.0,
+    "call_vol_oi_ratio": 17.455,
+    "call_put_ratio": 7.684,
+    "otm_call_share": 0.16
+   }
+  },
+  {
+   "ticker": "ANVS",
+   "name": "Annovis Bio, Inc. Common Stock",
+   "is_etf": false,
+   "close": 1.85,
+   "final_score": 0.8248,
+   "composite": 0.6973,
+   "options_bonus": 0.1275,
+   "signals": {
+    "volume": 0.679,
+    "momentum": 0.313,
+    "relative_strength": 0.999,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.1491,
+    "ret_5d": 0.9271,
+    "ret_20d": 1.2024,
+    "gap_pct": -0.0248,
+    "dist_52w_high": -0.6373,
+    "vol_z": 2.0929,
+    "dollar_vol_ratio": 13.4148,
+    "dollar_volume": 14996100.1933
+   },
+   "options_flow": {
+    "call_volume": 1122.0,
+    "put_volume": 24.0,
+    "call_vol_oi_ratio": 1122000000000.0,
+    "call_put_ratio": 46.75,
+    "otm_call_share": 0.313
+   }
+  },
+  {
+   "ticker": "S",
+   "name": "SentinelOne, Inc. Class A Common Stock",
+   "is_etf": false,
+   "close": 32.22,
+   "final_score": 0.8226,
+   "composite": 0.7326,
+   "options_bonus": 0.09,
+   "signals": {
+    "volume": 0.689,
+    "momentum": 0.434,
+    "relative_strength": 0.992,
+    "ml_outlier": 0.985
+   },
+   "stats": {
+    "ret_1d": 0.0103,
+    "ret_5d": 0.2445,
+    "ret_20d": 0.48,
+    "gap_pct": 0.0034,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.6806,
+    "dollar_vol_ratio": 4.4229,
+    "dollar_volume": 1047214479.6753
+   },
+   "options_flow": {
+    "call_volume": 5328.0,
+    "put_volume": 4431.0,
+    "call_vol_oi_ratio": 49.333,
+    "call_put_ratio": 1.202,
+    "otm_call_share": 0.18
+   }
+  },
+  {
+   "ticker": "MMSI",
+   "name": "Merit Medical Systems, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 91.09,
+   "final_score": 0.8159,
+   "composite": 0.7034,
+   "options_bonus": 0.1125,
+   "signals": {
+    "volume": 0.722,
+    "momentum": 0.324,
+    "relative_strength": 0.975,
+    "ml_outlier": 0.972
+   },
+   "stats": {
+    "ret_1d": 0.1004,
+    "ret_5d": 0.0666,
+    "ret_20d": 0.0443,
+    "gap_pct": 0.0,
+    "dist_52w_high": -0.033,
+    "vol_z": 3.1601,
+    "dollar_vol_ratio": 3.5242,
+    "dollar_volume": 170666217.1387
+   },
+   "options_flow": {
+    "call_volume": 2076.0,
+    "put_volume": 1124.0,
+    "call_vol_oi_ratio": 36.421,
+    "call_put_ratio": 1.847,
+    "otm_call_share": 0.762
+   }
+  },
+  {
+   "ticker": "SBIT",
+   "name": "ProShares UltraShort Bitcoin ETF",
+   "is_etf": true,
+   "close": 82.83,
+   "final_score": 0.8068,
+   "composite": 0.6793,
+   "options_bonus": 0.1275,
+   "signals": {
+    "volume": 0.432,
+    "momentum": 0.502,
+    "relative_strength": 0.998,
     "ml_outlier": 0.998
    },
    "stats": {
-    "ret_1d": 0.6152,
-    "ret_5d": -0.3078,
-    "ret_20d": -0.1666,
-    "gap_pct": -0.0248,
-    "dist_52w_high": -0.9996,
-    "vol_z": 3.2563,
-    "dollar_vol_ratio": 123.2691,
-    "dollar_volume": 86511259.33
-   }
-  },
-  {
-   "ticker": "CAN",
-   "name": "Canaan Inc. - American Depositary Shares",
-   "is_etf": false,
-   "close": 2.54,
-   "final_score": 0.6895,
-   "composite": 0.6895,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.116,
-    "momentum": 0.849,
-    "relative_strength": 1.0,
-    "ml_outlier": 1.0
-   },
-   "stats": {
-    "ret_1d": 18.3893,
-    "ret_5d": 19.6504,
-    "ret_20d": 11.6368,
-    "gap_pct": 18.4656,
+    "ret_1d": 0.0406,
+    "ret_5d": 0.4006,
+    "ret_20d": 1.2919,
+    "gap_pct": 0.093,
     "dist_52w_high": 0.0,
-    "vol_z": -3.2231,
-    "dollar_vol_ratio": 1.9946,
-    "dollar_volume": 3637533.9454
+    "vol_z": 1.2685,
+    "dollar_vol_ratio": 4.4994,
+    "dollar_volume": 203430484.4971
+   },
+   "options_flow": {
+    "call_volume": 1188.0,
+    "put_volume": 243.0,
+    "call_vol_oi_ratio": 1188.0,
+    "call_put_ratio": 4.889,
+    "otm_call_share": 0.413
    }
   },
   {
-   "ticker": "SPWR",
-   "name": "SunPower Inc. - Common Stock",
+   "ticker": "MGNI",
+   "name": "Magnite, Inc. - Common Stock",
    "is_etf": false,
-   "close": 3.6,
-   "final_score": 0.6809,
-   "composite": 0.6809,
-   "options_bonus": 0.0,
+   "close": 30.25,
+   "final_score": 0.7845,
+   "composite": 0.657,
+   "options_bonus": 0.1275,
    "signals": {
-    "volume": 0.571,
-    "momentum": 0.366,
-    "relative_strength": 1.0,
-    "ml_outlier": 1.0
+    "volume": 0.603,
+    "momentum": 0.312,
+    "relative_strength": 0.97,
+    "ml_outlier": 0.941
    },
    "stats": {
-    "ret_1d": 0.5517,
-    "ret_5d": 0.9149,
-    "ret_20d": 13.6939,
-    "gap_pct": 0.0086,
-    "dist_52w_high": -0.1408,
-    "vol_z": 1.455,
-    "dollar_vol_ratio": 35.1042,
-    "dollar_volume": 25685639.3196
+    "ret_1d": 0.0482,
+    "ret_5d": 0.0936,
+    "ret_20d": 0.1044,
+    "gap_pct": 0.0236,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.3923,
+    "dollar_vol_ratio": 3.5587,
+    "dollar_volume": 185825750.0
+   },
+   "options_flow": {
+    "call_volume": 3868.0,
+    "put_volume": 1032.0,
+    "call_vol_oi_ratio": 42.043,
+    "call_put_ratio": 3.748,
+    "otm_call_share": 0.52
+   }
+  },
+  {
+   "ticker": "TSDD",
+   "name": "GraniteShares 2x Short TSLA Daily ETF",
+   "is_etf": true,
+   "close": 6.18,
+   "final_score": 0.7811,
+   "composite": 0.6536,
+   "options_bonus": 0.1275,
+   "signals": {
+    "volume": 0.515,
+    "momentum": 0.339,
+    "relative_strength": 0.989,
+    "ml_outlier": 0.997
+   },
+   "stats": {
+    "ret_1d": 0.207,
+    "ret_5d": 0.2165,
+    "ret_20d": -0.1626,
+    "gap_pct": 0.1934,
+    "dist_52w_high": -0.5048,
+    "vol_z": 2.306,
+    "dollar_vol_ratio": 2.2608,
+    "dollar_volume": 109890284.9476
+   },
+   "options_flow": {
+    "call_volume": 415.0,
+    "put_volume": 15.0,
+    "call_vol_oi_ratio": 4.716,
+    "call_put_ratio": 27.667,
+    "otm_call_share": 0.552
+   }
+  },
+  {
+   "ticker": "CRTO",
+   "name": "Criteo S.A. - Ordinary Shares",
+   "is_etf": false,
+   "close": 22.36,
+   "final_score": 0.7776,
+   "composite": 0.6876,
+   "options_bonus": 0.09,
+   "signals": {
+    "volume": 0.689,
+    "momentum": 0.277,
+    "relative_strength": 0.994,
+    "ml_outlier": 0.996
+   },
+   "stats": {
+    "ret_1d": 0.1242,
+    "ret_5d": 0.1664,
+    "ret_20d": 0.4501,
+    "gap_pct": 0.0131,
+    "dist_52w_high": -0.0395,
+    "vol_z": 2.255,
+    "dollar_vol_ratio": 8.5652,
+    "dollar_volume": 44290689.209
+   },
+   "options_flow": {
+    "call_volume": 801.0,
+    "put_volume": 3257.0,
+    "call_vol_oi_ratio": 2.13,
+    "call_put_ratio": 0.246,
+    "otm_call_share": 0.413
+   }
+  },
+  {
+   "ticker": "BHFAP",
+   "name": "Brighthouse Financial, Inc. - Depositary Shares 6.6% Non-Cumulative Preferred Stock, Series A",
+   "is_etf": false,
+   "close": 12.99,
+   "final_score": 0.7641,
+   "composite": 0.7641,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.697,
+    "momentum": 0.532,
+    "relative_strength": 0.984,
+    "ml_outlier": 0.993
+   },
+   "stats": {
+    "ret_1d": 0.0962,
+    "ret_5d": 0.1692,
+    "ret_20d": 0.0467,
+    "gap_pct": 0.0557,
+    "dist_52w_high": -0.18,
+    "vol_z": 2.6241,
+    "dollar_vol_ratio": 4.9751,
+    "dollar_volume": 2501873.9559
+   }
+  },
+  {
+   "ticker": "BHFAO",
+   "name": "Brighthouse Financial, Inc. - Depositary Shares, each representing a 1/1,000th interest in a share of 6.750% Non-Cumulative Preferred Stock, Series B",
+   "is_etf": false,
+   "close": 13.19,
+   "final_score": 0.7546,
+   "composite": 0.7546,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.668,
+    "momentum": 0.532,
+    "relative_strength": 0.983,
+    "ml_outlier": 0.989
+   },
+   "stats": {
+    "ret_1d": 0.0973,
+    "ret_5d": 0.1662,
+    "ret_20d": 0.0345,
+    "gap_pct": 0.0424,
+    "dist_52w_high": -0.1925,
+    "vol_z": 2.603,
+    "dollar_vol_ratio": 4.208,
+    "dollar_volume": 2622171.9166
+   }
+  },
+  {
+   "ticker": "SILC",
+   "name": "Silicom Ltd - Ordinary Shares",
+   "is_etf": false,
+   "close": 45.36,
+   "final_score": 0.7495,
+   "composite": 0.7495,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.871,
+    "momentum": 0.297,
+    "relative_strength": 0.997,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.1072,
+    "ret_5d": 0.4323,
+    "ret_20d": 0.6471,
+    "gap_pct": 0.0661,
+    "dist_52w_high": -0.2642,
+    "vol_z": 3.596,
+    "dollar_vol_ratio": 7.572,
+    "dollar_volume": 52486056.7062
+   }
+  },
+  {
+   "ticker": "TSLQ",
+   "name": "Tradr 2X Short TSLA Daily ETF",
+   "is_etf": true,
+   "close": 14.85,
+   "final_score": 0.746,
+   "composite": 0.6335,
+   "options_bonus": 0.1125,
+   "signals": {
+    "volume": 0.448,
+    "momentum": 0.339,
+    "relative_strength": 0.989,
+    "ml_outlier": 0.997
+   },
+   "stats": {
+    "ret_1d": 0.2073,
+    "ret_5d": 0.2192,
+    "ret_20d": -0.1605,
+    "gap_pct": 0.1943,
+    "dist_52w_high": -0.4986,
+    "vol_z": 2.031,
+    "dollar_vol_ratio": 2.0356,
+    "dollar_volume": 188915764.8529
+   },
+   "options_flow": {
+    "call_volume": 1961.0,
+    "put_volume": 1149.0,
+    "call_vol_oi_ratio": 9.756,
+    "call_put_ratio": 1.707,
+    "otm_call_share": 0.662
+   }
+  },
+  {
+   "ticker": "USNA",
+   "name": "USANA Health Sciences, Inc. Common Stock",
+   "is_etf": false,
+   "close": 15.15,
+   "final_score": 0.7374,
+   "composite": 0.7374,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.815,
+    "momentum": 0.325,
+    "relative_strength": 0.988,
+    "ml_outlier": 0.99
+   },
+   "stats": {
+    "ret_1d": 0.1058,
+    "ret_5d": 0.1663,
+    "ret_20d": 0.1115,
+    "gap_pct": 0.0095,
+    "dist_52w_high": -0.3481,
+    "vol_z": 3.9479,
+    "dollar_vol_ratio": 3.9856,
+    "dollar_volume": 9526319.7601
+   },
+   "options_flow": {
+    "call_volume": 372.0,
+    "put_volume": 696.0,
+    "call_vol_oi_ratio": 0.607,
+    "call_put_ratio": 0.534,
+    "otm_call_share": 0.056
+   }
+  },
+  {
+   "ticker": "QNC",
+   "name": "Quantum eMotion Corp. Common Shares",
+   "is_etf": false,
+   "close": 1.64,
+   "final_score": 0.7321,
+   "composite": 0.6196,
+   "options_bonus": 0.1125,
+   "signals": {
+    "volume": 0.562,
+    "momentum": 0.174,
+    "relative_strength": 0.997,
+    "ml_outlier": 0.997
+   },
+   "stats": {
+    "ret_1d": 0.038,
+    "ret_5d": 0.5327,
+    "ret_20d": 0.907,
+    "gap_pct": 0.038,
+    "dist_52w_high": -0.5673,
+    "vol_z": 1.7468,
+    "dollar_vol_ratio": 6.2837,
+    "dollar_volume": 5573375.9514
+   },
+   "options_flow": {
+    "call_volume": 359.0,
+    "put_volume": 458.0,
+    "call_vol_oi_ratio": 44.875,
+    "call_put_ratio": 0.784,
+    "otm_call_share": 0.981
+   }
+  },
+  {
+   "ticker": "SKRE",
+   "name": "Tuttle Capital Daily 2X Inverse Regional Banks ETF",
+   "is_etf": true,
+   "close": 7.92,
+   "final_score": 0.7266,
+   "composite": 0.5991,
+   "options_bonus": 0.1275,
+   "signals": {
+    "volume": 0.459,
+    "momentum": 0.248,
+    "relative_strength": 0.981,
+    "ml_outlier": 0.955
+   },
+   "stats": {
+    "ret_1d": 0.0366,
+    "ret_5d": 0.1155,
+    "ret_20d": 0.2064,
+    "gap_pct": -0.0026,
+    "dist_52w_high": -0.2298,
+    "vol_z": 1.317,
+    "dollar_vol_ratio": 5.1049,
+    "dollar_volume": 2526480.0243
+   },
+   "options_flow": {
+    "call_volume": 126.0,
+    "put_volume": 5.0,
+    "call_vol_oi_ratio": 42.0,
+    "call_put_ratio": 25.2,
+    "otm_call_share": 0.04
+   }
+  },
+  {
+   "ticker": "KNOP",
+   "name": "KNOT Offshore Partners LP Common Units representing Limited Partner Interests",
+   "is_etf": false,
+   "close": 10.02,
+   "final_score": 0.7235,
+   "composite": 0.596,
+   "options_bonus": 0.1275,
+   "signals": {
+    "volume": 0.491,
+    "momentum": 0.208,
+    "relative_strength": 0.98,
+    "ml_outlier": 0.952
+   },
+   "stats": {
+    "ret_1d": 0.0581,
+    "ret_5d": 0.1023,
+    "ret_20d": 0.1692,
+    "gap_pct": 0.037,
+    "dist_52w_high": -0.1232,
+    "vol_z": 1.6174,
+    "dollar_vol_ratio": 4.443,
+    "dollar_volume": 2434860.1112
+   },
+   "options_flow": {
+    "call_volume": 183.0,
+    "put_volume": 40.0,
+    "call_vol_oi_ratio": 183000000000.0,
+    "call_put_ratio": 4.575,
+    "otm_call_share": 0.574
    }
   },
   {
    "ticker": "BTCZ",
    "name": "T-Rex 2X Inverse Bitcoin Daily Target ETF",
    "is_etf": true,
-   "close": 7.63,
-   "final_score": 0.6771,
-   "composite": 0.6771,
-   "options_bonus": 0.0,
+   "close": 7.93,
+   "final_score": 0.7234,
+   "composite": 0.5959,
+   "options_bonus": 0.1275,
    "signals": {
-    "volume": 0.206,
-    "momentum": 0.722,
-    "relative_strength": 0.997,
+    "volume": 0.156,
+    "momentum": 0.501,
+    "relative_strength": 0.998,
     "ml_outlier": 0.997
    },
    "stats": {
-    "ret_1d": 0.1439,
-    "ret_5d": 0.4209,
-    "ret_20d": 1.2052,
-    "gap_pct": 0.0285,
+    "ret_1d": 0.0393,
+    "ret_5d": 0.4023,
+    "ret_20d": 1.2787,
+    "gap_pct": 0.0931,
     "dist_52w_high": 0.0,
-    "vol_z": 0.286,
-    "dollar_vol_ratio": 2.2722,
-    "dollar_volume": 169389817.5406
+    "vol_z": -0.2299,
+    "dollar_vol_ratio": 1.9847,
+    "dollar_volume": 149189465.7705
+   },
+   "options_flow": {
+    "call_volume": 388.0,
+    "put_volume": 119.0,
+    "call_vol_oi_ratio": 194.0,
+    "call_put_ratio": 3.261,
+    "otm_call_share": 0.469
    }
   },
   {
-   "ticker": "JMIA",
-   "name": "Jumia Technologies AG American Depositary Shares, each representing two Ordinary Shares",
+   "ticker": "ATEN",
+   "name": "A10 Networks, Inc. Common Stock",
    "is_etf": false,
-   "close": 4.32,
-   "final_score": 0.6762,
-   "composite": 0.6762,
-   "options_bonus": 0.0,
+   "close": 36.66,
+   "final_score": 0.7194,
+   "composite": 0.6069,
+   "options_bonus": 0.1125,
    "signals": {
-    "volume": 0.519,
-    "momentum": 0.417,
-    "relative_strength": 0.989,
-    "ml_outlier": 0.988
+    "volume": 0.666,
+    "momentum": 0.047,
+    "relative_strength": 0.99,
+    "ml_outlier": 0.975
    },
    "stats": {
-    "ret_1d": 0.1934,
-    "ret_5d": 0.3671,
-    "ret_20d": -0.1546,
-    "gap_pct": 0.0221,
-    "dist_52w_high": -0.7041,
-    "vol_z": 1.9891,
-    "dollar_vol_ratio": 3.4125,
-    "dollar_volume": 32049649.2735
+    "ret_1d": 0.0412,
+    "ret_5d": 0.0993,
+    "ret_20d": 0.4837,
+    "gap_pct": 0.0446,
+    "dist_52w_high": -0.0339,
+    "vol_z": 2.5767,
+    "dollar_vol_ratio": 4.2532,
+    "dollar_volume": 125648483.477
+   },
+   "options_flow": {
+    "call_volume": 664.0,
+    "put_volume": 1018.0,
+    "call_vol_oi_ratio": 19.529,
+    "call_put_ratio": 0.652,
+    "otm_call_share": 0.782
    }
   },
   {
-   "ticker": "FIAT",
-   "name": "YieldMax Short COIN Option Income Strategy ETF",
-   "is_etf": true,
-   "close": 22.39,
-   "final_score": 0.6753,
-   "composite": 0.6753,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.501,
-    "momentum": 0.474,
-    "relative_strength": 0.973,
-    "ml_outlier": 0.941
-   },
-   "stats": {
-    "ret_1d": 0.0507,
-    "ret_5d": 0.1002,
-    "ret_20d": 0.2925,
-    "gap_pct": 0.0145,
-    "dist_52w_high": 0.0,
-    "vol_z": 1.5877,
-    "dollar_vol_ratio": 4.9264,
-    "dollar_volume": 4625773.8739
-   }
-  },
-  {
-   "ticker": "ONEY",
-   "name": "State Street SPDR Russell 1000 Yield Focus ETF",
-   "is_etf": true,
-   "close": 136.474,
-   "final_score": 0.6753,
-   "composite": 0.6753,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.927,
-    "momentum": 0.283,
-    "relative_strength": 0.627,
-    "ml_outlier": 0.935
-   },
-   "stats": {
-    "ret_1d": 0.007,
-    "ret_5d": -0.0029,
-    "ret_20d": 0.0001,
-    "gap_pct": 0.0058,
-    "dist_52w_high": -0.011,
-    "vol_z": 3.8773,
-    "dollar_vol_ratio": 14.4984,
-    "dollar_volume": 17141134.2773
-   }
-  },
-  {
-   "ticker": "GSST",
-   "name": "Goldman Sachs Ultra Short Bond ETF",
-   "is_etf": true,
-   "close": 50.32,
-   "final_score": 0.6745,
-   "composite": 0.6745,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.925,
-    "momentum": 0.325,
-    "relative_strength": 0.551,
-    "ml_outlier": 0.945
-   },
-   "stats": {
-    "ret_1d": 0.0012,
-    "ret_5d": -0.0032,
-    "ret_20d": -0.0007,
-    "gap_pct": 0.0006,
-    "dist_52w_high": -0.0032,
-    "vol_z": 4.5219,
-    "dollar_vol_ratio": 7.6382,
-    "dollar_volume": 88694031.4621
-   }
-  },
-  {
-   "ticker": "ETON",
-   "name": "Eton Pharmaceuticals, Inc. - Common Stock",
+   "ticker": "SM",
+   "name": "SM Energy Company Common Stock",
    "is_etf": false,
-   "close": 72.16,
-   "final_score": 0.6722,
-   "composite": 0.6722,
-   "options_bonus": 0.0,
+   "close": 31.74,
+   "final_score": 0.7171,
+   "composite": 0.6046,
+   "options_bonus": 0.1125,
    "signals": {
-    "volume": 0.61,
-    "momentum": 0.326,
-    "relative_strength": 0.987,
-    "ml_outlier": 0.969
+    "volume": 0.528,
+    "momentum": 0.207,
+    "relative_strength": 0.968,
+    "ml_outlier": 0.952
    },
    "stats": {
-    "ret_1d": 0.0692,
-    "ret_5d": 0.0789,
-    "ret_20d": 0.5304,
-    "gap_pct": 0.0068,
-    "dist_52w_high": 0.0,
-    "vol_z": 2.3511,
-    "dollar_vol_ratio": 3.8841,
-    "dollar_volume": 106024693.3807
-   }
-  },
-  {
-   "ticker": "CBIO",
-   "name": "Crescent Biopharma, Inc. - Common Stock",
-   "is_etf": false,
-   "close": 23.88,
-   "final_score": 0.6695,
-   "composite": 0.6695,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.65,
-    "momentum": 0.252,
-    "relative_strength": 0.997,
-    "ml_outlier": 0.997
+    "ret_1d": 0.0723,
+    "ret_5d": 0.073,
+    "ret_20d": 0.0608,
+    "gap_pct": 0.0236,
+    "dist_52w_high": -0.2313,
+    "vol_z": 2.3568,
+    "dollar_vol_ratio": 2.3139,
+    "dollar_volume": 241874668.2558
    },
-   "stats": {
-    "ret_1d": 0.0262,
-    "ret_5d": 0.8285,
-    "ret_20d": 0.8454,
-    "gap_pct": 0.0,
-    "dist_52w_high": -0.1149,
-    "vol_z": 2.0622,
-    "dollar_vol_ratio": 8.3974,
-    "dollar_volume": 34079146.8023
-   }
-  },
-  {
-   "ticker": "ULTA",
-   "name": "Ulta Beauty, Inc. - Common Stock",
-   "is_etf": false,
-   "close": 673.89,
-   "final_score": 0.6658,
-   "composite": 0.6658,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.63,
-    "momentum": 0.352,
-    "relative_strength": 0.923,
-    "ml_outlier": 0.934
-   },
-   "stats": {
-    "ret_1d": 0.0588,
-    "ret_5d": 0.0489,
-    "ret_20d": 0.0371,
-    "gap_pct": 0.0233,
-    "dist_52w_high": -0.0466,
-    "vol_z": 2.7603,
-    "dollar_vol_ratio": 2.8345,
-    "dollar_volume": 756778486.4502
+   "options_flow": {
+    "call_volume": 1986.0,
+    "put_volume": 829.0,
+    "call_vol_oi_ratio": 993.0,
+    "call_put_ratio": 2.396,
+    "otm_call_share": 0.842
    }
   },
   {
    "ticker": "OCGN",
    "name": "Ocugen, Inc. - Common Stock",
    "is_etf": false,
-   "close": 1.11,
-   "final_score": 0.6656,
-   "composite": 0.6656,
-   "options_bonus": 0.0,
+   "close": 1.16,
+   "final_score": 0.7113,
+   "composite": 0.5988,
+   "options_bonus": 0.1125,
    "signals": {
-    "volume": 0.419,
-    "momentum": 0.474,
-    "relative_strength": 0.994,
-    "ml_outlier": 0.994
+    "volume": 0.408,
+    "momentum": 0.261,
+    "relative_strength": 0.995,
+    "ml_outlier": 0.995
    },
    "stats": {
-    "ret_1d": 0.1467,
-    "ret_5d": 0.4176,
-    "ret_20d": 0.3586,
-    "gap_pct": 0.0486,
-    "dist_52w_high": -0.5524,
-    "vol_z": 1.6027,
-    "dollar_vol_ratio": 2.9158,
-    "dollar_volume": 17552319.2262
+    "ret_1d": 0.045,
+    "ret_5d": 0.5739,
+    "ret_20d": 0.2541,
+    "gap_pct": -0.1396,
+    "dist_52w_high": -0.5323,
+    "vol_z": 1.5476,
+    "dollar_vol_ratio": 2.9008,
+    "dollar_volume": 17462175.4975
+   },
+   "options_flow": {
+    "call_volume": 3038.0,
+    "put_volume": 4105.0,
+    "call_vol_oi_ratio": 3038000000000.0,
+    "call_put_ratio": 0.74,
+    "otm_call_share": 0.745
    }
   },
   {
-   "ticker": "HACK",
-   "name": "Amplify Cybersecurity ETF",
-   "is_etf": true,
-   "close": 143.26,
-   "final_score": 0.6637,
-   "composite": 0.6637,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.504,
-    "momentum": 0.451,
-    "relative_strength": 0.971,
-    "ml_outlier": 0.915
-   },
-   "stats": {
-    "ret_1d": 0.0133,
-    "ret_5d": 0.1553,
-    "ret_20d": 0.286,
-    "gap_pct": -0.0021,
-    "dist_52w_high": 0.0,
-    "vol_z": 1.9847,
-    "dollar_vol_ratio": 3.121,
-    "dollar_volume": 149062024.2844
-   }
-  },
-  {
-   "ticker": "LSCC",
-   "name": "Lattice Semiconductor Corporation - Common Stock",
+   "ticker": "CARL",
+   "name": "Carlsmed, Inc. - Common Stock",
    "is_etf": false,
-   "close": 144.03,
-   "final_score": 0.6634,
-   "composite": 0.6634,
+   "close": 26.0,
+   "final_score": 0.6965,
+   "composite": 0.6965,
    "options_bonus": 0.0,
    "signals": {
-    "volume": 0.666,
-    "momentum": 0.226,
-    "relative_strength": 0.992,
+    "volume": 0.534,
+    "momentum": 0.462,
+    "relative_strength": 0.996,
+    "ml_outlier": 0.993
+   },
+   "stats": {
+    "ret_1d": 0.0117,
+    "ret_5d": 0.3259,
+    "ret_20d": 0.7906,
+    "gap_pct": -0.0051,
+    "dist_52w_high": 0.0,
+    "vol_z": 1.6037,
+    "dollar_vol_ratio": 6.2187,
+    "dollar_volume": 9287200.0
+   }
+  },
+  {
+   "ticker": "BITI",
+   "name": "ProShares Short Bitcoin ETF",
+   "is_etf": true,
+   "close": 57.84,
+   "final_score": 0.6845,
+   "composite": 0.647,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.38,
+    "momentum": 0.466,
+    "relative_strength": 0.991,
+    "ml_outlier": 0.976
+   },
+   "stats": {
+    "ret_1d": 0.0205,
+    "ret_5d": 0.1643,
+    "ret_20d": 0.4984,
+    "gap_pct": 0.0469,
+    "dist_52w_high": 0.0,
+    "vol_z": 1.3311,
+    "dollar_vol_ratio": 3.0636,
+    "dollar_volume": 75781968.1999
+   },
+   "options_flow": {
+    "call_volume": 1213.0,
+    "put_volume": 374.0,
+    "call_vol_oi_ratio": 0.14,
+    "call_put_ratio": 3.243,
+    "otm_call_share": 0.131
+   }
+  },
+  {
+   "ticker": "AD",
+   "name": "Array Digital Infrastructure, Inc. Common Shares",
+   "is_etf": false,
+   "close": 34.14,
+   "final_score": 0.6763,
+   "composite": 0.6538,
+   "options_bonus": 0.0225,
+   "signals": {
+    "volume": 0.576,
+    "momentum": 0.287,
+    "relative_strength": 0.987,
     "ml_outlier": 0.988
    },
    "stats": {
-    "ret_1d": 0.0004,
-    "ret_5d": 0.39,
-    "ret_20d": 0.4692,
-    "gap_pct": -0.0341,
-    "dist_52w_high": -0.0724,
-    "vol_z": 2.4537,
-    "dollar_vol_ratio": 4.9228,
-    "dollar_volume": 1128114965.4388
+    "ret_1d": 0.0685,
+    "ret_5d": 0.2,
+    "ret_20d": 0.1388,
+    "gap_pct": 0.0798,
+    "dist_52w_high": -0.225,
+    "vol_z": 2.3507,
+    "dollar_vol_ratio": 3.1688,
+    "dollar_volume": 28295231.4941
+   },
+   "options_flow": {
+    "call_volume": 390.0,
+    "put_volume": 1146.0,
+    "call_vol_oi_ratio": 0.123,
+    "call_put_ratio": 0.34,
+    "otm_call_share": 0.867
    }
   },
   {
-   "ticker": "BUG",
-   "name": "Global X Cybersecurity ETF",
+   "ticker": "BHFAN",
+   "name": "Brighthouse Financial, Inc. - depositary shares, each representing a 1/1,000th interest in a share of 5.375% Non-Cumulative Preferred Stock, Series C",
+   "is_etf": false,
+   "close": 10.79,
+   "final_score": 0.6725,
+   "composite": 0.6725,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.613,
+    "momentum": 0.319,
+    "relative_strength": 0.979,
+    "ml_outlier": 0.985
+   },
+   "stats": {
+    "ret_1d": 0.0965,
+    "ret_5d": 0.1124,
+    "ret_20d": 0.0415,
+    "gap_pct": 0.0671,
+    "dist_52w_high": -0.1612,
+    "vol_z": 2.2969,
+    "dollar_vol_ratio": 4.2079,
+    "dollar_volume": 2906825.9897
+   }
+  },
+  {
+   "ticker": "WFF",
+   "name": "WF Holding Limited - Ordinary Shares",
+   "is_etf": false,
+   "close": 1.16,
+   "final_score": 0.6496,
+   "composite": 0.6496,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.696,
+    "momentum": 0.14,
+    "relative_strength": 0.997,
+    "ml_outlier": 0.997
+   },
+   "stats": {
+    "ret_1d": 0.6224,
+    "ret_5d": 0.0357,
+    "ret_20d": -0.0085,
+    "gap_pct": 1.3916,
+    "dist_52w_high": -0.9973,
+    "vol_z": 2.1089,
+    "dollar_vol_ratio": 138.8598,
+    "dollar_volume": 190624882.5148
+   }
+  },
+  {
+   "ticker": "DCBO",
+   "name": "Docebo Inc. - Common Shares",
+   "is_etf": false,
+   "close": 34.42,
+   "final_score": 0.648,
+   "composite": 0.648,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.618,
+    "momentum": 0.265,
+    "relative_strength": 0.979,
+    "ml_outlier": 0.938
+   },
+   "stats": {
+    "ret_1d": 0.0132,
+    "ret_5d": 0.0793,
+    "ret_20d": 0.2838,
+    "gap_pct": 0.0009,
+    "dist_52w_high": -0.0121,
+    "vol_z": 2.129,
+    "dollar_vol_ratio": 5.4106,
+    "dollar_volume": 5662089.6988
+   },
+   "options_flow": {
+    "call_volume": 38.0,
+    "put_volume": 93.0,
+    "call_vol_oi_ratio": 0.299,
+    "call_put_ratio": 0.409,
+    "otm_call_share": 0.184
+   }
+  },
+  {
+   "ticker": "EVLN",
+   "name": "Eaton Vance Floating-Rate ETF",
    "is_etf": true,
-   "close": 57.93,
-   "final_score": 0.6631,
-   "composite": 0.6631,
+   "close": 48.15,
+   "final_score": 0.6471,
+   "composite": 0.6471,
    "options_bonus": 0.0,
    "signals": {
-    "volume": 0.475,
-    "momentum": 0.461,
-    "relative_strength": 0.979,
-    "ml_outlier": 0.932
+    "volume": 0.778,
+    "momentum": 0.29,
+    "relative_strength": 0.74,
+    "ml_outlier": 0.894
    },
    "stats": {
-    "ret_1d": 0.0212,
-    "ret_5d": 0.1762,
-    "ret_20d": 0.322,
-    "gap_pct": 0.0046,
+    "ret_1d": 0.0021,
+    "ret_5d": -0.0003,
+    "ret_20d": 0.0023,
+    "gap_pct": 0.0,
+    "dist_52w_high": -0.0003,
+    "vol_z": 2.675,
+    "dollar_vol_ratio": 10.8518,
+    "dollar_volume": 27705510.878
+   }
+  },
+  {
+   "ticker": "TSLZ",
+   "name": "T-Rex 2X Inverse Tesla Daily Target ETF",
+   "is_etf": true,
+   "close": 9.29,
+   "final_score": 0.6419,
+   "composite": 0.6194,
+   "options_bonus": 0.0225,
+   "signals": {
+    "volume": 0.403,
+    "momentum": 0.338,
+    "relative_strength": 0.989,
+    "ml_outlier": 0.997
+   },
+   "stats": {
+    "ret_1d": 0.2049,
+    "ret_5d": 0.2144,
+    "ret_20d": -0.1631,
+    "gap_pct": 0.1894,
+    "dist_52w_high": -0.5072,
+    "vol_z": 1.8303,
+    "dollar_vol_ratio": 1.948,
+    "dollar_volume": 46347809.8097
+   },
+   "options_flow": {
+    "call_volume": 286.0,
+    "put_volume": 99.0,
+    "call_vol_oi_ratio": 1.787,
+    "call_put_ratio": 2.889,
+    "otm_call_share": 0.622
+   }
+  },
+  {
+   "ticker": "INDP",
+   "name": "Indaptus Therapeutics, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 4.2,
+   "final_score": 0.6256,
+   "composite": 0.6256,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.365,
+    "momentum": 0.391,
+    "relative_strength": 0.996,
+    "ml_outlier": 0.996
+   },
+   "stats": {
+    "ret_1d": 0.2651,
+    "ret_5d": 0.3376,
+    "ret_20d": 0.2651,
+    "gap_pct": 0.009,
+    "dist_52w_high": -0.1158,
+    "vol_z": 1.0706,
+    "dollar_vol_ratio": 3.593,
+    "dollar_volume": 3298259.8502
+   }
+  },
+  {
+   "ticker": "VEEA",
+   "name": "Veea Inc. - Common Stock",
+   "is_etf": false,
+   "close": 7.19,
+   "final_score": 0.6168,
+   "composite": 0.6168,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.612,
+    "momentum": 0.115,
+    "relative_strength": 0.996,
+    "ml_outlier": 0.998
+   },
+   "stats": {
+    "ret_1d": 0.2816,
+    "ret_5d": 0.1413,
+    "ret_20d": 0.4703,
+    "gap_pct": 0.025,
+    "dist_52w_high": -0.5142,
+    "vol_z": 1.6753,
+    "dollar_vol_ratio": 115.6309,
+    "dollar_volume": 124379810.9899
+   }
+  },
+  {
+   "ticker": "PDO",
+   "name": "PIMCO Dynamic Income Opportunities Fund Common Shares of Beneficial Interest",
+   "is_etf": false,
+   "close": 11.79,
+   "final_score": 0.6162,
+   "composite": 0.6162,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.845,
+    "momentum": 0.046,
+    "relative_strength": 0.852,
+    "ml_outlier": 0.892
+   },
+   "stats": {
+    "ret_1d": 0.0164,
+    "ret_5d": 0.027,
+    "ret_20d": -0.0156,
+    "gap_pct": -0.0026,
+    "dist_52w_high": -0.0875,
+    "vol_z": 4.3597,
+    "dollar_vol_ratio": 4.2149,
+    "dollar_volume": 53146961.828
+   }
+  },
+  {
+   "ticker": "CSPF",
+   "name": "Cohen & Steers Preferred and Income Opportunities Active ETF",
+   "is_etf": true,
+   "close": 25.3,
+   "final_score": 0.6081,
+   "composite": 0.6081,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.606,
+    "momentum": 0.309,
+    "relative_strength": 0.808,
+    "ml_outlier": 0.86
+   },
+   "stats": {
+    "ret_1d": 0.004,
+    "ret_5d": 0.0088,
+    "ret_20d": 0.0099,
+    "gap_pct": -0.0024,
+    "dist_52w_high": -0.0092,
+    "vol_z": 1.9438,
+    "dollar_vol_ratio": 6.6375,
+    "dollar_volume": 15119279.5441
+   }
+  },
+  {
+   "ticker": "SWRD",
+   "name": "Stewards Inc - Common Stock",
+   "is_etf": false,
+   "close": 1.88,
+   "final_score": 0.6041,
+   "composite": 0.6041,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.371,
+    "momentum": 0.316,
+    "relative_strength": 0.996,
+    "ml_outlier": 0.994
+   },
+   "stats": {
+    "ret_1d": 0.2789,
+    "ret_5d": 0.5667,
+    "ret_20d": -0.2358,
+    "gap_pct": 0.0,
+    "dist_52w_high": -0.432,
+    "vol_z": 1.3147,
+    "dollar_vol_ratio": 2.9516,
+    "dollar_volume": 1595179.996
+   }
+  },
+  {
+   "ticker": "IBMT",
+   "name": "iShares iBonds Dec 2031 Term Muni Bond ETF",
+   "is_etf": true,
+   "close": 25.29,
+   "final_score": 0.6036,
+   "composite": 0.6036,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.954,
+    "momentum": 0.005,
+    "relative_strength": 0.655,
+    "ml_outlier": 0.924
+   },
+   "stats": {
+    "ret_1d": 0.0002,
+    "ret_5d": -0.0004,
+    "ret_20d": -0.0104,
+    "gap_pct": 0.0006,
+    "dist_52w_high": -0.0239,
+    "vol_z": 4.4687,
+    "dollar_vol_ratio": 13.1394,
+    "dollar_volume": 32801131.1874
+   }
+  },
+  {
+   "ticker": "CIX",
+   "name": "CompX International Inc. Common Stock",
+   "is_etf": false,
+   "close": 49.5,
+   "final_score": 0.5993,
+   "composite": 0.5993,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.381,
+    "momentum": 0.343,
+    "relative_strength": 0.983,
+    "ml_outlier": 0.928
+   },
+   "stats": {
+    "ret_1d": 0.0219,
+    "ret_5d": 0.1212,
+    "ret_20d": 0.2869,
+    "gap_pct": -0.0145,
     "dist_52w_high": 0.0,
-    "vol_z": 1.6607,
-    "dollar_vol_ratio": 3.8243,
-    "dollar_volume": 368550661.9415
+    "vol_z": 1.2749,
+    "dollar_vol_ratio": 3.2602,
+    "dollar_volume": 2054250.0
    }
   },
   {
-   "ticker": "FTNT",
-   "name": "Fortinet, Inc. - Common Stock",
-   "is_etf": false,
-   "close": 178.25,
-   "final_score": 0.6592,
-   "composite": 0.6592,
+   "ticker": "TECS",
+   "name": "Direxion Technology Bear 3X ETF",
+   "is_etf": true,
+   "close": 82.18,
+   "final_score": 0.5977,
+   "composite": 0.5977,
    "options_bonus": 0.0,
    "signals": {
-    "volume": 0.421,
-    "momentum": 0.457,
-    "relative_strength": 0.992,
-    "ml_outlier": 0.987
+    "volume": 0.466,
+    "momentum": 0.25,
+    "relative_strength": 0.96,
+    "ml_outlier": 0.955
    },
    "stats": {
-    "ret_1d": 0.0831,
-    "ret_5d": 0.278,
-    "ret_20d": 0.455,
-    "gap_pct": 0.04,
-    "dist_52w_high": -0.0847,
-    "vol_z": 1.7119,
-    "dollar_vol_ratio": 2.5973,
-    "dollar_volume": 1742144200.0
-   }
-  },
-  {
-   "ticker": "LIND",
-   "name": "Lindblad Expeditions Holdings Inc.  - Common Stock",
-   "is_etf": false,
-   "close": 40.43,
-   "final_score": 0.6583,
-   "composite": 0.6583,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.454,
-    "momentum": 0.452,
-    "relative_strength": 0.979,
-    "ml_outlier": 0.954
+    "ret_1d": 0.0685,
+    "ret_5d": 0.0793,
+    "ret_20d": 0.0131,
+    "gap_pct": 0.0547,
+    "dist_52w_high": -0.646,
+    "vol_z": 1.8156,
+    "dollar_vol_ratio": 3.0365,
+    "dollar_volume": 80372040.2985
    },
-   "stats": {
-    "ret_1d": 0.0005,
-    "ret_5d": 0.2444,
-    "ret_20d": 0.2806,
-    "gap_pct": 0.0012,
-    "dist_52w_high": -0.0032,
-    "vol_z": 1.6044,
-    "dollar_vol_ratio": 3.5787,
-    "dollar_volume": 103205661.779
+   "options_flow": {
+    "call_volume": 1506.0,
+    "put_volume": 1931.0,
+    "call_vol_oi_ratio": 0.579,
+    "call_put_ratio": 0.78,
+    "otm_call_share": 0.336
    }
   }
  ]
