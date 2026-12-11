@@ -1,0 +1,1011 @@
+{
+ "generated_at": "2026-12-11T11:41:17+00:00",
+ "asof": "2026-12-11",
+ "universe_size": 12112,
+ "scanned": 6749,
+ "candidates": 867,
+ "flagged_options_flow": 0,
+ "disclaimer": "Statistical anomaly screen, not investment advice. Anomalies mark unusual behavior, not guaranteed appreciation. Do your own research.",
+ "results": [
+  {
+   "ticker": "VNDA",
+   "name": "Vanda Pharmaceuticals Inc. - Common Stock",
+   "is_etf": false,
+   "close": 5.62,
+   "final_score": 0.8394,
+   "composite": 0.8394,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.997,
+    "momentum": 0.47,
+    "relative_strength": 0.997,
+    "ml_outlier": 1.0
+   },
+   "stats": {
+    "ret_1d": 0.3162,
+    "ret_5d": 0.3286,
+    "ret_20d": 0.3542,
+    "gap_pct": 0.4005,
+    "dist_52w_high": -0.4121,
+    "vol_z": 6.981,
+    "dollar_vol_ratio": 33.255,
+    "dollar_volume": 149090728.964
+   }
+  },
+  {
+   "ticker": "BNED",
+   "name": "Barnes & Noble Education, Inc Common Stock",
+   "is_etf": false,
+   "close": 15.6,
+   "final_score": 0.8283,
+   "composite": 0.8283,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.784,
+    "momentum": 0.66,
+    "relative_strength": 0.99,
+    "ml_outlier": 0.986
+   },
+   "stats": {
+    "ret_1d": 0.0519,
+    "ret_5d": 0.2159,
+    "ret_20d": 0.215,
+    "gap_pct": 0.0202,
+    "dist_52w_high": 0.0,
+    "vol_z": 3.1623,
+    "dollar_vol_ratio": 5.2201,
+    "dollar_volume": 10678200.2611
+   }
+  },
+  {
+   "ticker": "BIOA",
+   "name": "BioAge Labs, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 6.77,
+   "final_score": 0.8075,
+   "composite": 0.8075,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.899,
+    "momentum": 0.465,
+    "relative_strength": 0.995,
+    "ml_outlier": 0.998
+   },
+   "stats": {
+    "ret_1d": 0.2654,
+    "ret_5d": 0.1475,
+    "ret_20d": 0.1533,
+    "gap_pct": 0.0393,
+    "dist_52w_high": -0.7303,
+    "vol_z": 4.1377,
+    "dollar_vol_ratio": 6.8377,
+    "dollar_volume": 29303267.9174
+   }
+  },
+  {
+   "ticker": "FEIM",
+   "name": "Frequency Electronics, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 78.63,
+   "final_score": 0.7991,
+   "composite": 0.7991,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.794,
+    "momentum": 0.54,
+    "relative_strength": 0.996,
+    "ml_outlier": 0.998
+   },
+   "stats": {
+    "ret_1d": 0.2945,
+    "ret_5d": 0.2363,
+    "ret_20d": 0.1524,
+    "gap_pct": 0.259,
+    "dist_52w_high": -0.1165,
+    "vol_z": 3.3172,
+    "dollar_vol_ratio": 4.9353,
+    "dollar_volume": 80202597.1985
+   }
+  },
+  {
+   "ticker": "MBX",
+   "name": "MBX Biosciences, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 82.95,
+   "final_score": 0.7739,
+   "composite": 0.7739,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.765,
+    "momentum": 0.489,
+    "relative_strength": 0.995,
+    "ml_outlier": 0.994
+   },
+   "stats": {
+    "ret_1d": 0.032,
+    "ret_5d": 0.3663,
+    "ret_20d": 0.4371,
+    "gap_pct": -0.0109,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.8018,
+    "dollar_vol_ratio": 6.7886,
+    "dollar_volume": 207806332.3547
+   }
+  },
+  {
+   "ticker": "MATW",
+   "name": "Matthews International Corporation - Class A Common Stock",
+   "is_etf": false,
+   "close": 20.68,
+   "final_score": 0.7694,
+   "composite": 0.7694,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.626,
+    "momentum": 0.614,
+    "relative_strength": 0.992,
+    "ml_outlier": 0.995
+   },
+   "stats": {
+    "ret_1d": 0.2258,
+    "ret_5d": 0.1566,
+    "ret_20d": 0.0617,
+    "gap_pct": 0.1944,
+    "dist_52w_high": -0.266,
+    "vol_z": 2.3519,
+    "dollar_vol_ratio": 4.284,
+    "dollar_volume": 47679808.7036
+   }
+  },
+  {
+   "ticker": "CAFX",
+   "name": "Congress Intermediate Bond ETF",
+   "is_etf": true,
+   "close": 24.18,
+   "final_score": 0.7338,
+   "composite": 0.7338,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.903,
+    "momentum": 0.321,
+    "relative_strength": 0.892,
+    "ml_outlier": 0.941
+   },
+   "stats": {
+    "ret_1d": 0.0012,
+    "ret_5d": 0.0048,
+    "ret_20d": 0.0046,
+    "gap_pct": -0.0004,
+    "dist_52w_high": -0.0096,
+    "vol_z": 3.5153,
+    "dollar_vol_ratio": 18.4862,
+    "dollar_volume": 12319710.1555
+   }
+  },
+  {
+   "ticker": "VAC",
+   "name": "Marriott Vacations Worldwide Corporation Common Stock",
+   "is_etf": false,
+   "close": 125.32,
+   "final_score": 0.7309,
+   "composite": 0.7309,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.684,
+    "momentum": 0.461,
+    "relative_strength": 0.977,
+    "ml_outlier": 0.961
+   },
+   "stats": {
+    "ret_1d": 0.0386,
+    "ret_5d": 0.1227,
+    "ret_20d": 0.0665,
+    "gap_pct": 0.0277,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.8502,
+    "dollar_vol_ratio": 3.611,
+    "dollar_volume": 133553523.6748
+   }
+  },
+  {
+   "ticker": "IBTK",
+   "name": "iShares iBonds Dec 2030 Term Treasury ETF",
+   "is_etf": true,
+   "close": 19.155,
+   "final_score": 0.7218,
+   "composite": 0.7218,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.881,
+    "momentum": 0.323,
+    "relative_strength": 0.898,
+    "ml_outlier": 0.905
+   },
+   "stats": {
+    "ret_1d": 0.001,
+    "ret_5d": 0.0058,
+    "ret_20d": 0.0064,
+    "gap_pct": -0.0008,
+    "dist_52w_high": -0.015,
+    "vol_z": 3.5855,
+    "dollar_vol_ratio": 8.6691,
+    "dollar_volume": 72610861.1029
+   }
+  },
+  {
+   "ticker": "VRA",
+   "name": "Vera Bradley, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 6.11,
+   "final_score": 0.7197,
+   "composite": 0.7197,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.797,
+    "momentum": 0.289,
+    "relative_strength": 0.977,
+    "ml_outlier": 0.992
+   },
+   "stats": {
+    "ret_1d": 0.155,
+    "ret_5d": 0.1211,
+    "ret_20d": -0.2177,
+    "gap_pct": 0.1834,
+    "dist_52w_high": -0.241,
+    "vol_z": 3.3976,
+    "dollar_vol_ratio": 4.7429,
+    "dollar_volume": 12854218.2809
+   }
+  },
+  {
+   "ticker": "RBIL",
+   "name": "F/m Ultrashort Treasury Inflation-Protected Security (TIPS) ETF",
+   "is_etf": true,
+   "close": 49.86,
+   "final_score": 0.7136,
+   "composite": 0.7136,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.879,
+    "momentum": 0.301,
+    "relative_strength": 0.871,
+    "ml_outlier": 0.927
+   },
+   "stats": {
+    "ret_1d": 0.0008,
+    "ret_5d": 0.001,
+    "ret_20d": 0.0035,
+    "gap_pct": 0.0004,
+    "dist_52w_high": 0.0,
+    "vol_z": 3.3734,
+    "dollar_vol_ratio": 12.528,
+    "dollar_volume": 11597436.142
+   }
+  },
+  {
+   "ticker": "SPWR",
+   "name": "SunPower Inc. - Common Stock",
+   "is_etf": false,
+   "close": 7.27,
+   "final_score": 0.7061,
+   "composite": 0.7061,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.364,
+    "momentum": 0.656,
+    "relative_strength": 1.0,
+    "ml_outlier": 1.0
+   },
+   "stats": {
+    "ret_1d": 0.4062,
+    "ret_5d": 2.1336,
+    "ret_20d": 30.6087,
+    "gap_pct": -0.0348,
+    "dist_52w_high": 0.0,
+    "vol_z": -0.4282,
+    "dollar_vol_ratio": 11.4156,
+    "dollar_volume": 8473184.9778
+   }
+  },
+  {
+   "ticker": "CBOX",
+   "name": "Calamos Tax-Aware Collateral ETF",
+   "is_etf": true,
+   "close": 103.0,
+   "final_score": 0.7041,
+   "composite": 0.7041,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.631,
+    "momentum": 0.499,
+    "relative_strength": 0.901,
+    "ml_outlier": 0.924
+   },
+   "stats": {
+    "ret_1d": 0.0032,
+    "ret_5d": 0.0035,
+    "ret_20d": 0.0063,
+    "gap_pct": -0.0002,
+    "dist_52w_high": -0.0052,
+    "vol_z": 2.0245,
+    "dollar_vol_ratio": 7.3258,
+    "dollar_volume": 53590900.0
+   }
+  },
+  {
+   "ticker": "NUS",
+   "name": "Nu Skin Enterprises, Inc. Common Stock",
+   "is_etf": false,
+   "close": 5.22,
+   "final_score": 0.7021,
+   "composite": 0.7021,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.787,
+    "momentum": 0.231,
+    "relative_strength": 0.992,
+    "ml_outlier": 0.991
+   },
+   "stats": {
+    "ret_1d": 0.0116,
+    "ret_5d": 0.3249,
+    "ret_20d": 0.3616,
+    "gap_pct": -0.0078,
+    "dist_52w_high": -0.5272,
+    "vol_z": 2.9322,
+    "dollar_vol_ratio": 6.9431,
+    "dollar_volume": 16373573.3419
+   }
+  },
+  {
+   "ticker": "FRHC",
+   "name": "Freedom Holding Corp. - Common Stock",
+   "is_etf": false,
+   "close": 189.17,
+   "final_score": 0.7019,
+   "composite": 0.7019,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.621,
+    "momentum": 0.433,
+    "relative_strength": 0.979,
+    "ml_outlier": 0.949
+   },
+   "stats": {
+    "ret_1d": 0.0557,
+    "ret_5d": 0.0772,
+    "ret_20d": 0.1554,
+    "gap_pct": -0.0234,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.1881,
+    "dollar_vol_ratio": 5.0775,
+    "dollar_volume": 90007085.1288
+   }
+  },
+  {
+   "ticker": "VKTX",
+   "name": "Viking Therapeutics, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 40.39,
+   "final_score": 0.682,
+   "composite": 0.682,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.653,
+    "momentum": 0.295,
+    "relative_strength": 0.995,
+    "ml_outlier": 0.993
+   },
+   "stats": {
+    "ret_1d": 0.1557,
+    "ret_5d": 0.1711,
+    "ret_20d": 0.4202,
+    "gap_pct": -0.0029,
+    "dist_52w_high": -0.0413,
+    "vol_z": 2.2664,
+    "dollar_vol_ratio": 5.8144,
+    "dollar_volume": 704534876.3535
+   }
+  },
+  {
+   "ticker": "MOD",
+   "name": "Modexus Solutions, Inc. Common Stock",
+   "is_etf": false,
+   "close": 253.0,
+   "final_score": 0.6802,
+   "composite": 0.6802,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.697,
+    "momentum": 0.238,
+    "relative_strength": 0.999,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.008,
+    "ret_5d": 0.7093,
+    "ret_20d": 1.3718,
+    "gap_pct": 0.0014,
+    "dist_52w_high": -0.1756,
+    "vol_z": 2.2663,
+    "dollar_vol_ratio": 9.4069,
+    "dollar_volume": 2270194300.0
+   }
+  },
+  {
+   "ticker": "SPTB",
+   "name": "State Street SPDR Portfolio Treasury Index ETF",
+   "is_etf": true,
+   "close": 29.26,
+   "final_score": 0.6784,
+   "composite": 0.6784,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.701,
+    "momentum": 0.34,
+    "relative_strength": 0.906,
+    "ml_outlier": 0.926
+   },
+   "stats": {
+    "ret_1d": 0.0014,
+    "ret_5d": 0.0084,
+    "ret_20d": 0.0057,
+    "gap_pct": 0.0003,
+    "dist_52w_high": -0.0198,
+    "vol_z": 2.1425,
+    "dollar_vol_ratio": 29.7124,
+    "dollar_volume": 42927346.3358
+   }
+  },
+  {
+   "ticker": "EH",
+   "name": "EHang Holdings Limited - ADS",
+   "is_etf": false,
+   "close": 2.74,
+   "final_score": 0.6724,
+   "composite": 0.6724,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.649,
+    "momentum": 0.287,
+    "relative_strength": 0.972,
+    "ml_outlier": 0.985
+   },
+   "stats": {
+    "ret_1d": 0.1417,
+    "ret_5d": 0.1561,
+    "ret_20d": -0.3107,
+    "gap_pct": -0.0125,
+    "dist_52w_high": -0.8172,
+    "vol_z": 3.0064,
+    "dollar_vol_ratio": 2.5437,
+    "dollar_volume": 6444206.0224
+   }
+  },
+  {
+   "ticker": "ULST",
+   "name": "State Street Ultra Short Term Bond ETF",
+   "is_etf": true,
+   "close": 40.16,
+   "final_score": 0.671,
+   "composite": 0.671,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.8,
+    "momentum": 0.275,
+    "relative_strength": 0.859,
+    "ml_outlier": 0.883
+   },
+   "stats": {
+    "ret_1d": 0.0002,
+    "ret_5d": 0.001,
+    "ret_20d": 0.0023,
+    "gap_pct": 0.0002,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.9013,
+    "dollar_vol_ratio": 8.6123,
+    "dollar_volume": 19080015.9275
+   }
+  },
+  {
+   "ticker": "GLUE",
+   "name": "Monte Rosa Therapeutics, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 11.11,
+   "final_score": 0.6685,
+   "composite": 0.6685,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.803,
+    "momentum": 0.11,
+    "relative_strength": 0.985,
+    "ml_outlier": 0.988
+   },
+   "stats": {
+    "ret_1d": 0.1501,
+    "ret_5d": 0.0471,
+    "ret_20d": 0.0776,
+    "gap_pct": 0.0518,
+    "dist_52w_high": -0.561,
+    "vol_z": 3.8415,
+    "dollar_vol_ratio": 3.8642,
+    "dollar_volume": 54880065.3041
+   }
+  },
+  {
+   "ticker": "UBND",
+   "name": "VictoryShares Core Plus Bond ETF",
+   "is_etf": true,
+   "close": 20.875,
+   "final_score": 0.6658,
+   "composite": 0.6658,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.714,
+    "momentum": 0.34,
+    "relative_strength": 0.902,
+    "ml_outlier": 0.846
+   },
+   "stats": {
+    "ret_1d": 0.0019,
+    "ret_5d": 0.0072,
+    "ret_20d": 0.0043,
+    "gap_pct": -0.0002,
+    "dist_52w_high": -0.0182,
+    "vol_z": 2.4954,
+    "dollar_vol_ratio": 6.8172,
+    "dollar_volume": 46146275.0
+   }
+  },
+  {
+   "ticker": "TAIL",
+   "name": "Cambria Tail Risk ETF",
+   "is_etf": true,
+   "close": 10.58,
+   "final_score": 0.6646,
+   "composite": 0.6646,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.695,
+    "momentum": 0.24,
+    "relative_strength": 0.965,
+    "ml_outlier": 0.954
+   },
+   "stats": {
+    "ret_1d": 0.0282,
+    "ret_5d": 0.0538,
+    "ret_20d": 0.0612,
+    "gap_pct": 0.0029,
+    "dist_52w_high": -0.1077,
+    "vol_z": 2.1524,
+    "dollar_vol_ratio": 15.6909,
+    "dollar_volume": 26245805.8107
+   }
+  },
+  {
+   "ticker": "UUP",
+   "name": "Invesco DB USD Index Bullish Fund ETF",
+   "is_etf": true,
+   "close": 30.27,
+   "final_score": 0.6642,
+   "composite": 0.6642,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.588,
+    "momentum": 0.397,
+    "relative_strength": 0.94,
+    "ml_outlier": 0.903
+   },
+   "stats": {
+    "ret_1d": 0.0117,
+    "ret_5d": 0.0077,
+    "ret_20d": 0.0313,
+    "gap_pct": 0.0047,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.5085,
+    "dollar_vol_ratio": 2.8577,
+    "dollar_volume": 137737583.083
+   }
+  },
+  {
+   "ticker": "TECS",
+   "name": "Direxion Technology Bear 3X ETF",
+   "is_etf": true,
+   "close": 86.27,
+   "final_score": 0.6625,
+   "composite": 0.6625,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.447,
+    "momentum": 0.437,
+    "relative_strength": 0.994,
+    "ml_outlier": 0.992
+   },
+   "stats": {
+    "ret_1d": 0.1257,
+    "ret_5d": 0.2507,
+    "ret_20d": 0.2779,
+    "gap_pct": 0.0407,
+    "dist_52w_high": -0.6284,
+    "vol_z": 1.6916,
+    "dollar_vol_ratio": 3.1175,
+    "dollar_volume": 82517251.7891
+   }
+  },
+  {
+   "ticker": "FLDR",
+   "name": "Fidelity Low Duration Bond Factor ETF",
+   "is_etf": true,
+   "close": 49.91,
+   "final_score": 0.6613,
+   "composite": 0.6613,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.753,
+    "momentum": 0.293,
+    "relative_strength": 0.875,
+    "ml_outlier": 0.862
+   },
+   "stats": {
+    "ret_1d": 0.0007,
+    "ret_5d": 0.0018,
+    "ret_20d": 0.0035,
+    "gap_pct": 0.0003,
+    "dist_52w_high": -0.0001,
+    "vol_z": 2.6838,
+    "dollar_vol_ratio": 7.3453,
+    "dollar_volume": 59772215.8173
+   }
+  },
+  {
+   "ticker": "UNFI",
+   "name": "United Natural Foods, Inc. Common Stock",
+   "is_etf": false,
+   "close": 56.28,
+   "final_score": 0.6573,
+   "composite": 0.6573,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.448,
+    "momentum": 0.463,
+    "relative_strength": 0.981,
+    "ml_outlier": 0.939
+   },
+   "stats": {
+    "ret_1d": 0.0122,
+    "ret_5d": 0.1488,
+    "ret_20d": 0.1764,
+    "gap_pct": 0.0018,
+    "dist_52w_high": 0.0,
+    "vol_z": 1.9137,
+    "dollar_vol_ratio": 2.4052,
+    "dollar_volume": 62634010.6415
+   }
+  },
+  {
+   "ticker": "IBTG",
+   "name": "iShares iBonds Dec 2026 Term Treasury ETF",
+   "is_etf": true,
+   "close": 22.84,
+   "final_score": 0.6542,
+   "composite": 0.6542,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.758,
+    "momentum": 0.274,
+    "relative_strength": 0.862,
+    "ml_outlier": 0.86
+   },
+   "stats": {
+    "ret_1d": 0.0002,
+    "ret_5d": 0.0009,
+    "ret_20d": 0.003,
+    "gap_pct": 0.0002,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.7607,
+    "dollar_vol_ratio": 6.7951,
+    "dollar_volume": 79220540.5293
+   }
+  },
+  {
+   "ticker": "HURA",
+   "name": "TuHURA Biosciences, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 1.32,
+   "final_score": 0.6541,
+   "composite": 0.6541,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.603,
+    "momentum": 0.277,
+    "relative_strength": 0.981,
+    "ml_outlier": 0.969
+   },
+   "stats": {
+    "ret_1d": 0.1681,
+    "ret_5d": 0.1,
+    "ret_20d": -0.1316,
+    "gap_pct": 0.0133,
+    "dist_52w_high": -0.581,
+    "vol_z": 2.3624,
+    "dollar_vol_ratio": 3.6787,
+    "dollar_volume": 2329404.0926
+   }
+  },
+  {
+   "ticker": "ASYS",
+   "name": "Amtech Systems, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 12.3,
+   "final_score": 0.6497,
+   "composite": 0.6497,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.849,
+    "momentum": 0.06,
+    "relative_strength": 0.941,
+    "ml_outlier": 0.943
+   },
+   "stats": {
+    "ret_1d": 0.0847,
+    "ret_5d": -0.0689,
+    "ret_20d": -0.0323,
+    "gap_pct": -0.0194,
+    "dist_52w_high": -0.4873,
+    "vol_z": 4.1591,
+    "dollar_vol_ratio": 4.5914,
+    "dollar_volume": 14456190.2242
+   }
+  },
+  {
+   "ticker": "BSCY",
+   "name": "Invesco BulletShares 2034 Corporate Bond ETF",
+   "is_etf": true,
+   "close": 19.885,
+   "final_score": 0.6496,
+   "composite": 0.6496,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.882,
+    "momentum": 0.068,
+    "relative_strength": 0.896,
+    "ml_outlier": 0.927
+   },
+   "stats": {
+    "ret_1d": 0.0005,
+    "ret_5d": 0.0076,
+    "ret_20d": 0.0038,
+    "gap_pct": -0.0008,
+    "dist_52w_high": -0.0258,
+    "vol_z": 3.4375,
+    "dollar_vol_ratio": 11.4882,
+    "dollar_volume": 31388472.8613
+   }
+  },
+  {
+   "ticker": "GVI",
+   "name": "iShares Intermediate Government/Credit Bond ETF",
+   "is_etf": true,
+   "close": 103.94,
+   "final_score": 0.6477,
+   "composite": 0.6477,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.712,
+    "momentum": 0.318,
+    "relative_strength": 0.894,
+    "ml_outlier": 0.8
+   },
+   "stats": {
+    "ret_1d": 0.0008,
+    "ret_5d": 0.0059,
+    "ret_20d": 0.0047,
+    "gap_pct": -0.0005,
+    "dist_52w_high": -0.0099,
+    "vol_z": 2.892,
+    "dollar_vol_ratio": 4.1279,
+    "dollar_volume": 78713763.8489
+   }
+  },
+  {
+   "ticker": "IBDX",
+   "name": "iShares iBonds Dec 2032 Term Corporate ETF",
+   "is_etf": true,
+   "close": 24.26,
+   "final_score": 0.6379,
+   "composite": 0.6379,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.873,
+    "momentum": 0.064,
+    "relative_strength": 0.896,
+    "ml_outlier": 0.889
+   },
+   "stats": {
+    "ret_1d": 0.0008,
+    "ret_5d": 0.0066,
+    "ret_20d": 0.0042,
+    "gap_pct": -0.0004,
+    "dist_52w_high": -0.0223,
+    "vol_z": 3.8038,
+    "dollar_vol_ratio": 6.518,
+    "dollar_volume": 59970720.5658
+   }
+  },
+  {
+   "ticker": "NCT",
+   "name": "Intercont (Cayman) Limited - Class A Ordinary shares",
+   "is_etf": false,
+   "close": 6.62,
+   "final_score": 0.6368,
+   "composite": 0.6368,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.461,
+    "momentum": 0.328,
+    "relative_strength": 1.0,
+    "ml_outlier": 1.0
+   },
+   "stats": {
+    "ret_1d": 0.382,
+    "ret_5d": 0.278,
+    "ret_20d": 15.1858,
+    "gap_pct": 0.0344,
+    "dist_52w_high": -0.9864,
+    "vol_z": 0.8576,
+    "dollar_vol_ratio": 11.2367,
+    "dollar_volume": 6316141.8908
+   }
+  },
+  {
+   "ticker": "INN",
+   "name": "Summit Hotel Properties, Inc. Common Stock",
+   "is_etf": false,
+   "close": 7.22,
+   "final_score": 0.6333,
+   "composite": 0.6333,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.658,
+    "momentum": 0.212,
+    "relative_strength": 0.959,
+    "ml_outlier": 0.903
+   },
+   "stats": {
+    "ret_1d": 0.0155,
+    "ret_5d": 0.0776,
+    "ret_20d": 0.0014,
+    "gap_pct": -0.0042,
+    "dist_52w_high": -0.0373,
+    "vol_z": 2.3485,
+    "dollar_vol_ratio": 5.3625,
+    "dollar_volume": 39120124.8632
+   }
+  },
+  {
+   "ticker": "WNTR",
+   "name": "YieldMax MSTR Short Option Income Strategy ETF",
+   "is_etf": true,
+   "close": 24.45,
+   "final_score": 0.6325,
+   "composite": 0.6325,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.313,
+    "momentum": 0.479,
+    "relative_strength": 0.994,
+    "ml_outlier": 0.982
+   },
+   "stats": {
+    "ret_1d": 0.0971,
+    "ret_5d": 0.0809,
+    "ret_20d": 0.5795,
+    "gap_pct": 0.0477,
+    "dist_52w_high": 0.0,
+    "vol_z": 0.8174,
+    "dollar_vol_ratio": 3.2082,
+    "dollar_volume": 6364335.1986
+   }
+  },
+  {
+   "ticker": "IBDZ",
+   "name": "iShares iBonds Dec 2034 Term Corporate ETF",
+   "is_etf": true,
+   "close": 24.96,
+   "final_score": 0.631,
+   "composite": 0.631,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.847,
+    "momentum": 0.064,
+    "relative_strength": 0.894,
+    "ml_outlier": 0.893
+   },
+   "stats": {
+    "ret_1d": 0.0004,
+    "ret_5d": 0.0071,
+    "ret_20d": 0.0039,
+    "gap_pct": -0.0016,
+    "dist_52w_high": -0.0254,
+    "vol_z": 3.3714,
+    "dollar_vol_ratio": 7.3496,
+    "dollar_volume": 30011902.8992
+   }
+  },
+  {
+   "ticker": "AMC",
+   "name": "AMC Entertainment Holdings, Inc. Class A Common Stock",
+   "is_etf": false,
+   "close": 3.78,
+   "final_score": 0.6298,
+   "composite": 0.6298,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.289,
+    "momentum": 0.518,
+    "relative_strength": 0.988,
+    "ml_outlier": 0.951
+   },
+   "stats": {
+    "ret_1d": 0.0588,
+    "ret_5d": 0.2353,
+    "ret_20d": 0.1053,
+    "gap_pct": -0.0028,
+    "dist_52w_high": 0.0,
+    "vol_z": 1.1655,
+    "dollar_vol_ratio": 1.9913,
+    "dollar_volume": 133467262.9898
+   }
+  },
+  {
+   "ticker": "VXX",
+   "name": "iPath Series B S&P 500 VIX Short-Term Futures ETN",
+   "is_etf": false,
+   "close": 23.02,
+   "final_score": 0.6293,
+   "composite": 0.6293,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.322,
+    "momentum": 0.455,
+    "relative_strength": 0.994,
+    "ml_outlier": 0.987
+   },
+   "stats": {
+    "ret_1d": 0.139,
+    "ret_5d": 0.2033,
+    "ret_20d": 0.2969,
+    "gap_pct": 0.0218,
+    "dist_52w_high": -0.4159,
+    "vol_z": 1.064,
+    "dollar_vol_ratio": 2.78,
+    "dollar_volume": 530930988.5578
+   }
+  },
+  {
+   "ticker": "MUZ",
+   "name": "Defiance Daily Target 2X Short MU ETF",
+   "is_etf": true,
+   "close": 7.93,
+   "final_score": 0.6287,
+   "composite": 0.6287,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.417,
+    "momentum": 0.395,
+    "relative_strength": 0.967,
+    "ml_outlier": 0.96
+   },
+   "stats": {
+    "ret_1d": 0.0804,
+    "ret_5d": 0.0833,
+    "ret_20d": -0.105,
+    "gap_pct": 0.0354,
+    "dist_52w_high": -0.6477,
+    "vol_z": 1.8489,
+    "dollar_vol_ratio": 2.0987,
+    "dollar_volume": 163805248.4541
+   }
+  }
+ ]
+}
