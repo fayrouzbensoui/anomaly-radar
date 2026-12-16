@@ -1,0 +1,203 @@
+{
+ "generated_at": "2026-12-16T10:00:03+00:00",
+ "asof": "2026-12-16",
+ "universe_size": 12113,
+ "scanned": 16,
+ "candidates": 6,
+ "flagged_options_flow": 3,
+ "disclaimer": "Statistical anomaly screen, not investment advice. Anomalies mark unusual behavior, not guaranteed appreciation. Do your own research.",
+ "results": [
+  {
+   "ticker": "COHX",
+   "name": "Tradr 2X Long COHR Daily ETF",
+   "is_etf": true,
+   "close": 50.23,
+   "final_score": 0.276,
+   "composite": 0.276,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.029,
+    "momentum": 0.224,
+    "relative_strength": 1.0,
+    "ml_outlier": 0.0
+   },
+   "stats": {
+    "ret_1d": -0.005,
+    "ret_5d": 0.1769,
+    "ret_20d": 0.3724,
+    "gap_pct": 0.042,
+    "dist_52w_high": -0.826,
+    "vol_z": -1.8234,
+    "dollar_vol_ratio": 0.3747,
+    "dollar_volume": 9845079.9103
+   },
+   "options_flow": {
+    "call_volume": 1176.0,
+    "put_volume": 612.0,
+    "call_vol_oi_ratio": 0.155,
+    "call_put_ratio": 1.922,
+    "otm_call_share": 0.106
+   }
+  },
+  {
+   "ticker": "ADEA",
+   "name": "Adeia Inc.  - Common Stock",
+   "is_etf": false,
+   "close": 16.13,
+   "final_score": 0.2483,
+   "composite": 0.2483,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.115,
+    "momentum": 0.171,
+    "relative_strength": 0.812,
+    "ml_outlier": 0.0
+   },
+   "stats": {
+    "ret_1d": 0.0088,
+    "ret_5d": 0.038,
+    "ret_20d": 0.0978,
+    "gap_pct": 0.01,
+    "dist_52w_high": -0.5167,
+    "vol_z": 0.2073,
+    "dollar_vol_ratio": 0.9095,
+    "dollar_volume": 21979527.2264
+   },
+   "options_flow": {
+    "call_volume": 195.0,
+    "put_volume": 196.0,
+    "call_vol_oi_ratio": 0.02,
+    "call_put_ratio": 0.995,
+    "otm_call_share": 0.528
+   }
+  },
+  {
+   "ticker": "WULX",
+   "name": "Tradr 2X Long WULF Daily ETF",
+   "is_etf": true,
+   "close": 13.68,
+   "final_score": 0.1659,
+   "composite": 0.1059,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.115,
+    "momentum": 0.155,
+    "relative_strength": 0.125,
+    "ml_outlier": 0.0
+   },
+   "stats": {
+    "ret_1d": 0.0927,
+    "ret_5d": -0.277,
+    "ret_20d": -0.4911,
+    "gap_pct": -0.004,
+    "dist_52w_high": -0.9467,
+    "vol_z": 0.4047,
+    "dollar_vol_ratio": 0.5758,
+    "dollar_volume": 2439144.0544
+   },
+   "options_flow": {
+    "call_volume": 577.0,
+    "put_volume": 125.0,
+    "call_vol_oi_ratio": 0.837,
+    "call_put_ratio": 4.616,
+    "otm_call_share": 0.629
+   }
+  },
+  {
+   "ticker": "QBTX",
+   "name": "Tradr 2X Long QBTS Daily ETF",
+   "is_etf": true,
+   "close": 19.17,
+   "final_score": 0.1415,
+   "composite": 0.104,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.045,
+    "momentum": 0.01,
+    "relative_strength": 0.438,
+    "ml_outlier": 0.0
+   },
+   "stats": {
+    "ret_1d": 0.0351,
+    "ret_5d": -0.1959,
+    "ret_20d": -0.1042,
+    "gap_pct": -0.0254,
+    "dist_52w_high": -0.9769,
+    "vol_z": -0.7043,
+    "dollar_vol_ratio": 0.3326,
+    "dollar_volume": 1583442.0063
+   },
+   "options_flow": {
+    "call_volume": 590.0,
+    "put_volume": 144.0,
+    "call_vol_oi_ratio": 0.329,
+    "call_put_ratio": 4.097,
+    "otm_call_share": 0.563
+   }
+  },
+  {
+   "ticker": "NEBX",
+   "name": "Tradr 2X Long NBIS Daily ETF",
+   "is_etf": true,
+   "close": 9.08,
+   "final_score": 0.132,
+   "composite": 0.1095,
+   "options_bonus": 0.0225,
+   "signals": {
+    "volume": 0.084,
+    "momentum": 0.156,
+    "relative_strength": 0.188,
+    "ml_outlier": 0.0
+   },
+   "stats": {
+    "ret_1d": 0.0295,
+    "ret_5d": -0.1654,
+    "ret_20d": -0.4659,
+    "gap_pct": 0.0567,
+    "dist_52w_high": -0.9649,
+    "vol_z": 0.1699,
+    "dollar_vol_ratio": 0.2853,
+    "dollar_volume": 12113627.8982
+   },
+   "options_flow": {
+    "call_volume": 1943.0,
+    "put_volume": 1253.0,
+    "call_vol_oi_ratio": 0.11,
+    "call_put_ratio": 1.551,
+    "otm_call_share": 0.7
+   }
+  },
+  {
+   "ticker": "NVTX",
+   "name": "Tradr 2X Long NVTS Daily ETF",
+   "is_etf": true,
+   "close": 14.56,
+   "final_score": 0.1154,
+   "composite": 0.1154,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.025,
+    "momentum": 0.193,
+    "relative_strength": 0.25,
+    "ml_outlier": 0.0
+   },
+   "stats": {
+    "ret_1d": 0.0028,
+    "ret_5d": -0.125,
+    "ret_20d": -0.382,
+    "gap_pct": 0.0396,
+    "dist_52w_high": -0.9805,
+    "vol_z": -1.6613,
+    "dollar_vol_ratio": 0.2136,
+    "dollar_volume": 551824.0159
+   },
+   "options_flow": {
+    "call_volume": 553.0,
+    "put_volume": 469.0,
+    "call_vol_oi_ratio": 0.829,
+    "call_put_ratio": 1.179,
+    "otm_call_share": 0.535
+   }
+  }
+ ]
+}
