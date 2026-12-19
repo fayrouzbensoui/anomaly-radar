@@ -1,1010 +1,1038 @@
 {
- "generated_at": "2026-12-18T01:34:12+00:00",
- "asof": "2026-12-18",
- "universe_size": 12107,
- "scanned": 646,
- "candidates": 420,
- "flagged_options_flow": 0,
+ "generated_at": "2026-12-19T01:20:27+00:00",
+ "asof": "2026-12-19",
+ "universe_size": 12099,
+ "scanned": 643,
+ "candidates": 487,
+ "flagged_options_flow": 4,
  "disclaimer": "Statistical anomaly screen, not investment advice. Anomalies mark unusual behavior, not guaranteed appreciation. Do your own research.",
  "results": [
   {
-   "ticker": "IWLG",
-   "name": "NYLIM Winslow Large Cap Growth ETF",
-   "is_etf": true,
-   "close": 51.8016,
-   "final_score": 0.7344,
-   "composite": 0.7344,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.712,
-    "momentum": 0.444,
-    "relative_strength": 0.96,
-    "ml_outlier": 0.978
-   },
-   "stats": {
-    "ret_1d": 0.041,
-    "ret_5d": 0.0557,
-    "ret_20d": 0.003,
-    "gap_pct": 0.0277,
-    "dist_52w_high": -0.1283,
-    "vol_z": 2.3162,
-    "dollar_vol_ratio": 10.3106,
-    "dollar_volume": 6158174.3756
-   }
-  },
-  {
-   "ticker": "IRDM",
-   "name": "Iridium Communications Inc - Common Stock",
+   "ticker": "PNNT",
+   "name": "PennantPark Investment Corporation Common Stock",
    "is_etf": false,
-   "close": 48.46,
-   "final_score": 0.7258,
-   "composite": 0.7258,
-   "options_bonus": 0.0,
+   "close": 2.86,
+   "final_score": 0.7756,
+   "composite": 0.7531,
+   "options_bonus": 0.0225,
    "signals": {
-    "volume": 0.988,
-    "momentum": 0.13,
-    "relative_strength": 0.957,
-    "ml_outlier": 0.995
-   },
-   "stats": {
-    "ret_1d": 0.0077,
-    "ret_5d": 0.0505,
-    "ret_20d": 0.0903,
-    "gap_pct": 0.0293,
-    "dist_52w_high": -0.1244,
-    "vol_z": 6.2456,
-    "dollar_vol_ratio": 17.2827,
-    "dollar_volume": 595554004.7485
-   }
-  },
-  {
-   "ticker": "AVUQ",
-   "name": "Avantis U.S. Quality ETF",
-   "is_etf": true,
-   "close": 61.7988,
-   "final_score": 0.6849,
-   "composite": 0.6849,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.733,
-    "momentum": 0.282,
-    "relative_strength": 0.932,
-    "ml_outlier": 0.969
-   },
-   "stats": {
-    "ret_1d": 0.0367,
-    "ret_5d": 0.0341,
-    "ret_20d": -0.0082,
-    "gap_pct": 0.0121,
-    "dist_52w_high": -0.1084,
-    "vol_z": 2.3239,
-    "dollar_vol_ratio": 22.8532,
-    "dollar_volume": 21638232.3299
-   }
-  },
-  {
-   "ticker": "BASG",
-   "name": "Brown Advisory Sustainable Growth ETF",
-   "is_etf": true,
-   "close": 27.2079,
-   "final_score": 0.6694,
-   "composite": 0.6694,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.666,
-    "momentum": 0.281,
-    "relative_strength": 0.95,
-    "ml_outlier": 0.975
-   },
-   "stats": {
-    "ret_1d": 0.0359,
-    "ret_5d": 0.0483,
-    "ret_20d": 0.0141,
-    "gap_pct": 0.0147,
-    "dist_52w_high": -0.0704,
-    "vol_z": 1.9981,
-    "dollar_vol_ratio": 16.4834,
-    "dollar_volume": 8182285.9102
-   }
-  },
-  {
-   "ticker": "ECC",
-   "name": "Eagle Point Credit Company Common Share of Beneficial Interest",
-   "is_etf": false,
-   "close": 2.64,
-   "final_score": 0.6515,
-   "composite": 0.6515,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.511,
-    "momentum": 0.329,
-    "relative_strength": 0.998,
-    "ml_outlier": 0.998
-   },
-   "stats": {
-    "ret_1d": 0.1139,
-    "ret_5d": 0.0435,
-    "ret_20d": 0.1355,
-    "gap_pct": -0.0127,
-    "dist_52w_high": -0.4518,
-    "vol_z": 2.0559,
-    "dollar_vol_ratio": 3.009,
-    "dollar_volume": 10707703.1455
-   }
-  },
-  {
-   "ticker": "SPPP",
-   "name": "Sprott Physical Platinum and Palladium Trust",
-   "is_etf": true,
-   "close": 10.31,
-   "final_score": 0.6455,
-   "composite": 0.6455,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.665,
-    "momentum": 0.343,
-    "relative_strength": 0.766,
-    "ml_outlier": 0.949
-   },
-   "stats": {
-    "ret_1d": 0.032,
-    "ret_5d": 0.0088,
-    "ret_20d": -0.0382,
-    "gap_pct": 0.026,
-    "dist_52w_high": -0.5434,
-    "vol_z": 2.7845,
-    "dollar_vol_ratio": 3.4257,
-    "dollar_volume": 16085301.8047
-   }
-  },
-  {
-   "ticker": "AGOX",
-   "name": "Adaptive Alpha Opportunities ETF",
-   "is_etf": true,
-   "close": 33.55,
-   "final_score": 0.6378,
-   "composite": 0.6378,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.368,
-    "momentum": 0.446,
+    "volume": 0.916,
+    "momentum": 0.273,
     "relative_strength": 0.991,
-    "ml_outlier": 0.977
+    "ml_outlier": 0.992
    },
    "stats": {
-    "ret_1d": 0.0903,
-    "ret_5d": 0.0499,
-    "ret_20d": -0.005,
-    "gap_pct": 0.0341,
-    "dist_52w_high": -0.0544,
-    "vol_z": 1.1688,
-    "dollar_vol_ratio": 3.343,
-    "dollar_volume": 2793372.9365
-   }
-  },
-  {
-   "ticker": "BHFAN",
-   "name": "Brighthouse Financial, Inc. - depositary shares, each representing a 1/1,000th interest in a share of 5.375% Non-Cumulative Preferred Stock, Series C",
-   "is_etf": false,
-   "close": 9.99,
-   "final_score": 0.6355,
-   "composite": 0.6355,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.615,
-    "momentum": 0.181,
-    "relative_strength": 0.995,
-    "ml_outlier": 0.989
-   },
-   "stats": {
-    "ret_1d": 0.11,
-    "ret_5d": 0.0406,
-    "ret_20d": 0.093,
-    "gap_pct": -0.0011,
-    "dist_52w_high": -0.1987,
-    "vol_z": 2.0615,
-    "dollar_vol_ratio": 5.8559,
-    "dollar_volume": 4400295.1992
-   }
-  },
-  {
-   "ticker": "PJUL",
-   "name": "Innovator U.S. Equity Power Buffer ETF - July",
-   "is_etf": true,
-   "close": 48.21,
-   "final_score": 0.6249,
-   "composite": 0.6249,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.78,
-    "momentum": 0.226,
-    "relative_strength": 0.769,
-    "ml_outlier": 0.847
-   },
-   "stats": {
-    "ret_1d": 0.0182,
-    "ret_5d": 0.012,
-    "ret_20d": -0.0078,
-    "gap_pct": 0.0087,
-    "dist_52w_high": -0.0419,
-    "vol_z": 2.9945,
-    "dollar_vol_ratio": 6.0109,
-    "dollar_volume": 8581717.307
-   }
-  },
-  {
-   "ticker": "VCX",
-   "name": "Fundrise Innovation Fund, LLC Common Shares of Limited Liability Company Interests",
-   "is_etf": false,
-   "close": 18.1,
-   "final_score": 0.6216,
-   "composite": 0.6216,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.235,
-    "momentum": 0.506,
-    "relative_strength": 0.997,
-    "ml_outlier": 1.0
-   },
-   "stats": {
-    "ret_1d": 0.1221,
-    "ret_5d": 0.2197,
-    "ret_20d": -0.1682,
-    "gap_pct": 0.0446,
-    "dist_52w_high": -0.9524,
-    "vol_z": 0.9455,
-    "dollar_vol_ratio": 1.6478,
-    "dollar_volume": 14134543.6979
-   }
-  },
-  {
-   "ticker": "MRSK",
-   "name": "Toews Agility Shares Managed Risk ETF",
-   "is_etf": true,
-   "close": 37.24,
-   "final_score": 0.6213,
-   "composite": 0.6213,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.876,
-    "momentum": 0.189,
-    "relative_strength": 0.621,
-    "ml_outlier": 0.889
-   },
-   "stats": {
-    "ret_1d": 0.0131,
-    "ret_5d": 0.0073,
-    "ret_20d": -0.0215,
-    "gap_pct": 0.003,
-    "dist_52w_high": -0.0755,
-    "vol_z": 3.4504,
-    "dollar_vol_ratio": 9.7125,
-    "dollar_volume": 6577701.4965
-   }
-  },
-  {
-   "ticker": "RWTQ",
-   "name": "Redwood Trust, Inc. 9.500% Senior Notes Due 2030",
-   "is_etf": false,
-   "close": 20.4,
-   "final_score": 0.6138,
-   "composite": 0.6138,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.453,
-    "momentum": 0.315,
-    "relative_strength": 0.975,
-    "ml_outlier": 0.943
-   },
-   "stats": {
-    "ret_1d": 0.0603,
-    "ret_5d": 0.0329,
-    "ret_20d": 0.0303,
-    "gap_pct": -0.0021,
-    "dist_52w_high": -0.159,
-    "vol_z": 1.6834,
-    "dollar_vol_ratio": 3.2594,
-    "dollar_volume": 1621330.7697
-   }
-  },
-  {
-   "ticker": "FPAG",
-   "name": "FPA Global Equity ETF",
-   "is_etf": true,
-   "close": 41.23,
-   "final_score": 0.6121,
-   "composite": 0.6121,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.901,
-    "momentum": 0.141,
-    "relative_strength": 0.61,
-    "ml_outlier": 0.887
-   },
-   "stats": {
-    "ret_1d": 0.015,
-    "ret_5d": -0.0027,
-    "ret_20d": -0.0141,
-    "gap_pct": 0.0042,
-    "dist_52w_high": -0.0488,
-    "vol_z": 3.7687,
-    "dollar_vol_ratio": 9.3896,
-    "dollar_volume": 14504012.929
-   }
-  },
-  {
-   "ticker": "HOLA",
-   "name": "JPMorgan International Hedged Equity Laddered Overlay ETF",
-   "is_etf": true,
-   "close": 52.2041,
-   "final_score": 0.6104,
-   "composite": 0.6104,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.949,
-    "momentum": 0.125,
-    "relative_strength": 0.475,
-    "ml_outlier": 0.966
-   },
-   "stats": {
-    "ret_1d": 0.0078,
-    "ret_5d": -0.0031,
-    "ret_20d": -0.0149,
-    "gap_pct": 0.0073,
-    "dist_52w_high": -0.0695,
-    "vol_z": 4.0698,
-    "dollar_vol_ratio": 54.4865,
-    "dollar_volume": 29390648.1592
-   }
-  },
-  {
-   "ticker": "DIEM",
-   "name": "Franklin Emerging Market Core Dividend Tilt Index ETF",
-   "is_etf": true,
-   "close": 38.36,
-   "final_score": 0.6035,
-   "composite": 0.6035,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.586,
-    "momentum": 0.241,
-    "relative_strength": 0.918,
-    "ml_outlier": 0.859
-   },
-   "stats": {
-    "ret_1d": 0.0261,
-    "ret_5d": 0.0242,
-    "ret_20d": 0.0167,
-    "gap_pct": 0.006,
-    "dist_52w_high": -0.1488,
-    "vol_z": 2.0281,
-    "dollar_vol_ratio": 4.9625,
-    "dollar_volume": 3773319.82
-   }
-  },
-  {
-   "ticker": "BUFG",
-   "name": "FT Vest Buffered Allocation Growth ETF",
-   "is_etf": true,
-   "close": 28.73,
-   "final_score": 0.6034,
-   "composite": 0.6034,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.706,
-    "momentum": 0.228,
-    "relative_strength": 0.796,
-    "ml_outlier": 0.82
-   },
-   "stats": {
-    "ret_1d": 0.0196,
-    "ret_5d": 0.014,
-    "ret_20d": -0.011,
-    "gap_pct": 0.0125,
-    "dist_52w_high": -0.0517,
-    "vol_z": 2.6946,
-    "dollar_vol_ratio": 4.8605,
-    "dollar_volume": 2921754.7634
-   }
-  },
-  {
-   "ticker": "STK",
-   "name": "Columbia Seligman Premium Technology Growth Fund Inc",
-   "is_etf": false,
-   "close": 51.09,
-   "final_score": 0.5991,
-   "composite": 0.5991,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.237,
-    "momentum": 0.44,
-    "relative_strength": 0.994,
-    "ml_outlier": 0.986
-   },
-   "stats": {
-    "ret_1d": 0.0593,
-    "ret_5d": 0.0704,
-    "ret_20d": 0.0952,
-    "gap_pct": 0.0224,
-    "dist_52w_high": -0.0984,
-    "vol_z": 0.9241,
-    "dollar_vol_ratio": 1.7307,
-    "dollar_volume": 4493825.3234
-   }
-  },
-  {
-   "ticker": "LRGE",
-   "name": "ClearBridge Large Cap Growth Select ETF",
-   "is_etf": true,
-   "close": 82.5498,
-   "final_score": 0.5828,
-   "composite": 0.5828,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.393,
-    "momentum": 0.283,
-    "relative_strength": 0.972,
-    "ml_outlier": 0.929
-   },
-   "stats": {
-    "ret_1d": 0.0402,
-    "ret_5d": 0.058,
-    "ret_20d": 0.0296,
-    "gap_pct": 0.0162,
-    "dist_52w_high": -0.1131,
-    "vol_z": 1.5306,
-    "dollar_vol_ratio": 2.6833,
-    "dollar_volume": 1394266.0723
-   }
-  },
-  {
-   "ticker": "RJCA",
-   "name": "RJ ClariVest Capital Appreciation ETF",
-   "is_etf": true,
-   "close": 65.7868,
-   "final_score": 0.5764,
-   "composite": 0.5764,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.257,
-    "momentum": 0.434,
-    "relative_strength": 0.947,
-    "ml_outlier": 0.899
-   },
-   "stats": {
-    "ret_1d": 0.0401,
-    "ret_5d": 0.0484,
-    "ret_20d": -0.0026,
-    "gap_pct": 0.0278,
-    "dist_52w_high": -0.1398,
-    "vol_z": 0.9715,
-    "dollar_vol_ratio": 1.9285,
-    "dollar_volume": 1702628.082
-   }
-  },
-  {
-   "ticker": "SRJN",
-   "name": "Spire Inc. 6.375% Junior Subordinated Notes due 2086",
-   "is_etf": false,
-   "close": 20.24,
-   "final_score": 0.5713,
-   "composite": 0.5713,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.596,
-    "momentum": 0.156,
-    "relative_strength": 0.879,
-    "ml_outlier": 0.848
-   },
-   "stats": {
-    "ret_1d": 0.0095,
-    "ret_5d": 0.0412,
-    "ret_20d": 0.0048,
+    "ret_1d": 0.0875,
+    "ret_5d": 0.0513,
+    "ret_20d": 0.0438,
     "gap_pct": 0.0,
-    "dist_52w_high": -0.1475,
-    "vol_z": 2.1375,
-    "dollar_vol_ratio": 4.6038,
-    "dollar_volume": 3159383.0043
-   }
-  },
-  {
-   "ticker": "VRSA",
-   "name": "Versa Bancorp - Common Stock",
-   "is_etf": false,
-   "close": 19.76,
-   "final_score": 0.5702,
-   "composite": 0.5702,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.547,
-    "momentum": 0.233,
-    "relative_strength": 0.72,
-    "ml_outlier": 0.961
+    "dist_52w_high": -0.4053,
+    "vol_z": 4.1657,
+    "dollar_vol_ratio": 8.14,
+    "dollar_volume": 15182209.3431
    },
-   "stats": {
-    "ret_1d": 0.0378,
-    "ret_5d": 0.0389,
-    "ret_20d": -0.1103,
-    "gap_pct": 0.0032,
-    "dist_52w_high": -0.2019,
-    "vol_z": 2.202,
-    "dollar_vol_ratio": 3.1396,
-    "dollar_volume": 6646611.997
+   "options_flow": {
+    "call_volume": 130.0,
+    "put_volume": 132.0,
+    "call_vol_oi_ratio": 1.171,
+    "call_put_ratio": 0.985,
+    "otm_call_share": 0.923
    }
   },
   {
-   "ticker": "MFSG",
-   "name": "MFS Active Growth ETF",
+   "ticker": "FAD",
+   "name": "First Trust Multi Cap Growth AlphaDEX Fund",
    "is_etf": true,
-   "close": 27.58,
-   "final_score": 0.5676,
-   "composite": 0.5676,
-   "options_bonus": 0.0,
+   "close": 176.55,
+   "final_score": 0.683,
+   "composite": 0.623,
+   "options_bonus": 0.06,
    "signals": {
-    "volume": 0.24,
-    "momentum": 0.43,
-    "relative_strength": 0.949,
-    "ml_outlier": 0.884
+    "volume": 0.679,
+    "momentum": 0.193,
+    "relative_strength": 0.932,
+    "ml_outlier": 0.876
    },
    "stats": {
-    "ret_1d": 0.0419,
-    "ret_5d": 0.0467,
-    "ret_20d": 0.0004,
-    "gap_pct": 0.0242,
-    "dist_52w_high": -0.1219,
-    "vol_z": 0.8144,
-    "dollar_vol_ratio": 1.9839,
-    "dollar_volume": 5902119.9837
+    "ret_1d": 0.0106,
+    "ret_5d": 0.0417,
+    "ret_20d": 0.0616,
+    "gap_pct": -0.0012,
+    "dist_52w_high": -0.1163,
+    "vol_z": 2.8096,
+    "dollar_vol_ratio": 3.6525,
+    "dollar_volume": 7743659.6839
+   },
+   "options_flow": {
+    "call_volume": 12.0,
+    "put_volume": 0.0,
+    "call_vol_oi_ratio": 1.0,
+    "call_put_ratio": 12000000000.0,
+    "otm_call_share": 1.0
    }
   },
   {
-   "ticker": "GGT",
-   "name": "Gabelli Multi-Media Trust, Inc. (The) Common Stock",
-   "is_etf": false,
-   "close": 3.84,
-   "final_score": 0.5636,
-   "composite": 0.5636,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.113,
-    "momentum": 0.472,
-    "relative_strength": 0.989,
-    "ml_outlier": 0.952
-   },
-   "stats": {
-    "ret_1d": 0.0463,
-    "ret_5d": 0.0492,
-    "ret_20d": 0.0961,
-    "gap_pct": -0.0027,
-    "dist_52w_high": -0.0054,
-    "vol_z": -0.0155,
-    "dollar_vol_ratio": 1.1285,
-    "dollar_volume": 1057570.5364
-   }
-  },
-  {
-   "ticker": "HBTA",
-   "name": "Horizon Expedition Plus ETF",
+   "ticker": "SPBU",
+   "name": "AllianzIM Buffer15 Uncapped Allocation ETF",
    "is_etf": true,
-   "close": 28.66,
-   "final_score": 0.5632,
-   "composite": 0.5632,
+   "close": 29.33,
+   "final_score": 0.6822,
+   "composite": 0.6822,
    "options_bonus": 0.0,
    "signals": {
-    "volume": 0.151,
-    "momentum": 0.464,
-    "relative_strength": 0.971,
-    "ml_outlier": 0.923
+    "volume": 0.974,
+    "momentum": 0.172,
+    "relative_strength": 0.729,
+    "ml_outlier": 0.963
    },
    "stats": {
-    "ret_1d": 0.0548,
-    "ret_5d": 0.0536,
-    "ret_20d": -0.002,
-    "gap_pct": 0.0221,
-    "dist_52w_high": -0.1502,
-    "vol_z": 0.4311,
-    "dollar_vol_ratio": 1.2245,
-    "dollar_volume": 753672.016
-   }
-  },
-  {
-   "ticker": "MLRG",
-   "name": "iShares MSCI USA ETF",
-   "is_etf": true,
-   "close": 99.2,
-   "final_score": 0.5595,
-   "composite": 0.5595,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.46,
-    "momentum": 0.269,
-    "relative_strength": 0.885,
-    "ml_outlier": 0.819
-   },
-   "stats": {
-    "ret_1d": 0.031,
-    "ret_5d": 0.0203,
-    "ret_20d": -0.0159,
-    "gap_pct": 0.0121,
-    "dist_52w_high": -0.0785,
-    "vol_z": 1.3284,
-    "dollar_vol_ratio": 5.0908,
-    "dollar_volume": 6317055.8057
-   }
-  },
-  {
-   "ticker": "LGDS",
-   "name": "JPMorgan Fundamental Data Science Large Growth ETF",
-   "is_etf": true,
-   "close": 44.12,
-   "final_score": 0.558,
-   "composite": 0.558,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.151,
-    "momentum": 0.457,
-    "relative_strength": 0.966,
-    "ml_outlier": 0.912
-   },
-   "stats": {
-    "ret_1d": 0.0477,
-    "ret_5d": 0.0536,
-    "ret_20d": -0.0057,
-    "gap_pct": 0.0204,
-    "dist_52w_high": -0.1462,
-    "vol_z": 0.1999,
-    "dollar_vol_ratio": 1.5261,
-    "dollar_volume": 1281024.169
-   }
-  },
-  {
-   "ticker": "VAIE",
-   "name": "VegaShares US Equity Autocallable Income ETF",
-   "is_etf": true,
-   "close": 19.87,
-   "final_score": 0.5561,
-   "composite": 0.5561,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.193,
-    "momentum": 0.433,
-    "relative_strength": 0.929,
-    "ml_outlier": 0.913
-   },
-   "stats": {
-    "ret_1d": 0.0463,
-    "ret_5d": 0.0295,
-    "ret_20d": -0.0334,
-    "gap_pct": 0.0284,
-    "dist_52w_high": -0.178,
-    "vol_z": 0.598,
-    "dollar_vol_ratio": 1.6266,
-    "dollar_volume": 952547.9702
-   }
-  },
-  {
-   "ticker": "CVLC",
-   "name": "Calvert US Large-Cap Core Responsible Index ETF",
-   "is_etf": true,
-   "close": 88.91,
-   "final_score": 0.5535,
-   "composite": 0.5535,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.49,
-    "momentum": 0.251,
-    "relative_strength": 0.87,
-    "ml_outlier": 0.786
-   },
-   "stats": {
-    "ret_1d": 0.0306,
-    "ret_5d": 0.0195,
-    "ret_20d": -0.0178,
-    "gap_pct": 0.0181,
-    "dist_52w_high": -0.0899,
-    "vol_z": 1.8582,
-    "dollar_vol_ratio": 3.336,
-    "dollar_volume": 6783833.2794
-   }
-  },
-  {
-   "ticker": "BST",
-   "name": "BlackRock Science and Technology Trust Common Shares of Beneficial Interest",
-   "is_etf": false,
-   "close": 43.58,
-   "final_score": 0.5534,
-   "composite": 0.5534,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.143,
-    "momentum": 0.407,
-    "relative_strength": 0.986,
-    "ml_outlier": 0.955
-   },
-   "stats": {
-    "ret_1d": 0.0489,
-    "ret_5d": 0.0621,
-    "ret_20d": 0.0614,
-    "gap_pct": 0.0214,
-    "dist_52w_high": -0.0911,
-    "vol_z": 0.3159,
-    "dollar_vol_ratio": 1.253,
-    "dollar_volume": 5328526.8239
-   }
-  },
-  {
-   "ticker": "MCHPP",
-   "name": "Microchip Technology Incorporated - Depositary Shares Each Representing a 1/20th Interest in a Share of 7.50% Series A Mandatory Convertible Preferred Stock",
-   "is_etf": false,
-   "close": 55.25,
-   "final_score": 0.5522,
-   "composite": 0.5522,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.084,
-    "momentum": 0.433,
-    "relative_strength": 0.992,
-    "ml_outlier": 0.994
-   },
-   "stats": {
-    "ret_1d": 0.0582,
-    "ret_5d": 0.091,
-    "ret_20d": 0.0619,
-    "gap_pct": 0.0253,
-    "dist_52w_high": -0.3346,
-    "vol_z": -0.1811,
-    "dollar_vol_ratio": 0.7504,
-    "dollar_volume": 3411300.75
-   }
-  },
-  {
-   "ticker": "PGRO",
-   "name": "Putnam Focused Large Cap Growth ETF",
-   "is_etf": true,
-   "close": 43.66,
-   "final_score": 0.5492,
-   "composite": 0.5492,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.138,
-    "momentum": 0.453,
-    "relative_strength": 0.954,
-    "ml_outlier": 0.906
-   },
-   "stats": {
-    "ret_1d": 0.041,
-    "ret_5d": 0.0489,
-    "ret_20d": 0.0074,
-    "gap_pct": 0.0274,
-    "dist_52w_high": -0.1185,
-    "vol_z": 0.2962,
-    "dollar_vol_ratio": 1.1977,
-    "dollar_volume": 809063.4572
-   }
-  },
-  {
-   "ticker": "YNOT",
-   "name": "Horizon Digital Frontier ETF",
-   "is_etf": true,
-   "close": 27.926,
-   "final_score": 0.5471,
-   "composite": 0.5471,
-   "options_bonus": 0.0,
-   "signals": {
-    "volume": 0.075,
-    "momentum": 0.446,
-    "relative_strength": 0.981,
-    "ml_outlier": 0.972
-   },
-   "stats": {
-    "ret_1d": 0.0512,
-    "ret_5d": 0.0683,
-    "ret_20d": 0.0238,
-    "gap_pct": 0.0268,
-    "dist_52w_high": -0.2013,
-    "vol_z": -0.438,
-    "dollar_vol_ratio": 0.8084,
-    "dollar_volume": 516742.715
+    "ret_1d": 0.0096,
+    "ret_5d": 0.0198,
+    "ret_20d": 0.0083,
+    "gap_pct": 0.0034,
+    "dist_52w_high": -0.059,
+    "vol_z": 4.6921,
+    "dollar_vol_ratio": 34.8108,
+    "dollar_volume": 26709452.4205
    }
   },
   {
    "ticker": "GDEC",
    "name": "FT Vest U.S. Equity Moderate Buffer ETF - December",
    "is_etf": true,
-   "close": 39.42,
-   "final_score": 0.5465,
-   "composite": 0.5465,
+   "close": 40.01,
+   "final_score": 0.6783,
+   "composite": 0.6783,
    "options_bonus": 0.0,
    "signals": {
-    "volume": 0.425,
-    "momentum": 0.275,
-    "relative_strength": 0.856,
+    "volume": 0.853,
+    "momentum": 0.205,
+    "relative_strength": 0.84,
+    "ml_outlier": 0.964
+   },
+   "stats": {
+    "ret_1d": 0.015,
+    "ret_5d": 0.0313,
+    "ret_20d": 0.0113,
+    "gap_pct": -0.002,
+    "dist_52w_high": -0.0279,
+    "vol_z": 3.0288,
+    "dollar_vol_ratio": 54.0478,
+    "dollar_volume": 33791724.4024
+   }
+  },
+  {
+   "ticker": "IMCB",
+   "name": "iShares Morningstar Mid-Cap ETF",
+   "is_etf": true,
+   "close": 95.42,
+   "final_score": 0.6638,
+   "composite": 0.6638,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.883,
+    "momentum": 0.186,
+    "relative_strength": 0.826,
+    "ml_outlier": 0.89
+   },
+   "stats": {
+    "ret_1d": 0.011,
+    "ret_5d": 0.0218,
+    "ret_20d": 0.0263,
+    "gap_pct": 0.0013,
+    "dist_52w_high": -0.0483,
+    "vol_z": 3.8292,
+    "dollar_vol_ratio": 7.0338,
+    "dollar_volume": 26664355.1283
+   }
+  },
+  {
+   "ticker": "BASG",
+   "name": "Brown Advisory Sustainable Growth ETF",
+   "is_etf": true,
+   "close": 27.5641,
+   "final_score": 0.6413,
+   "composite": 0.6413,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.7,
+    "momentum": 0.186,
+    "relative_strength": 0.941,
+    "ml_outlier": 0.936
+   },
+   "stats": {
+    "ret_1d": 0.0131,
+    "ret_5d": 0.0498,
+    "ret_20d": 0.0513,
+    "gap_pct": 0.0008,
+    "dist_52w_high": -0.0582,
+    "vol_z": 2.1528,
+    "dollar_vol_ratio": 21.0765,
+    "dollar_volume": 11687454.1536
+   }
+  },
+  {
+   "ticker": "KBDC",
+   "name": "Kayne Anderson BDC, Inc. Common Stock",
+   "is_etf": false,
+   "close": 12.12,
+   "final_score": 0.6386,
+   "composite": 0.6386,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.873,
+    "momentum": 0.143,
+    "relative_strength": 0.795,
+    "ml_outlier": 0.874
+   },
+   "stats": {
+    "ret_1d": 0.0125,
+    "ret_5d": 0.028,
+    "ret_20d": 0.0017,
+    "gap_pct": 0.0033,
+    "dist_52w_high": -0.1576,
+    "vol_z": 4.0114,
+    "dollar_vol_ratio": 5.7987,
+    "dollar_volume": 26548787.0293
+   }
+  },
+  {
+   "ticker": "HIS",
+   "name": "Humilis US Focused Opportunities ETF",
+   "is_etf": true,
+   "close": 25.4007,
+   "final_score": 0.6344,
+   "composite": 0.6344,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.714,
+    "momentum": 0.21,
+    "relative_strength": 0.888,
+    "ml_outlier": 0.899
+   },
+   "stats": {
+    "ret_1d": 0.0181,
+    "ret_5d": 0.0347,
+    "ret_20d": 0.0197,
+    "gap_pct": 0.0024,
+    "dist_52w_high": -0.0547,
+    "vol_z": 2.3241,
+    "dollar_vol_ratio": 10.4355,
+    "dollar_volume": 17634384.9066
+   }
+  },
+  {
+   "ticker": "VRSA",
+   "name": "Versa Bancorp - Common Stock",
+   "is_etf": false,
+   "close": 19.79,
+   "final_score": 0.6261,
+   "composite": 0.5661,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.642,
+    "momentum": 0.177,
+    "relative_strength": 0.63,
+    "ml_outlier": 0.972
+   },
+   "stats": {
+    "ret_1d": 0.0015,
+    "ret_5d": 0.051,
+    "ret_20d": -0.0426,
+    "gap_pct": -0.0349,
+    "dist_52w_high": -0.2007,
+    "vol_z": 2.5176,
+    "dollar_vol_ratio": 3.9171,
+    "dollar_volume": 8292524.9236
+   },
+   "options_flow": {
+    "call_volume": 103.0,
+    "put_volume": 0.0,
+    "call_vol_oi_ratio": 0.512,
+    "call_put_ratio": 103000000000.0,
+    "otm_call_share": 0.99
+   }
+  },
+  {
+   "ticker": "SCEP",
+   "name": "Sterling Capital Hedged Equity Premium Income ETF",
+   "is_etf": true,
+   "close": 23.96,
+   "final_score": 0.6038,
+   "composite": 0.6038,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.87,
+    "momentum": 0.131,
+    "relative_strength": 0.691,
     "ml_outlier": 0.827
    },
    "stats": {
-    "ret_1d": 0.0296,
-    "ret_5d": 0.0159,
-    "ret_20d": -0.0173,
-    "gap_pct": 0.0074,
-    "dist_52w_high": -0.0423,
-    "vol_z": 1.1445,
-    "dollar_vol_ratio": 4.8814,
-    "dollar_volume": 2914596.4046
+    "ret_1d": 0.0067,
+    "ret_5d": 0.0174,
+    "ret_20d": 0.0105,
+    "gap_pct": 0.0017,
+    "dist_52w_high": -0.0492,
+    "vol_z": 3.6818,
+    "dollar_vol_ratio": 6.893,
+    "dollar_volume": 5045328.8872
    }
   },
   {
-   "ticker": "TWN",
-   "name": "Taiwan Fund, Inc. (The) Common Stock",
+   "ticker": "MIY",
+   "name": "Blackrock MuniYield Michigan Quality Fund, Inc. Common Stock",
    "is_etf": false,
-   "close": 78.1,
-   "final_score": 0.5443,
-   "composite": 0.5443,
+   "close": 11.6,
+   "final_score": 0.596,
+   "composite": 0.596,
    "options_bonus": 0.0,
    "signals": {
-    "volume": 0.257,
-    "momentum": 0.245,
-    "relative_strength": 0.988,
-    "ml_outlier": 0.981
+    "volume": 0.554,
+    "momentum": 0.239,
+    "relative_strength": 0.862,
+    "ml_outlier": 0.928
    },
    "stats": {
-    "ret_1d": 0.0554,
-    "ret_5d": 0.0575,
-    "ret_20d": 0.0541,
-    "gap_pct": 0.033,
-    "dist_52w_high": -0.2693,
-    "vol_z": 1.1005,
-    "dollar_vol_ratio": 1.6481,
-    "dollar_volume": 3346038.2346
+    "ret_1d": 0.0311,
+    "ret_5d": 0.0293,
+    "ret_20d": -0.0188,
+    "gap_pct": -0.0124,
+    "dist_52w_high": -0.0709,
+    "vol_z": 2.2312,
+    "dollar_vol_ratio": 3.1802,
+    "dollar_volume": 2254842.8742
    }
   },
   {
-   "ticker": "FLCG",
-   "name": "Federated Hermes MDT Large Cap Growth ETF",
-   "is_etf": true,
-   "close": 31.58,
-   "final_score": 0.5423,
-   "composite": 0.5423,
+   "ticker": "BHFAN",
+   "name": "Brighthouse Financial, Inc. - depositary shares, each representing a 1/1,000th interest in a share of 5.375% Non-Cumulative Preferred Stock, Series C",
+   "is_etf": false,
+   "close": 10.09,
+   "final_score": 0.5917,
+   "composite": 0.5917,
    "options_bonus": 0.0,
    "signals": {
-    "volume": 0.279,
-    "momentum": 0.291,
-    "relative_strength": 0.963,
-    "ml_outlier": 0.895
+    "volume": 0.414,
+    "momentum": 0.227,
+    "relative_strength": 0.998,
+    "ml_outlier": 0.998
    },
    "stats": {
-    "ret_1d": 0.0467,
-    "ret_5d": 0.0513,
-    "ret_20d": -0.0003,
-    "gap_pct": 0.0199,
-    "dist_52w_high": -0.1374,
-    "vol_z": 0.8732,
-    "dollar_vol_ratio": 2.4818,
-    "dollar_volume": 10793443.9539
+    "ret_1d": 0.01,
+    "ret_5d": 0.2215,
+    "ret_20d": 0.1267,
+    "gap_pct": -0.0143,
+    "dist_52w_high": -0.1907,
+    "vol_z": 1.3959,
+    "dollar_vol_ratio": 3.5232,
+    "dollar_volume": 2647434.42
+   }
+  },
+  {
+   "ticker": "CVSB",
+   "name": "Calvert Ultra-Short Investment Grade ETF",
+   "is_etf": true,
+   "close": 50.54,
+   "final_score": 0.5825,
+   "composite": 0.5825,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.78,
+    "momentum": 0.315,
+    "relative_strength": 0.467,
+    "ml_outlier": 0.804
+   },
+   "stats": {
+    "ret_1d": 0.0012,
+    "ret_5d": 0.0011,
+    "ret_20d": 0.0042,
+    "gap_pct": 0.0004,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.758,
+    "dollar_vol_ratio": 8.8306,
+    "dollar_volume": 8439876.9129
+   }
+  },
+  {
+   "ticker": "JSML",
+   "name": "Janus Henderson Small Cap Growth Alpha ETF",
+   "is_etf": true,
+   "close": 86.7049,
+   "final_score": 0.578,
+   "composite": 0.578,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.66,
+    "momentum": 0.165,
+    "relative_strength": 0.823,
+    "ml_outlier": 0.83
+   },
+   "stats": {
+    "ret_1d": 0.0073,
+    "ret_5d": 0.0201,
+    "ret_20d": 0.036,
+    "gap_pct": 0.002,
+    "dist_52w_high": -0.0689,
+    "vol_z": 2.2414,
+    "dollar_vol_ratio": 6.4046,
+    "dollar_volume": 12489667.8168
+   }
+  },
+  {
+   "ticker": "HPI",
+   "name": "John Hancock Preferred Income Fund Common Shares of Beneficial Interest",
+   "is_etf": false,
+   "close": 12.65,
+   "final_score": 0.5693,
+   "composite": 0.5693,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.538,
+    "momentum": 0.199,
+    "relative_strength": 0.925,
+    "ml_outlier": 0.815
+   },
+   "stats": {
+    "ret_1d": 0.0161,
+    "ret_5d": 0.0403,
+    "ret_20d": 0.0415,
+    "gap_pct": 0.0008,
+    "dist_52w_high": -0.1884,
+    "vol_z": 2.3597,
+    "dollar_vol_ratio": 2.4723,
+    "dollar_volume": 3946711.331
+   }
+  },
+  {
+   "ticker": "CHI",
+   "name": "Calamos Convertible Opportunities and Income Fund - Closed End Fund",
+   "is_etf": false,
+   "close": 9.83,
+   "final_score": 0.5689,
+   "composite": 0.5689,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.539,
+    "momentum": 0.212,
+    "relative_strength": 0.868,
+    "ml_outlier": 0.851
+   },
+   "stats": {
+    "ret_1d": 0.024,
+    "ret_5d": 0.0353,
+    "ret_20d": -0.0052,
+    "gap_pct": 0.0031,
+    "dist_52w_high": -0.2348,
+    "vol_z": 2.1819,
+    "dollar_vol_ratio": 3.0705,
+    "dollar_volume": 6466183.7798
+   }
+  },
+  {
+   "ticker": "CET",
+   "name": "Central Securities Corporation Common Stock",
+   "is_etf": false,
+   "close": 54.3,
+   "final_score": 0.5572,
+   "composite": 0.5572,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.184,
+    "momentum": 0.462,
+    "relative_strength": 0.947,
+    "ml_outlier": 0.869
+   },
+   "stats": {
+    "ret_1d": 0.0245,
+    "ret_5d": 0.043,
+    "ret_20d": 0.041,
+    "gap_pct": 0.0119,
+    "dist_52w_high": 0.0,
+    "vol_z": 0.6723,
+    "dollar_vol_ratio": 1.3677,
+    "dollar_volume": 1810307.6746
+   }
+  },
+  {
+   "ticker": "AEFC",
+   "name": "Aegon Funding Company LLC 5.10% Subordinated Notes due 2049",
+   "is_etf": false,
+   "close": 18.14,
+   "final_score": 0.557,
+   "composite": 0.557,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.541,
+    "momentum": 0.14,
+    "relative_strength": 0.921,
+    "ml_outlier": 0.843
+   },
+   "stats": {
+    "ret_1d": 0.0208,
+    "ret_5d": 0.0254,
+    "ret_20d": 0.0502,
+    "gap_pct": -0.0028,
+    "dist_52w_high": -0.047,
+    "vol_z": 1.9341,
+    "dollar_vol_ratio": 4.1631,
+    "dollar_volume": 4534401.2274
+   }
+  },
+  {
+   "ticker": "DDSQ",
+   "name": "Innovator Equity Dual Directional 5 Buffer ETF - Quarterly",
+   "is_etf": true,
+   "close": 21.78,
+   "final_score": 0.5517,
+   "composite": 0.5517,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.294,
+    "momentum": 0.442,
+    "relative_strength": 0.907,
+    "ml_outlier": 0.748
+   },
+   "stats": {
+    "ret_1d": 0.0144,
+    "ret_5d": 0.0357,
+    "ret_20d": 0.0376,
+    "gap_pct": 0.0025,
+    "dist_52w_high": 0.0,
+    "vol_z": 0.8827,
+    "dollar_vol_ratio": 2.7275,
+    "dollar_volume": 1356262.4228
+   }
+  },
+  {
+   "ticker": "VCX",
+   "name": "Fundrise Innovation Fund, LLC Common Shares of Limited Liability Company Interests",
+   "is_etf": false,
+   "close": 18.78,
+   "final_score": 0.544,
+   "composite": 0.5215,
+   "options_bonus": 0.0225,
+   "signals": {
+    "volume": 0.145,
+    "momentum": 0.26,
+    "relative_strength": 1.0,
+    "ml_outlier": 1.0
+   },
+   "stats": {
+    "ret_1d": 0.0376,
+    "ret_5d": 0.2732,
+    "ret_20d": 0.0738,
+    "gap_pct": -0.0077,
+    "dist_52w_high": -0.9506,
+    "vol_z": 0.363,
+    "dollar_vol_ratio": 1.2157,
+    "dollar_volume": 10464967.5826
+   },
+   "options_flow": {
+    "call_volume": 1270.0,
+    "put_volume": 504.0,
+    "call_vol_oi_ratio": 0.083,
+    "call_put_ratio": 2.52,
+    "otm_call_share": 0.913
+   }
+  },
+  {
+   "ticker": "GGT",
+   "name": "Gabelli Multi-Media Trust, Inc. (The) Common Stock",
+   "is_etf": false,
+   "close": 3.93,
+   "final_score": 0.5417,
+   "composite": 0.5417,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.134,
+    "momentum": 0.386,
+    "relative_strength": 0.983,
+    "ml_outlier": 0.946
+   },
+   "stats": {
+    "ret_1d": 0.0234,
+    "ret_5d": 0.0536,
+    "ret_20d": 0.1155,
+    "gap_pct": 0.0,
+    "dist_52w_high": 0.0,
+    "vol_z": 0.1706,
+    "dollar_vol_ratio": 1.275,
+    "dollar_volume": 1194826.1303
+   }
+  },
+  {
+   "ticker": "BHFAO",
+   "name": "Brighthouse Financial, Inc. - Depositary Shares, each representing a 1/1,000th interest in a share of 6.750% Non-Cumulative Preferred Stock, Series B",
+   "is_etf": false,
+   "close": 11.98,
+   "final_score": 0.5415,
+   "composite": 0.5415,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.261,
+    "momentum": 0.224,
+    "relative_strength": 0.994,
+    "ml_outlier": 0.988
+   },
+   "stats": {
+    "ret_1d": 0.011,
+    "ret_5d": 0.1757,
+    "ret_20d": 0.0792,
+    "gap_pct": -0.0084,
+    "dist_52w_high": -0.2429,
+    "vol_z": 0.8752,
+    "dollar_vol_ratio": 2.1882,
+    "dollar_volume": 1393441.6668
+   }
+  },
+  {
+   "ticker": "BHFAP",
+   "name": "Brighthouse Financial, Inc. - Depositary Shares 6.6% Non-Cumulative Preferred Stock, Series A",
+   "is_etf": false,
+   "close": 11.81,
+   "final_score": 0.5388,
+   "composite": 0.5388,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.254,
+    "momentum": 0.221,
+    "relative_strength": 0.995,
+    "ml_outlier": 0.986
+   },
+   "stats": {
+    "ret_1d": 0.0068,
+    "ret_5d": 0.1822,
+    "ret_20d": 0.0807,
+    "gap_pct": -0.0017,
+    "dist_52w_high": -0.2304,
+    "vol_z": 0.8838,
+    "dollar_vol_ratio": 2.067,
+    "dollar_volume": 1219547.8833
+   }
+  },
+  {
+   "ticker": "HFRO",
+   "name": "Highland Opportunities and Income Fund Common Shares of Beneficial Interest",
+   "is_etf": false,
+   "close": 4.96,
+   "final_score": 0.5385,
+   "composite": 0.5385,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.516,
+    "momentum": 0.161,
+    "relative_strength": 0.725,
+    "ml_outlier": 0.952
+   },
+   "stats": {
+    "ret_1d": 0.0464,
+    "ret_5d": -0.0178,
+    "ret_20d": -0.0274,
+    "gap_pct": 0.0084,
+    "dist_52w_high": -0.3341,
+    "vol_z": 2.1096,
+    "dollar_vol_ratio": 2.9011,
+    "dollar_volume": 2141003.8565
+   }
+  },
+  {
+   "ticker": "GAM",
+   "name": "General American Investors, Inc. Common Stock",
+   "is_etf": false,
+   "close": 54.69,
+   "final_score": 0.5368,
+   "composite": 0.5368,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.624,
+    "momentum": 0.179,
+    "relative_strength": 0.757,
+    "ml_outlier": 0.723
+   },
+   "stats": {
+    "ret_1d": 0.0165,
+    "ret_5d": 0.0154,
+    "ret_20d": 0.0037,
+    "gap_pct": 0.0058,
+    "dist_52w_high": -0.0919,
+    "vol_z": 2.4226,
+    "dollar_vol_ratio": 3.887,
+    "dollar_volume": 4937303.696
    }
   },
   {
    "ticker": "GAB",
    "name": "Gabelli Equity Trust, Inc. (The) Common Stock",
    "is_etf": false,
-   "close": 5.15,
-   "final_score": 0.5408,
-   "composite": 0.5408,
+   "close": 5.19,
+   "final_score": 0.5342,
+   "composite": 0.5342,
    "options_bonus": 0.0,
    "signals": {
-    "volume": 0.483,
-    "momentum": 0.217,
-    "relative_strength": 0.906,
-    "ml_outlier": 0.748
+    "volume": 0.506,
+    "momentum": 0.152,
+    "relative_strength": 0.86,
+    "ml_outlier": 0.823
    },
    "stats": {
-    "ret_1d": 0.0239,
-    "ret_5d": 0.0178,
-    "ret_20d": 0.0217,
-    "gap_pct": 0.002,
-    "dist_52w_high": -0.0866,
-    "vol_z": 2.0852,
-    "dollar_vol_ratio": 2.4265,
-    "dollar_volume": 11177410.857
+    "ret_1d": 0.0078,
+    "ret_5d": 0.0237,
+    "ret_20d": 0.0478,
+    "gap_pct": 0.0117,
+    "dist_52w_high": -0.0795,
+    "vol_z": 2.1888,
+    "dollar_vol_ratio": 2.4785,
+    "dollar_volume": 11417268.3359
    }
   },
   {
-   "ticker": "SREA",
-   "name": "DBA Sempra 5.750% Junior Subordinated Notes due 2079",
+   "ticker": "SDHY",
+   "name": "PGIM Short Duration High Yield Opportunities Fund Common Shares",
    "is_etf": false,
-   "close": 17.88,
-   "final_score": 0.536,
-   "composite": 0.536,
+   "close": 14.92,
+   "final_score": 0.5326,
+   "composite": 0.5326,
    "options_bonus": 0.0,
    "signals": {
-    "volume": 0.519,
-    "momentum": 0.127,
-    "relative_strength": 0.85,
-    "ml_outlier": 0.861
+    "volume": 0.908,
+    "momentum": 0.013,
+    "relative_strength": 0.409,
+    "ml_outlier": 0.872
    },
    "stats": {
-    "ret_1d": 0.0017,
-    "ret_5d": 0.0284,
-    "ret_20d": 0.0307,
-    "gap_pct": -0.0067,
-    "dist_52w_high": -0.1685,
-    "vol_z": 2.0933,
-    "dollar_vol_ratio": 3.0226,
-    "dollar_volume": 4524980.7876
+    "ret_1d": 0.004,
+    "ret_5d": -0.0047,
+    "ret_20d": 0.0005,
+    "gap_pct": 0.0027,
+    "dist_52w_high": -0.0591,
+    "vol_z": 4.7756,
+    "dollar_vol_ratio": 5.9723,
+    "dollar_volume": 6178207.9116
    }
   },
   {
-   "ticker": "BHFAM",
-   "name": "Brighthouse Financial, Inc. - Depositary shares each representing a 1/1,000th Interest in a Share of 4.625% Non-Cumulative Preferred Stock, Series D",
+   "ticker": "TCPB",
+   "name": "Thrivent Core Plus Bond ETF",
+   "is_etf": true,
+   "close": 48.9562,
+   "final_score": 0.532,
+   "composite": 0.532,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.875,
+    "momentum": 0.028,
+    "relative_strength": 0.446,
+    "ml_outlier": 0.858
+   },
+   "stats": {
+    "ret_1d": 0.0015,
+    "ret_5d": -0.0026,
+    "ret_20d": 0.0066,
+    "gap_pct": -0.0011,
+    "dist_52w_high": -0.023,
+    "vol_z": 3.391,
+    "dollar_vol_ratio": 10.8922,
+    "dollar_volume": 14443009.0634
+   }
+  },
+  {
+   "ticker": "CCD",
+   "name": "Calamos Dynamic Convertible & Income Fund - Closed End Fund",
    "is_etf": false,
-   "close": 9.54,
-   "final_score": 0.5356,
-   "composite": 0.5356,
+   "close": 20.39,
+   "final_score": 0.5318,
+   "composite": 0.5318,
    "options_bonus": 0.0,
    "signals": {
-    "volume": 0.332,
-    "momentum": 0.126,
-    "relative_strength": 1.0,
-    "ml_outlier": 0.992
+    "volume": 0.187,
+    "momentum": 0.278,
+    "relative_strength": 0.988,
+    "ml_outlier": 0.974
    },
    "stats": {
-    "ret_1d": 0.1536,
-    "ret_5d": 0.0347,
-    "ret_20d": 0.146,
-    "gap_pct": 0.0073,
-    "dist_52w_high": -0.1539,
-    "vol_z": 1.2207,
-    "dollar_vol_ratio": 2.5377,
-    "dollar_volume": 1357999.9146
+    "ret_1d": 0.0499,
+    "ret_5d": 0.0617,
+    "ret_20d": 0.0869,
+    "gap_pct": 0.0,
+    "dist_52w_high": -0.1962,
+    "vol_z": 0.7144,
+    "dollar_vol_ratio": 1.3328,
+    "dollar_volume": 2284577.0916
    }
   },
   {
-   "ticker": "BLUC",
-   "name": "Bluemonte Large Cap Core ETF",
-   "is_etf": true,
-   "close": 29.76,
-   "final_score": 0.5351,
-   "composite": 0.5351,
+   "ticker": "RILYZ",
+   "name": "BRC Group Holdings, Inc. - 5.25% Senior Notes due 2028",
+   "is_etf": false,
+   "close": 15.59,
+   "final_score": 0.5303,
+   "composite": 0.5303,
    "options_bonus": 0.0,
    "signals": {
-    "volume": 0.191,
-    "momentum": 0.431,
-    "relative_strength": 0.913,
-    "ml_outlier": 0.83
+    "volume": 0.136,
+    "momentum": 0.302,
+    "relative_strength": 0.997,
+    "ml_outlier": 0.997
    },
    "stats": {
-    "ret_1d": 0.0348,
-    "ret_5d": 0.0266,
-    "ret_20d": -0.0146,
-    "gap_pct": 0.0243,
-    "dist_52w_high": -0.091,
-    "vol_z": 0.7024,
-    "dollar_vol_ratio": 1.4173,
-    "dollar_volume": 1543621.4519
+    "ret_1d": 0.094,
+    "ret_5d": 0.143,
+    "ret_20d": 0.015,
+    "gap_pct": 0.0126,
+    "dist_52w_high": -0.245,
+    "vol_z": 0.3161,
+    "dollar_vol_ratio": 1.1328,
+    "dollar_volume": 547193.4154
    }
   },
   {
-   "ticker": "BUFT",
-   "name": "FT Vest Buffered Allocation Defensive ETF",
-   "is_etf": true,
-   "close": 26.28,
-   "final_score": 0.5337,
-   "composite": 0.5337,
+   "ticker": "RLTY",
+   "name": "Cohen & Steers Real Estate Opportunities and Income Fund Common Shares of Beneficial Interest",
+   "is_etf": false,
+   "close": 14.52,
+   "final_score": 0.5295,
+   "composite": 0.5295,
    "options_bonus": 0.0,
    "signals": {
-    "volume": 0.163,
-    "momentum": 0.505,
-    "relative_strength": 0.859,
-    "ml_outlier": 0.807
+    "volume": 0.551,
+    "momentum": 0.159,
+    "relative_strength": 0.866,
+    "ml_outlier": 0.715
    },
    "stats": {
-    "ret_1d": 0.0234,
-    "ret_5d": 0.0149,
-    "ret_20d": 0.0032,
-    "gap_pct": 0.0148,
-    "dist_52w_high": -0.0117,
-    "vol_z": 0.4784,
-    "dollar_vol_ratio": 1.3441,
-    "dollar_volume": 678654.7377
+    "ret_1d": 0.0154,
+    "ret_5d": 0.0197,
+    "ret_20d": 0.0395,
+    "gap_pct": 0.0,
+    "dist_52w_high": -0.0704,
+    "vol_z": 2.4327,
+    "dollar_vol_ratio": 2.4605,
+    "dollar_volume": 2411510.716
+   }
+  },
+  {
+   "ticker": "BSCA",
+   "name": "Invesco BulletShares 2036 Corporate Bond ETF",
+   "is_etf": true,
+   "close": 19.255,
+   "final_score": 0.5272,
+   "composite": 0.5272,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.806,
+    "momentum": 0.042,
+    "relative_strength": 0.519,
+    "ml_outlier": 0.844
+   },
+   "stats": {
+    "ret_1d": 0.0029,
+    "ret_5d": -0.0018,
+    "ret_20d": 0.0102,
+    "gap_pct": 0.0021,
+    "dist_52w_high": -0.0292,
+    "vol_z": 2.8365,
+    "dollar_vol_ratio": 11.2526,
+    "dollar_volume": 12504697.085
+   }
+  },
+  {
+   "ticker": "STK",
+   "name": "Columbia Seligman Premium Technology Growth Fund Inc",
+   "is_etf": false,
+   "close": 52.19,
+   "final_score": 0.5217,
+   "composite": 0.5217,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.206,
+    "momentum": 0.223,
+    "relative_strength": 0.989,
+    "ml_outlier": 0.975
+   },
+   "stats": {
+    "ret_1d": 0.0215,
+    "ret_5d": 0.0909,
+    "ret_20d": 0.1287,
+    "gap_pct": 0.0114,
+    "dist_52w_high": -0.079,
+    "vol_z": 0.7314,
+    "dollar_vol_ratio": 1.61,
+    "dollar_volume": 4230521.2887
+   }
+  },
+  {
+   "ticker": "BSJR",
+   "name": "Invesco BulletShares 2027 High Yield Corporate Bond ETF",
+   "is_etf": true,
+   "close": 21.98,
+   "final_score": 0.5143,
+   "composite": 0.5143,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.613,
+    "momentum": 0.325,
+    "relative_strength": 0.535,
+    "ml_outlier": 0.63
+   },
+   "stats": {
+    "ret_1d": 0.0018,
+    "ret_5d": 0.0053,
+    "ret_20d": 0.0055,
+    "gap_pct": -0.0009,
+    "dist_52w_high": -0.0046,
+    "vol_z": 2.3291,
+    "dollar_vol_ratio": 4.04,
+    "dollar_volume": 15177541.3639
+   }
+  },
+  {
+   "ticker": "MODL",
+   "name": "VictoryShares WestEnd U.S. Sector ETF",
+   "is_etf": true,
+   "close": 50.7517,
+   "final_score": 0.513,
+   "composite": 0.513,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.475,
+    "momentum": 0.193,
+    "relative_strength": 0.879,
+    "ml_outlier": 0.684
+   },
+   "stats": {
+    "ret_1d": 0.0134,
+    "ret_5d": 0.0339,
+    "ret_20d": 0.0257,
+    "gap_pct": 0.0006,
+    "dist_52w_high": -0.0474,
+    "vol_z": 2.0192,
+    "dollar_vol_ratio": 2.4998,
+    "dollar_volume": 4051609.8226
+   }
+  },
+  {
+   "ticker": "LRGE",
+   "name": "ClearBridge Large Cap Growth Select ETF",
+   "is_etf": true,
+   "close": 84.0251,
+   "final_score": 0.5095,
+   "composite": 0.5095,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.251,
+    "momentum": 0.212,
+    "relative_strength": 0.97,
+    "ml_outlier": 0.883
+   },
+   "stats": {
+    "ret_1d": 0.0179,
+    "ret_5d": 0.0626,
+    "ret_20d": 0.0698,
+    "gap_pct": 0.0034,
+    "dist_52w_high": -0.0972,
+    "vol_z": 0.9179,
+    "dollar_vol_ratio": 1.9495,
+    "dollar_volume": 1019980.6975
+   }
+  },
+  {
+   "ticker": "ETW",
+   "name": "Eaton Vance Corporation Eaton Vance Tax-Managed Global Buy-Write Opportunites Fund Common Shares of Beneficial Interest",
+   "is_etf": false,
+   "close": 8.92,
+   "final_score": 0.5092,
+   "composite": 0.5092,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.346,
+    "momentum": 0.224,
+    "relative_strength": 0.899,
+    "ml_outlier": 0.792
+   },
+   "stats": {
+    "ret_1d": 0.0276,
+    "ret_5d": 0.0283,
+    "ret_20d": 0.011,
+    "gap_pct": 0.0,
+    "dist_52w_high": -0.0729,
+    "vol_z": 1.591,
+    "dollar_vol_ratio": 1.757,
+    "dollar_volume": 4008255.5543
+   }
+  },
+  {
+   "ticker": "SRV",
+   "name": "NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest",
+   "is_etf": false,
+   "close": 33.7,
+   "final_score": 0.504,
+   "composite": 0.504,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.107,
+    "momentum": 0.263,
+    "relative_strength": 0.986,
+    "ml_outlier": 0.98
+   },
+   "stats": {
+    "ret_1d": 0.0446,
+    "ret_5d": 0.0732,
+    "ret_20d": 0.0492,
+    "gap_pct": 0.0121,
+    "dist_52w_high": -0.2883,
+    "vol_z": 0.0598,
+    "dollar_vol_ratio": 0.9384,
+    "dollar_volume": 2217527.4502
+   }
+  },
+  {
+   "ticker": "RWTS",
+   "name": "Redwood Trust, Inc. 9.75% Senior Notes Due 2031",
+   "is_etf": false,
+   "close": 20.06,
+   "final_score": 0.4953,
+   "composite": 0.4953,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.353,
+    "momentum": 0.192,
+    "relative_strength": 0.908,
+    "ml_outlier": 0.751
+   },
+   "stats": {
+    "ret_1d": 0.0085,
+    "ret_5d": 0.0475,
+    "ret_20d": 0.0362,
+    "gap_pct": -0.004,
+    "dist_52w_high": -0.1487,
+    "vol_z": 1.3052,
+    "dollar_vol_ratio": 2.6698,
+    "dollar_volume": 1753123.5933
+   }
+  },
+  {
+   "ticker": "BRKRP",
+   "name": "Bruker Corporation - 6.375% Mandatory Convertible Preferred Stock, Series A",
+   "is_etf": false,
+   "close": 434.78,
+   "final_score": 0.493,
+   "composite": 0.493,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.141,
+    "momentum": 0.232,
+    "relative_strength": 0.936,
+    "ml_outlier": 0.97
+   },
+   "stats": {
+    "ret_1d": 0.0163,
+    "ret_5d": 0.1027,
+    "ret_20d": -0.0375,
+    "gap_pct": 0.0111,
+    "dist_52w_high": -0.0939,
+    "vol_z": 0.0899,
+    "dollar_vol_ratio": 1.4765,
+    "dollar_volume": 2032161.7143
    }
   }
  ]
