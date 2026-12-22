@@ -1,0 +1,1011 @@
+{
+ "generated_at": "2026-12-22T03:24:40+00:00",
+ "asof": "2026-12-22",
+ "universe_size": 12096,
+ "scanned": 6748,
+ "candidates": 4381,
+ "flagged_options_flow": 0,
+ "disclaimer": "Statistical anomaly screen, not investment advice. Anomalies mark unusual behavior, not guaranteed appreciation. Do your own research.",
+ "results": [
+  {
+   "ticker": "CARS",
+   "name": "Cars.com Inc. Common Stock",
+   "is_etf": false,
+   "close": 16.93,
+   "final_score": 0.9406,
+   "composite": 0.9406,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.994,
+    "momentum": 0.812,
+    "relative_strength": 0.994,
+    "ml_outlier": 1.0
+   },
+   "stats": {
+    "ret_1d": 0.3196,
+    "ret_5d": 0.2904,
+    "ret_20d": 0.3753,
+    "gap_pct": 0.3235,
+    "dist_52w_high": 0.0,
+    "vol_z": 6.8151,
+    "dollar_vol_ratio": 23.2416,
+    "dollar_volume": 194366561.5036
+   }
+  },
+  {
+   "ticker": "SANA",
+   "name": "Sana Biotechnology, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 2.98,
+   "final_score": 0.8384,
+   "composite": 0.8384,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.865,
+    "momentum": 0.599,
+    "relative_strength": 0.997,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.3186,
+    "ret_5d": 0.3363,
+    "ret_20d": 0.8742,
+    "gap_pct": 0.1504,
+    "dist_52w_high": -0.4202,
+    "vol_z": 4.0151,
+    "dollar_vol_ratio": 5.426,
+    "dollar_volume": 38998664.2496
+   }
+  },
+  {
+   "ticker": "KNOP",
+   "name": "KNOT Offshore Partners LP Common Units representing Limited Partner Interests",
+   "is_etf": false,
+   "close": 11.86,
+   "final_score": 0.8364,
+   "composite": 0.8364,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.759,
+    "momentum": 0.701,
+    "relative_strength": 0.993,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.186,
+    "ret_5d": 0.2905,
+    "ret_20d": 0.6202,
+    "gap_pct": 0.171,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.5454,
+    "dollar_vol_ratio": 11.4958,
+    "dollar_volume": 8017359.7679
+   }
+  },
+  {
+   "ticker": "AMSF",
+   "name": "AMERISAFE, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 19.38,
+   "final_score": 0.7724,
+   "composite": 0.7724,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.875,
+    "momentum": 0.407,
+    "relative_strength": 0.952,
+    "ml_outlier": 0.987
+   },
+   "stats": {
+    "ret_1d": 0.1387,
+    "ret_5d": 0.1795,
+    "ret_20d": 0.051,
+    "gap_pct": -0.01,
+    "dist_52w_high": -0.4793,
+    "vol_z": 4.7746,
+    "dollar_vol_ratio": 4.6766,
+    "dollar_volume": 37320064.3839
+   }
+  },
+  {
+   "ticker": "PXF",
+   "name": "Invesco RAFI Developed Markets ex-U.S. ETF",
+   "is_etf": true,
+   "close": 69.06,
+   "final_score": 0.7699,
+   "composite": 0.7699,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.805,
+    "momentum": 0.551,
+    "relative_strength": 0.84,
+    "ml_outlier": 0.976
+   },
+   "stats": {
+    "ret_1d": 0.055,
+    "ret_5d": 0.0587,
+    "ret_20d": 0.0742,
+    "gap_pct": 0.0503,
+    "dist_52w_high": -0.0508,
+    "vol_z": 2.97,
+    "dollar_vol_ratio": 8.0015,
+    "dollar_volume": 60082197.876
+   }
+  },
+  {
+   "ticker": "LYNX",
+   "name": "Lyntris Inc. Common Stock",
+   "is_etf": false,
+   "close": 17.49,
+   "final_score": 0.7669,
+   "composite": 0.7669,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.605,
+    "momentum": 0.633,
+    "relative_strength": 0.986,
+    "ml_outlier": 0.992
+   },
+   "stats": {
+    "ret_1d": 0.1567,
+    "ret_5d": 0.2493,
+    "ret_20d": 0.4502,
+    "gap_pct": 0.0073,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.0787,
+    "dollar_vol_ratio": 5.2839,
+    "dollar_volume": 27749633.6369
+   }
+  },
+  {
+   "ticker": "HAWK",
+   "name": "HawkEye 360, Inc. Common Stock",
+   "is_etf": false,
+   "close": 23.0,
+   "final_score": 0.7414,
+   "composite": 0.7414,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.702,
+    "momentum": 0.461,
+    "relative_strength": 0.98,
+    "ml_outlier": 0.983
+   },
+   "stats": {
+    "ret_1d": 0.1269,
+    "ret_5d": 0.1973,
+    "ret_20d": 0.425,
+    "gap_pct": 0.0265,
+    "dist_52w_high": -0.3364,
+    "vol_z": 2.7887,
+    "dollar_vol_ratio": 4.297,
+    "dollar_volume": 104866200.0
+   }
+  },
+  {
+   "ticker": "MLYS",
+   "name": "Mineralys Therapeutics, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 13.68,
+   "final_score": 0.74,
+   "composite": 0.74,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.864,
+    "momentum": 0.403,
+    "relative_strength": 0.819,
+    "ml_outlier": 0.979
+   },
+   "stats": {
+    "ret_1d": 0.0823,
+    "ret_5d": 0.0435,
+    "ret_20d": 0.0015,
+    "gap_pct": 0.1353,
+    "dist_52w_high": -0.6358,
+    "vol_z": 3.9615,
+    "dollar_vol_ratio": 5.537,
+    "dollar_volume": 131918978.9429
+   }
+  },
+  {
+   "ticker": "CHPT",
+   "name": "ChargePoint Holdings, Inc. Common Stock",
+   "is_etf": false,
+   "close": 12.88,
+   "final_score": 0.7274,
+   "composite": 0.7274,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.584,
+    "momentum": 0.519,
+    "relative_strength": 0.992,
+    "ml_outlier": 0.991
+   },
+   "stats": {
+    "ret_1d": 0.086,
+    "ret_5d": 0.5225,
+    "ret_20d": 0.4771,
+    "gap_pct": 0.0101,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.1284,
+    "dollar_vol_ratio": 4.2908,
+    "dollar_volume": 36969464.3285
+   }
+  },
+  {
+   "ticker": "RFIL",
+   "name": "RF Industries, Ltd. - Common Stock",
+   "is_etf": false,
+   "close": 8.95,
+   "final_score": 0.7274,
+   "composite": 0.7274,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.909,
+    "momentum": 0.223,
+    "relative_strength": 0.968,
+    "ml_outlier": 0.971
+   },
+   "stats": {
+    "ret_1d": 0.0182,
+    "ret_5d": 0.2553,
+    "ret_20d": 0.4184,
+    "gap_pct": 0.0125,
+    "dist_52w_high": -0.5837,
+    "vol_z": 3.8217,
+    "dollar_vol_ratio": 10.0317,
+    "dollar_volume": 11034454.7648
+   }
+  },
+  {
+   "ticker": "JAGX",
+   "name": "Jaguar Health, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 7.07,
+   "final_score": 0.7224,
+   "composite": 0.7224,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.798,
+    "momentum": 0.288,
+    "relative_strength": 0.985,
+    "ml_outlier": 0.998
+   },
+   "stats": {
+    "ret_1d": 0.319,
+    "ret_5d": 0.0877,
+    "ret_20d": 0.2458,
+    "gap_pct": 0.0746,
+    "dist_52w_high": -0.9996,
+    "vol_z": 2.672,
+    "dollar_vol_ratio": 36.8032,
+    "dollar_volume": 22565319.5479
+   }
+  },
+  {
+   "ticker": "XRX",
+   "name": "Xerox Holdings Corporation - Common Stock",
+   "is_etf": false,
+   "close": 1.07,
+   "final_score": 0.7223,
+   "composite": 0.7223,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.624,
+    "momentum": 0.454,
+    "relative_strength": 0.997,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.4267,
+    "ret_5d": 0.7258,
+    "ret_20d": 0.2588,
+    "gap_pct": 0.0133,
+    "dist_52w_high": -0.7021,
+    "vol_z": 2.1557,
+    "dollar_vol_ratio": 5.44,
+    "dollar_volume": 40053846.9635
+   }
+  },
+  {
+   "ticker": "AGLT",
+   "name": "Agility Robotics, Inc. - Ordinary Shares",
+   "is_etf": false,
+   "close": 16.17,
+   "final_score": 0.7156,
+   "composite": 0.7156,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.557,
+    "momentum": 0.496,
+    "relative_strength": 0.999,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.1987,
+    "ret_5d": 0.5014,
+    "ret_20d": 1.7641,
+    "gap_pct": 0.0675,
+    "dist_52w_high": -0.1534,
+    "vol_z": 1.8741,
+    "dollar_vol_ratio": 5.0019,
+    "dollar_volume": 148286985.6997
+   }
+  },
+  {
+   "ticker": "ALT",
+   "name": "Altimmune, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 1.51,
+   "final_score": 0.7152,
+   "composite": 0.7152,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.832,
+    "momentum": 0.267,
+    "relative_strength": 0.943,
+    "ml_outlier": 0.986
+   },
+   "stats": {
+    "ret_1d": 0.0786,
+    "ret_5d": 0.1797,
+    "ret_20d": 0.1353,
+    "gap_pct": 0.225,
+    "dist_52w_high": -0.7557,
+    "vol_z": 4.1715,
+    "dollar_vol_ratio": 4.0913,
+    "dollar_volume": 29347604.8146
+   }
+  },
+  {
+   "ticker": "PAYS",
+   "name": "Paysign, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 16.55,
+   "final_score": 0.7121,
+   "composite": 0.7121,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.473,
+    "momentum": 0.581,
+    "relative_strength": 0.99,
+    "ml_outlier": 0.99
+   },
+   "stats": {
+    "ret_1d": 0.1078,
+    "ret_5d": 0.2663,
+    "ret_20d": 0.6905,
+    "gap_pct": 0.01,
+    "dist_52w_high": 0.0,
+    "vol_z": 1.8272,
+    "dollar_vol_ratio": 3.129,
+    "dollar_volume": 38571428.2219
+   }
+  },
+  {
+   "ticker": "ASTS",
+   "name": "AST SpaceMobile, Inc. - Class A Common Stock",
+   "is_etf": false,
+   "close": 32.83,
+   "final_score": 0.7116,
+   "composite": 0.7116,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.692,
+    "momentum": 0.353,
+    "relative_strength": 0.991,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.1675,
+    "ret_5d": 0.4012,
+    "ret_20d": 0.4108,
+    "gap_pct": 0.1575,
+    "dist_52w_high": -0.7533,
+    "vol_z": 3.044,
+    "dollar_vol_ratio": 3.2189,
+    "dollar_volume": 1794497749.086
+   }
+  },
+  {
+   "ticker": "NETG",
+   "name": "Leverage Shares 2X Long NET Daily ETF",
+   "is_etf": true,
+   "close": 26.06,
+   "final_score": 0.7059,
+   "composite": 0.7059,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.328,
+    "momentum": 0.695,
+    "relative_strength": 0.997,
+    "ml_outlier": 0.998
+   },
+   "stats": {
+    "ret_1d": 0.1224,
+    "ret_5d": 0.5988,
+    "ret_20d": 0.9477,
+    "gap_pct": 0.0358,
+    "dist_52w_high": 0.0,
+    "vol_z": 1.1179,
+    "dollar_vol_ratio": 2.7369,
+    "dollar_volume": 4130509.9154
+   }
+  },
+  {
+   "ticker": "XE",
+   "name": "X-Energy, Inc. - Class A Common Stock",
+   "is_etf": false,
+   "close": 10.39,
+   "final_score": 0.697,
+   "composite": 0.697,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.824,
+    "momentum": 0.202,
+    "relative_strength": 0.96,
+    "ml_outlier": 0.988
+   },
+   "stats": {
+    "ret_1d": 0.0925,
+    "ret_5d": 0.2124,
+    "ret_20d": 0.182,
+    "gap_pct": 0.1115,
+    "dist_52w_high": -0.7112,
+    "vol_z": 4.231,
+    "dollar_vol_ratio": 3.8265,
+    "dollar_volume": 257044452.4937
+   }
+  },
+  {
+   "ticker": "JOYY",
+   "name": "JOYY Inc. - American Depositary Shares",
+   "is_etf": false,
+   "close": 86.32,
+   "final_score": 0.6952,
+   "composite": 0.6952,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.722,
+    "momentum": 0.406,
+    "relative_strength": 0.862,
+    "ml_outlier": 0.923
+   },
+   "stats": {
+    "ret_1d": 0.0414,
+    "ret_5d": 0.0434,
+    "ret_20d": 0.1685,
+    "gap_pct": 0.0069,
+    "dist_52w_high": 0.0,
+    "vol_z": 3.2518,
+    "dollar_vol_ratio": 3.2857,
+    "dollar_volume": 70540703.7506
+   }
+  },
+  {
+   "ticker": "IDHQ",
+   "name": "Invesco S&P International Developed Quality ETF",
+   "is_etf": true,
+   "close": 38.98,
+   "final_score": 0.6922,
+   "composite": 0.6922,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.458,
+    "momentum": 0.609,
+    "relative_strength": 0.892,
+    "ml_outlier": 0.968
+   },
+   "stats": {
+    "ret_1d": 0.0703,
+    "ret_5d": 0.0831,
+    "ret_20d": 0.1036,
+    "gap_pct": 0.0678,
+    "dist_52w_high": -0.0265,
+    "vol_z": 1.7926,
+    "dollar_vol_ratio": 2.97,
+    "dollar_volume": 29207713.657
+   }
+  },
+  {
+   "ticker": "RBRK",
+   "name": "Rubrik, Inc. Class A Common Stock",
+   "is_etf": false,
+   "close": 139.4,
+   "final_score": 0.6893,
+   "composite": 0.6893,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.317,
+    "momentum": 0.679,
+    "relative_strength": 0.98,
+    "ml_outlier": 0.972
+   },
+   "stats": {
+    "ret_1d": 0.0621,
+    "ret_5d": 0.4003,
+    "ret_20d": 0.3061,
+    "gap_pct": 0.021,
+    "dist_52w_high": 0.0,
+    "vol_z": 1.2317,
+    "dollar_vol_ratio": 2.2744,
+    "dollar_volume": 739642427.6154
+   }
+  },
+  {
+   "ticker": "ICAP",
+   "name": "Infrastructure Capital Equity Income ETF",
+   "is_etf": true,
+   "close": 24.11,
+   "final_score": 0.6868,
+   "composite": 0.6868,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.964,
+    "momentum": 0.189,
+    "relative_strength": 0.768,
+    "ml_outlier": 0.936
+   },
+   "stats": {
+    "ret_1d": 0.0075,
+    "ret_5d": 0.0766,
+    "ret_20d": 0.0849,
+    "gap_pct": 0.0071,
+    "dist_52w_high": -0.1561,
+    "vol_z": 4.7703,
+    "dollar_vol_ratio": 13.6826,
+    "dollar_volume": 6861706.1737
+   }
+  },
+  {
+   "ticker": "BTQ",
+   "name": "BTQ Technologies Corp. - Common Stock",
+   "is_etf": false,
+   "close": 1.46,
+   "final_score": 0.6859,
+   "composite": 0.6859,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.616,
+    "momentum": 0.388,
+    "relative_strength": 0.949,
+    "ml_outlier": 0.975
+   },
+   "stats": {
+    "ret_1d": 0.0429,
+    "ret_5d": 0.0735,
+    "ret_20d": 0.4175,
+    "gap_pct": 0.0357,
+    "dist_52w_high": -0.7869,
+    "vol_z": 2.085,
+    "dollar_vol_ratio": 5.7155,
+    "dollar_volume": 23370804.6106
+   }
+  },
+  {
+   "ticker": "FNGG",
+   "name": "Direxion Daily NYSE FANG+ Bull 2X ETF",
+   "is_etf": true,
+   "close": 184.27,
+   "final_score": 0.6839,
+   "composite": 0.6839,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.656,
+    "momentum": 0.398,
+    "relative_strength": 0.901,
+    "ml_outlier": 0.937
+   },
+   "stats": {
+    "ret_1d": 0.0261,
+    "ret_5d": 0.1922,
+    "ret_20d": 0.0759,
+    "gap_pct": 0.026,
+    "dist_52w_high": -0.3646,
+    "vol_z": 2.3098,
+    "dollar_vol_ratio": 5.5523,
+    "dollar_volume": 3095736.0718
+   }
+  },
+  {
+   "ticker": "ANGX",
+   "name": "Angel Studios, Inc. Class A Common Stock",
+   "is_etf": false,
+   "close": 5.36,
+   "final_score": 0.6837,
+   "composite": 0.6837,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.581,
+    "momentum": 0.388,
+    "relative_strength": 0.978,
+    "ml_outlier": 0.989
+   },
+   "stats": {
+    "ret_1d": 0.1429,
+    "ret_5d": 0.1527,
+    "ret_20d": 0.4031,
+    "gap_pct": 0.0661,
+    "dist_52w_high": -0.0219,
+    "vol_z": 2.0985,
+    "dollar_vol_ratio": 4.3608,
+    "dollar_volume": 28451952.7087
+   }
+  },
+  {
+   "ticker": "FENC",
+   "name": "Fennec Pharmaceuticals Inc. - Common Stock",
+   "is_etf": false,
+   "close": 18.03,
+   "final_score": 0.6833,
+   "composite": 0.6833,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.593,
+    "momentum": 0.432,
+    "relative_strength": 0.948,
+    "ml_outlier": 0.931
+   },
+   "stats": {
+    "ret_1d": 0.0061,
+    "ret_5d": 0.1573,
+    "ret_20d": 0.3774,
+    "gap_pct": -0.0042,
+    "dist_52w_high": 0.0,
+    "vol_z": 1.8214,
+    "dollar_vol_ratio": 7.3818,
+    "dollar_volume": 16142259.6148
+   }
+  },
+  {
+   "ticker": "FEMR",
+   "name": "Fidelity Enhanced Emerging Markets ETF",
+   "is_etf": true,
+   "close": 35.83,
+   "final_score": 0.6771,
+   "composite": 0.6771,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.978,
+    "momentum": 0.163,
+    "relative_strength": 0.717,
+    "ml_outlier": 0.957
+   },
+   "stats": {
+    "ret_1d": 0.0067,
+    "ret_5d": 0.0375,
+    "ret_20d": 0.1019,
+    "gap_pct": 0.0059,
+    "dist_52w_high": -0.1821,
+    "vol_z": 4.843,
+    "dollar_vol_ratio": 36.6612,
+    "dollar_volume": 52817005.6992
+   }
+  },
+  {
+   "ticker": "RVNL",
+   "name": "GraniteShares 2x Long RIVN Daily ETF",
+   "is_etf": true,
+   "close": 16.05,
+   "final_score": 0.6755,
+   "composite": 0.6755,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.416,
+    "momentum": 0.509,
+    "relative_strength": 0.995,
+    "ml_outlier": 0.995
+   },
+   "stats": {
+    "ret_1d": 0.2022,
+    "ret_5d": 0.3252,
+    "ret_20d": 0.7089,
+    "gap_pct": 0.0299,
+    "dist_52w_high": -0.7823,
+    "vol_z": 1.5538,
+    "dollar_vol_ratio": 3.0226,
+    "dollar_volume": 3455564.8357
+   }
+  },
+  {
+   "ticker": "HAKY",
+   "name": "Amplify HACK Cybersecurity Covered Call ETF",
+   "is_etf": true,
+   "close": 35.94,
+   "final_score": 0.6738,
+   "composite": 0.6738,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.591,
+    "momentum": 0.446,
+    "relative_strength": 0.907,
+    "ml_outlier": 0.907
+   },
+   "stats": {
+    "ret_1d": 0.009,
+    "ret_5d": 0.1096,
+    "ret_20d": 0.2566,
+    "gap_pct": 0.0272,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.0524,
+    "dollar_vol_ratio": 4.9669,
+    "dollar_volume": 3414299.8695
+   }
+  },
+  {
+   "ticker": "BB",
+   "name": "BlackBerry Limited Common Stock",
+   "is_etf": false,
+   "close": 13.39,
+   "final_score": 0.6734,
+   "composite": 0.6734,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.285,
+    "momentum": 0.657,
+    "relative_strength": 0.987,
+    "ml_outlier": 0.968
+   },
+   "stats": {
+    "ret_1d": 0.0527,
+    "ret_5d": 0.2561,
+    "ret_20d": 0.7233,
+    "gap_pct": 0.022,
+    "dist_52w_high": 0.0,
+    "vol_z": 0.9815,
+    "dollar_vol_ratio": 2.3505,
+    "dollar_volume": 279059658.1552
+   }
+  },
+  {
+   "ticker": "FTQI",
+   "name": "First Trust Nasdaq BuyWrite Income ETF",
+   "is_etf": true,
+   "close": 21.33,
+   "final_score": 0.6722,
+   "composite": 0.6722,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.784,
+    "momentum": 0.402,
+    "relative_strength": 0.736,
+    "ml_outlier": 0.847
+   },
+   "stats": {
+    "ret_1d": 0.0033,
+    "ret_5d": 0.0497,
+    "ret_20d": 0.108,
+    "gap_pct": 0.0038,
+    "dist_52w_high": -0.0188,
+    "vol_z": 2.9878,
+    "dollar_vol_ratio": 6.2927,
+    "dollar_volume": 54826631.8039
+   }
+  },
+  {
+   "ticker": "HUMN",
+   "name": "Roundhill Humanoid Robotics ETF",
+   "is_etf": true,
+   "close": 31.0,
+   "final_score": 0.6719,
+   "composite": 0.6719,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.555,
+    "momentum": 0.405,
+    "relative_strength": 0.954,
+    "ml_outlier": 0.965
+   },
+   "stats": {
+    "ret_1d": 0.048,
+    "ret_5d": 0.1314,
+    "ret_20d": 0.3638,
+    "gap_pct": 0.0402,
+    "dist_52w_high": -0.2035,
+    "vol_z": 2.007,
+    "dollar_vol_ratio": 4.1567,
+    "dollar_volume": 5983000.0
+   }
+  },
+  {
+   "ticker": "U",
+   "name": "Unity Software Inc. Common Stock",
+   "is_etf": false,
+   "close": 54.13,
+   "final_score": 0.671,
+   "composite": 0.671,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.344,
+    "momentum": 0.654,
+    "relative_strength": 0.934,
+    "ml_outlier": 0.924
+   },
+   "stats": {
+    "ret_1d": 0.0839,
+    "ret_5d": 0.0902,
+    "ret_20d": 0.2096,
+    "gap_pct": 0.0312,
+    "dist_52w_high": -0.0004,
+    "vol_z": 1.4706,
+    "dollar_vol_ratio": 2.0641,
+    "dollar_volume": 964087797.0238
+   }
+  },
+  {
+   "ticker": "SND",
+   "name": "Smart Sand, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 5.13,
+   "final_score": 0.6695,
+   "composite": 0.6695,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.535,
+    "momentum": 0.402,
+    "relative_strength": 0.965,
+    "ml_outlier": 0.976
+   },
+   "stats": {
+    "ret_1d": 0.1477,
+    "ret_5d": 0.2099,
+    "ret_20d": 0.1032,
+    "gap_pct": -0.0134,
+    "dist_52w_high": -0.0898,
+    "vol_z": 2.1595,
+    "dollar_vol_ratio": 3.0761,
+    "dollar_volume": 3182652.071
+   }
+  },
+  {
+   "ticker": "HCMT",
+   "name": "Direxion HCM Tactical Enhanced US ETF",
+   "is_etf": true,
+   "close": 31.73,
+   "final_score": 0.6671,
+   "composite": 0.6671,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.939,
+    "momentum": 0.184,
+    "relative_strength": 0.715,
+    "ml_outlier": 0.936
+   },
+   "stats": {
+    "ret_1d": 0.0067,
+    "ret_5d": 0.0584,
+    "ret_20d": 0.0686,
+    "gap_pct": 0.0064,
+    "dist_52w_high": -0.1634,
+    "vol_z": 3.9622,
+    "dollar_vol_ratio": 21.9444,
+    "dollar_volume": 21081411.6959
+   }
+  },
+  {
+   "ticker": "XHLD",
+   "name": "TEN Holdings, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 2.14,
+   "final_score": 0.666,
+   "composite": 0.666,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.396,
+    "momentum": 0.492,
+    "relative_strength": 0.999,
+    "ml_outlier": 1.0
+   },
+   "stats": {
+    "ret_1d": 0.2159,
+    "ret_5d": 1.0189,
+    "ret_20d": 2.3438,
+    "gap_pct": 0.0284,
+    "dist_52w_high": -0.8347,
+    "vol_z": 0.497,
+    "dollar_vol_ratio": 7.4938,
+    "dollar_volume": 4578316.2244
+   }
+  },
+  {
+   "ticker": "PANG",
+   "name": "Leverage Shares 2X Long PANW Daily ETF",
+   "is_etf": true,
+   "close": 52.41,
+   "final_score": 0.6643,
+   "composite": 0.6643,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.257,
+    "momentum": 0.638,
+    "relative_strength": 0.993,
+    "ml_outlier": 0.986
+   },
+   "stats": {
+    "ret_1d": 0.0236,
+    "ret_5d": 0.3059,
+    "ret_20d": 0.9785,
+    "gap_pct": 0.0502,
+    "dist_52w_high": 0.0,
+    "vol_z": 0.7909,
+    "dollar_vol_ratio": 2.3025,
+    "dollar_volume": 3134117.9909
+   }
+  },
+  {
+   "ticker": "ATEN",
+   "name": "A10 Networks, Inc. Common Stock",
+   "is_etf": false,
+   "close": 45.69,
+   "final_score": 0.6643,
+   "composite": 0.6643,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.3,
+    "momentum": 0.636,
+    "relative_strength": 0.974,
+    "ml_outlier": 0.944
+   },
+   "stats": {
+    "ret_1d": 0.0339,
+    "ret_5d": 0.2249,
+    "ret_20d": 0.5049,
+    "gap_pct": 0.0229,
+    "dist_52w_high": 0.0,
+    "vol_z": 0.8657,
+    "dollar_vol_ratio": 2.859,
+    "dollar_volume": 91731810.2428
+   }
+  },
+  {
+   "ticker": "SNSR",
+   "name": "Global X Internet of Things ETF",
+   "is_etf": true,
+   "close": 51.868,
+   "final_score": 0.6642,
+   "composite": 0.6642,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.814,
+    "momentum": 0.176,
+    "relative_strength": 0.906,
+    "ml_outlier": 0.93
+   },
+   "stats": {
+    "ret_1d": 0.0104,
+    "ret_5d": 0.1021,
+    "ret_20d": 0.2595,
+    "gap_pct": 0.0093,
+    "dist_52w_high": -0.0343,
+    "vol_z": 2.8617,
+    "dollar_vol_ratio": 12.6345,
+    "dollar_volume": 6773960.804
+   }
+  },
+  {
+   "ticker": "NAVI",
+   "name": "Navient Holdings, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 6.45,
+   "final_score": 0.6628,
+   "composite": 0.6628,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.353,
+    "momentum": 0.554,
+    "relative_strength": 0.972,
+    "ml_outlier": 0.982
+   },
+   "stats": {
+    "ret_1d": 0.1813,
+    "ret_5d": 0.238,
+    "ret_20d": 0.0688,
+    "gap_pct": 0.0641,
+    "dist_52w_high": -0.471,
+    "vol_z": 1.5153,
+    "dollar_vol_ratio": 2.0815,
+    "dollar_volume": 25882559.2346
+   }
+  }
+ ]
+}
