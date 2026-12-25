@@ -1,0 +1,1200 @@
+{
+ "generated_at": "2026-12-25T02:40:34+00:00",
+ "asof": "2026-12-25",
+ "universe_size": 12091,
+ "scanned": 5794,
+ "candidates": 4657,
+ "flagged_options_flow": 24,
+ "disclaimer": "Statistical anomaly screen, not investment advice. Anomalies mark unusual behavior, not guaranteed appreciation. Do your own research.",
+ "results": [
+  {
+   "ticker": "CMRC",
+   "name": "Commerce.com, Inc. - Series 1 Common Stock",
+   "is_etf": false,
+   "close": 4.16,
+   "final_score": 0.9463,
+   "composite": 0.8863,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.999,
+    "momentum": 0.625,
+    "relative_strength": 0.996,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.28,
+    "ret_5d": 0.2492,
+    "ret_20d": 0.2381,
+    "gap_pct": 0.2677,
+    "dist_52w_high": -0.0415,
+    "vol_z": 9.5457,
+    "dollar_vol_ratio": 68.1157,
+    "dollar_volume": 108414172.0234
+   },
+   "options_flow": {
+    "call_volume": 202.0,
+    "put_volume": 21.0,
+    "call_vol_oi_ratio": 0.38,
+    "call_put_ratio": 9.619,
+    "otm_call_share": 0.871
+   }
+  },
+  {
+   "ticker": "XIFR",
+   "name": "XPLR Infrastructure, LP Common Units representing limited partner interests",
+   "is_etf": false,
+   "close": 10.78,
+   "final_score": 0.9091,
+   "composite": 0.8716,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.984,
+    "momentum": 0.589,
+    "relative_strength": 0.999,
+    "ml_outlier": 1.0
+   },
+   "stats": {
+    "ret_1d": 0.9564,
+    "ret_5d": 1.0112,
+    "ret_20d": 0.6817,
+    "gap_pct": 0.9691,
+    "dist_52w_high": -0.163,
+    "vol_z": 5.2688,
+    "dollar_vol_ratio": 23.46,
+    "dollar_volume": 300135674.5654
+   },
+   "options_flow": {
+    "call_volume": 16093.0,
+    "put_volume": 3836.0,
+    "call_vol_oi_ratio": 0.31,
+    "call_put_ratio": 4.195,
+    "otm_call_share": 0.513
+   }
+  },
+  {
+   "ticker": "NUCL",
+   "name": "Eagle Nuclear Energy Corp. - Common stock",
+   "is_etf": false,
+   "close": 3.54,
+   "final_score": 0.9084,
+   "composite": 0.8484,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.996,
+    "momentum": 0.5,
+    "relative_strength": 0.999,
+    "ml_outlier": 1.0
+   },
+   "stats": {
+    "ret_1d": 0.4812,
+    "ret_5d": 0.7612,
+    "ret_20d": 0.475,
+    "gap_pct": -0.0042,
+    "dist_52w_high": -0.732,
+    "vol_z": 6.5228,
+    "dollar_vol_ratio": 36.9934,
+    "dollar_volume": 28644617.6913
+   },
+   "options_flow": {
+    "call_volume": 3139.0,
+    "put_volume": 397.0,
+    "call_vol_oi_ratio": 0.557,
+    "call_put_ratio": 7.907,
+    "otm_call_share": 0.95
+   }
+  },
+  {
+   "ticker": "RGP",
+   "name": "Resources Connection, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 2.87,
+   "final_score": 0.8927,
+   "composite": 0.8552,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.983,
+    "momentum": 0.536,
+    "relative_strength": 0.997,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.4208,
+    "ret_5d": 0.4069,
+    "ret_20d": 0.0214,
+    "gap_pct": 0.3416,
+    "dist_52w_high": -0.4125,
+    "vol_z": 5.071,
+    "dollar_vol_ratio": 42.6358,
+    "dollar_volume": 33473095.6653
+   },
+   "options_flow": {
+    "call_volume": 501.0,
+    "put_volume": 64.0,
+    "call_vol_oi_ratio": 0.225,
+    "call_put_ratio": 7.828,
+    "otm_call_share": 0.072
+   }
+  },
+  {
+   "ticker": "JDZG",
+   "name": "JIADE LIMITED - Class A Ordinary Shares",
+   "is_etf": false,
+   "close": 1.98,
+   "final_score": 0.7697,
+   "composite": 0.7697,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.759,
+    "momentum": 0.475,
+    "relative_strength": 0.997,
+    "ml_outlier": 1.0
+   },
+   "stats": {
+    "ret_1d": 0.3378,
+    "ret_5d": 0.623,
+    "ret_20d": -0.0917,
+    "gap_pct": 0.2568,
+    "dist_52w_high": -0.9999,
+    "vol_z": 2.5875,
+    "dollar_vol_ratio": 10.0474,
+    "dollar_volume": 21586950.2079
+   }
+  },
+  {
+   "ticker": "USGG",
+   "name": "Leverage Shares 2X Long USAR Daily ETF",
+   "is_etf": true,
+   "close": 10.56,
+   "final_score": 0.7422,
+   "composite": 0.7047,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.769,
+    "momentum": 0.258,
+    "relative_strength": 0.984,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.0842,
+    "ret_5d": 0.4915,
+    "ret_20d": -0.2697,
+    "gap_pct": -0.154,
+    "dist_52w_high": -0.9835,
+    "vol_z": 3.2091,
+    "dollar_vol_ratio": 4.5429,
+    "dollar_volume": 4985376.1981
+   },
+   "options_flow": {
+    "call_volume": 93.0,
+    "put_volume": 5.0,
+    "call_vol_oi_ratio": 0.406,
+    "call_put_ratio": 18.6,
+    "otm_call_share": 0.129
+   }
+  },
+  {
+   "ticker": "XRX",
+   "name": "Xerox Holdings Corporation - Common Stock",
+   "is_etf": false,
+   "close": 1.31,
+   "final_score": 0.7325,
+   "composite": 0.6725,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.627,
+    "momentum": 0.283,
+    "relative_strength": 0.998,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.1197,
+    "ret_5d": 0.8194,
+    "ret_20d": 0.8194,
+    "gap_pct": 0.0342,
+    "dist_52w_high": -0.6353,
+    "vol_z": 1.9858,
+    "dollar_vol_ratio": 7.6179,
+    "dollar_volume": 57596112.4842
+   },
+   "options_flow": {
+    "call_volume": 13022.0,
+    "put_volume": 1956.0,
+    "call_vol_oi_ratio": 0.63,
+    "call_put_ratio": 6.657,
+    "otm_call_share": 0.783
+   }
+  },
+  {
+   "ticker": "MP",
+   "name": "MP Materials Corp. Common Stock",
+   "is_etf": false,
+   "close": 41.56,
+   "final_score": 0.7321,
+   "composite": 0.6721,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.677,
+    "momentum": 0.245,
+    "relative_strength": 0.983,
+    "ml_outlier": 0.995
+   },
+   "stats": {
+    "ret_1d": 0.0369,
+    "ret_5d": 0.2518,
+    "ret_20d": 0.1773,
+    "gap_pct": -0.0606,
+    "dist_52w_high": -0.4279,
+    "vol_z": 2.7148,
+    "dollar_vol_ratio": 3.9427,
+    "dollar_volume": 961860515.7833
+   },
+   "options_flow": {
+    "call_volume": 38333.0,
+    "put_volume": 10202.0,
+    "call_vol_oi_ratio": 0.323,
+    "call_put_ratio": 3.757,
+    "otm_call_share": 0.732
+   }
+  },
+  {
+   "ticker": "HUMN",
+   "name": "Roundhill Humanoid Robotics ETF",
+   "is_etf": true,
+   "close": 32.14,
+   "final_score": 0.7214,
+   "composite": 0.6839,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.683,
+    "momentum": 0.281,
+    "relative_strength": 0.98,
+    "ml_outlier": 0.993
+   },
+   "stats": {
+    "ret_1d": 0.0656,
+    "ret_5d": 0.0818,
+    "ret_20d": 0.3007,
+    "gap_pct": 0.0444,
+    "dist_52w_high": -0.1742,
+    "vol_z": 2.3519,
+    "dollar_vol_ratio": 6.5232,
+    "dollar_volume": 9651641.8167
+   },
+   "options_flow": {
+    "call_volume": 67.0,
+    "put_volume": 17.0,
+    "call_vol_oi_ratio": 0.065,
+    "call_put_ratio": 3.941,
+    "otm_call_share": 0.388
+   }
+  },
+  {
+   "ticker": "USAX",
+   "name": "Tradr 2X Long USAR Daily ETF",
+   "is_etf": true,
+   "close": 14.17,
+   "final_score": 0.7041,
+   "composite": 0.6666,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.64,
+    "momentum": 0.259,
+    "relative_strength": 0.985,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.0934,
+    "ret_5d": 0.474,
+    "ret_20d": -0.262,
+    "gap_pct": -0.1736,
+    "dist_52w_high": -0.9831,
+    "vol_z": 2.5231,
+    "dollar_vol_ratio": 3.8577,
+    "dollar_volume": 2941692.0158
+   },
+   "options_flow": {
+    "call_volume": 80.0,
+    "put_volume": 0.0,
+    "call_vol_oi_ratio": 0.602,
+    "call_put_ratio": 80000000000.0,
+    "otm_call_share": 0.3
+   }
+  },
+  {
+   "ticker": "MOVE",
+   "name": "Corvex, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 3.99,
+   "final_score": 0.6891,
+   "composite": 0.6666,
+   "options_bonus": 0.0225,
+   "signals": {
+    "volume": 0.494,
+    "momentum": 0.403,
+    "relative_strength": 0.991,
+    "ml_outlier": 0.996
+   },
+   "stats": {
+    "ret_1d": 0.1633,
+    "ret_5d": 0.1875,
+    "ret_20d": 0.243,
+    "gap_pct": 0.0321,
+    "dist_52w_high": -0.8369,
+    "vol_z": 1.7979,
+    "dollar_vol_ratio": 3.6675,
+    "dollar_volume": 3029607.0072
+   },
+   "options_flow": {
+    "call_volume": 3.0,
+    "put_volume": 65.0,
+    "call_vol_oi_ratio": 0.044,
+    "call_put_ratio": 0.046,
+    "otm_call_share": 1.0
+   }
+  },
+  {
+   "ticker": "MPG",
+   "name": "Leverage Shares 2X Long MP Daily ETF",
+   "is_etf": true,
+   "close": 24.74,
+   "final_score": 0.6804,
+   "composite": 0.6429,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.542,
+    "momentum": 0.272,
+    "relative_strength": 0.996,
+    "ml_outlier": 0.998
+   },
+   "stats": {
+    "ret_1d": 0.0841,
+    "ret_5d": 0.5428,
+    "ret_20d": 0.3076,
+    "gap_pct": -0.1232,
+    "dist_52w_high": -0.7976,
+    "vol_z": 1.9134,
+    "dollar_vol_ratio": 4.2806,
+    "dollar_volume": 2647179.9755
+   },
+   "options_flow": {
+    "call_volume": 119.0,
+    "put_volume": 15.0,
+    "call_vol_oi_ratio": 0.534,
+    "call_put_ratio": 7.933,
+    "otm_call_share": 0.034
+   }
+  },
+  {
+   "ticker": "RPD",
+   "name": "Rapid7, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 21.83,
+   "final_score": 0.6725,
+   "composite": 0.635,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.177,
+    "momentum": 0.618,
+    "relative_strength": 0.992,
+    "ml_outlier": 0.991
+   },
+   "stats": {
+    "ret_1d": 0.1376,
+    "ret_5d": 0.1526,
+    "ret_20d": 0.3704,
+    "gap_pct": 0.0224,
+    "dist_52w_high": 0.0,
+    "vol_z": 0.3558,
+    "dollar_vol_ratio": 1.7357,
+    "dollar_volume": 45059302.8425
+   },
+   "options_flow": {
+    "call_volume": 5706.0,
+    "put_volume": 863.0,
+    "call_vol_oi_ratio": 0.385,
+    "call_put_ratio": 6.612,
+    "otm_call_share": 0.18
+   }
+  },
+  {
+   "ticker": "MAAS",
+   "name": "Maase Inc. - Class A Ordinary Shares",
+   "is_etf": false,
+   "close": 24.3,
+   "final_score": 0.6716,
+   "composite": 0.6716,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.55,
+    "momentum": 0.358,
+    "relative_strength": 0.998,
+    "ml_outlier": 0.998
+   },
+   "stats": {
+    "ret_1d": 0.1894,
+    "ret_5d": 0.1773,
+    "ret_20d": 1.4107,
+    "gap_pct": -0.0069,
+    "dist_52w_high": 0.0,
+    "vol_z": 1.6442,
+    "dollar_vol_ratio": 6.7423,
+    "dollar_volume": 5989949.8119
+   }
+  },
+  {
+   "ticker": "USAR",
+   "name": "USA Rare Earth, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 6.095,
+   "final_score": 0.6699,
+   "composite": 0.6099,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.485,
+    "momentum": 0.248,
+    "relative_strength": 0.956,
+    "ml_outlier": 0.993
+   },
+   "stats": {
+    "ret_1d": 0.0473,
+    "ret_5d": 0.2313,
+    "ret_20d": -0.0751,
+    "gap_pct": -0.0859,
+    "dist_52w_high": -0.8015,
+    "vol_z": 2.1281,
+    "dollar_vol_ratio": 2.3227,
+    "dollar_volume": 324435010.332
+   },
+   "options_flow": {
+    "call_volume": 43348.0,
+    "put_volume": 8352.0,
+    "call_vol_oi_ratio": 0.189,
+    "call_put_ratio": 5.19,
+    "otm_call_share": 0.703
+   }
+  },
+  {
+   "ticker": "EVEX",
+   "name": "Eve Holding, Inc. Common Stock",
+   "is_etf": false,
+   "close": 1.34,
+   "final_score": 0.6695,
+   "composite": 0.647,
+   "options_bonus": 0.0225,
+   "signals": {
+    "volume": 0.539,
+    "momentum": 0.301,
+    "relative_strength": 0.984,
+    "ml_outlier": 0.991
+   },
+   "stats": {
+    "ret_1d": 0.1261,
+    "ret_5d": 0.1858,
+    "ret_20d": 0.0806,
+    "gap_pct": 0.0,
+    "dist_52w_high": -0.7226,
+    "vol_z": 2.4408,
+    "dollar_vol_ratio": 2.2376,
+    "dollar_volume": 3816186.0951
+   },
+   "options_flow": {
+    "call_volume": 64.0,
+    "put_volume": 229.0,
+    "call_vol_oi_ratio": 0.058,
+    "call_put_ratio": 0.279,
+    "otm_call_share": 0.969
+   }
+  },
+  {
+   "ticker": "CRML",
+   "name": "Critical Metals Corp. - Ordinary Shares",
+   "is_etf": false,
+   "close": 2.94,
+   "final_score": 0.6687,
+   "composite": 0.6312,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.576,
+    "momentum": 0.22,
+    "relative_strength": 0.969,
+    "ml_outlier": 0.994
+   },
+   "stats": {
+    "ret_1d": 0.0208,
+    "ret_5d": 0.2618,
+    "ret_20d": 0.0352,
+    "gap_pct": -0.0764,
+    "dist_52w_high": -0.8574,
+    "vol_z": 2.4869,
+    "dollar_vol_ratio": 2.7072,
+    "dollar_volume": 86167285.6771
+   },
+   "options_flow": {
+    "call_volume": 12223.0,
+    "put_volume": 2609.0,
+    "call_vol_oi_ratio": 0.185,
+    "call_put_ratio": 4.685,
+    "otm_call_share": 0.547
+   }
+  },
+  {
+   "ticker": "MSTU",
+   "name": "T-Rex 2X Long MSTR Daily Target ETF",
+   "is_etf": true,
+   "close": 5.625,
+   "final_score": 0.6624,
+   "composite": 0.6024,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.283,
+    "momentum": 0.437,
+    "relative_strength": 0.936,
+    "ml_outlier": 0.997
+   },
+   "stats": {
+    "ret_1d": 0.1421,
+    "ret_5d": 0.2363,
+    "ret_20d": -0.3978,
+    "gap_pct": 0.0782,
+    "dist_52w_high": -0.9512,
+    "vol_z": 1.4339,
+    "dollar_vol_ratio": 1.2047,
+    "dollar_volume": 130534875.0
+   },
+   "options_flow": {
+    "call_volume": 3832.0,
+    "put_volume": 991.0,
+    "call_vol_oi_ratio": 0.229,
+    "call_put_ratio": 3.867,
+    "otm_call_share": 0.825
+   }
+  },
+  {
+   "ticker": "ONDL",
+   "name": "Defiance Daily Target 2X Long ONDS ETF",
+   "is_etf": true,
+   "close": 1.81,
+   "final_score": 0.66,
+   "composite": 0.6,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.207,
+    "momentum": 0.463,
+    "relative_strength": 0.997,
+    "ml_outlier": 0.998
+   },
+   "stats": {
+    "ret_1d": 0.1908,
+    "ret_5d": 0.4365,
+    "ret_20d": 0.5671,
+    "gap_pct": 0.0395,
+    "dist_52w_high": -0.9645,
+    "vol_z": 0.9121,
+    "dollar_vol_ratio": 1.2665,
+    "dollar_volume": 5017138.8414
+   },
+   "options_flow": {
+    "call_volume": 165.0,
+    "put_volume": 20.0,
+    "call_vol_oi_ratio": 0.338,
+    "call_put_ratio": 8.25,
+    "otm_call_share": 0.982
+   }
+  },
+  {
+   "ticker": "CARS",
+   "name": "Cars.com Inc. Common Stock",
+   "is_etf": false,
+   "close": 17.01,
+   "final_score": 0.6452,
+   "composite": 0.5852,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.167,
+    "momentum": 0.47,
+    "relative_strength": 0.991,
+    "ml_outlier": 0.98
+   },
+   "stats": {
+    "ret_1d": 0.0006,
+    "ret_5d": 0.3415,
+    "ret_20d": 0.3394,
+    "gap_pct": -0.0012,
+    "dist_52w_high": 0.0,
+    "vol_z": 0.1938,
+    "dollar_vol_ratio": 1.7754,
+    "dollar_volume": 15819300.2129
+   },
+   "options_flow": {
+    "call_volume": 656.0,
+    "put_volume": 85.0,
+    "call_vol_oi_ratio": 0.651,
+    "call_put_ratio": 7.718,
+    "otm_call_share": 0.683
+   }
+  },
+  {
+   "ticker": "ETJ",
+   "name": "Eaton Vance Risk-Managed Diversified Equity Income Fund Common Shares of Beneficial Interest",
+   "is_etf": false,
+   "close": 7.84,
+   "final_score": 0.6452,
+   "composite": 0.6452,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.737,
+    "momentum": 0.198,
+    "relative_strength": 0.862,
+    "ml_outlier": 0.961
+   },
+   "stats": {
+    "ret_1d": 0.0302,
+    "ret_5d": 0.0481,
+    "ret_20d": 0.0421,
+    "gap_pct": 0.0066,
+    "dist_52w_high": -0.0476,
+    "vol_z": 3.1856,
+    "dollar_vol_ratio": 3.7892,
+    "dollar_volume": 5319063.7835
+   }
+  },
+  {
+   "ticker": "EH",
+   "name": "EHang Holdings Limited - ADS",
+   "is_etf": false,
+   "close": 2.98,
+   "final_score": 0.6394,
+   "composite": 0.5794,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.292,
+    "momentum": 0.312,
+    "relative_strength": 0.994,
+    "ml_outlier": 0.997
+   },
+   "stats": {
+    "ret_1d": 0.1825,
+    "ret_5d": 0.3454,
+    "ret_20d": 0.1595,
+    "gap_pct": 0.0079,
+    "dist_52w_high": -0.8012,
+    "vol_z": 1.3331,
+    "dollar_vol_ratio": 1.6257,
+    "dollar_volume": 4925046.0315
+   },
+   "options_flow": {
+    "call_volume": 864.0,
+    "put_volume": 230.0,
+    "call_vol_oi_ratio": 0.005,
+    "call_put_ratio": 3.757,
+    "otm_call_share": 0.817
+   }
+  },
+  {
+   "ticker": "SPWR",
+   "name": "SunPower Inc. - Common Stock",
+   "is_etf": false,
+   "close": 7.19,
+   "final_score": 0.6362,
+   "composite": 0.6362,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.248,
+    "momentum": 0.541,
+    "relative_strength": 0.999,
+    "ml_outlier": 0.997
+   },
+   "stats": {
+    "ret_1d": 0.2862,
+    "ret_5d": 0.1748,
+    "ret_20d": 2.6872,
+    "gap_pct": -0.0089,
+    "dist_52w_high": -0.011,
+    "vol_z": -0.9559,
+    "dollar_vol_ratio": 4.1887,
+    "dollar_volume": 3450481.0275
+   }
+  },
+  {
+   "ticker": "LGLV",
+   "name": "State Street SPDR US Large Cap Low Volatility Index ETF",
+   "is_etf": true,
+   "close": 193.74,
+   "final_score": 0.6293,
+   "composite": 0.5918,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.533,
+    "momentum": 0.425,
+    "relative_strength": 0.623,
+    "ml_outlier": 0.899
+   },
+   "stats": {
+    "ret_1d": 0.0097,
+    "ret_5d": 0.0348,
+    "ret_20d": 0.0084,
+    "gap_pct": 0.0022,
+    "dist_52w_high": -0.0032,
+    "vol_z": 2.0908,
+    "dollar_vol_ratio": 3.2864,
+    "dollar_volume": 15044298.9066
+   },
+   "options_flow": {
+    "call_volume": 1.0,
+    "put_volume": 0.0,
+    "call_vol_oi_ratio": 0.333,
+    "call_put_ratio": 1000000000.0,
+    "otm_call_share": 0.0
+   }
+  },
+  {
+   "ticker": "SIF",
+   "name": "SIFCO Industries, Inc. Common Stock",
+   "is_etf": false,
+   "close": 31.85,
+   "final_score": 0.6293,
+   "composite": 0.6293,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.301,
+    "momentum": 0.468,
+    "relative_strength": 0.998,
+    "ml_outlier": 0.996
+   },
+   "stats": {
+    "ret_1d": 0.0016,
+    "ret_5d": 0.4353,
+    "ret_20d": 1.2149,
+    "gap_pct": 0.0,
+    "dist_52w_high": -0.0013,
+    "vol_z": 0.7406,
+    "dollar_vol_ratio": 3.1573,
+    "dollar_volume": 3869775.0463
+   }
+  },
+  {
+   "ticker": "IDHQ",
+   "name": "Invesco S&P International Developed Quality ETF",
+   "is_etf": true,
+   "close": 39.32,
+   "final_score": 0.6256,
+   "composite": 0.6256,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.466,
+    "momentum": 0.43,
+    "relative_strength": 0.885,
+    "ml_outlier": 0.899
+   },
+   "stats": {
+    "ret_1d": 0.0054,
+    "ret_5d": 0.0848,
+    "ret_20d": 0.073,
+    "gap_pct": 0.0033,
+    "dist_52w_high": -0.018,
+    "vol_z": 1.7759,
+    "dollar_vol_ratio": 3.1808,
+    "dollar_volume": 31526775.7553
+   }
+  },
+  {
+   "ticker": "HAKY",
+   "name": "Amplify HACK Cybersecurity Covered Call ETF",
+   "is_etf": true,
+   "close": 36.37,
+   "final_score": 0.6236,
+   "composite": 0.6236,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.499,
+    "momentum": 0.319,
+    "relative_strength": 0.944,
+    "ml_outlier": 0.947
+   },
+   "stats": {
+    "ret_1d": 0.0064,
+    "ret_5d": 0.0613,
+    "ret_20d": 0.2342,
+    "gap_pct": 0.0163,
+    "dist_52w_high": 0.0,
+    "vol_z": 1.6672,
+    "dollar_vol_ratio": 4.402,
+    "dollar_volume": 3124182.9082
+   }
+  },
+  {
+   "ticker": "UAMY",
+   "name": "United States Antimony Corporation Common Stock",
+   "is_etf": false,
+   "close": 2.74,
+   "final_score": 0.6181,
+   "composite": 0.5806,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.378,
+    "momentum": 0.234,
+    "relative_strength": 0.99,
+    "ml_outlier": 0.995
+   },
+   "stats": {
+    "ret_1d": 0.0148,
+    "ret_5d": 0.3769,
+    "ret_20d": 0.2398,
+    "gap_pct": -0.0741,
+    "dist_52w_high": -0.7827,
+    "vol_z": 1.681,
+    "dollar_vol_ratio": 1.9945,
+    "dollar_volume": 32152804.1119
+   },
+   "options_flow": {
+    "call_volume": 3371.0,
+    "put_volume": 745.0,
+    "call_vol_oi_ratio": 0.037,
+    "call_put_ratio": 4.525,
+    "otm_call_share": 0.405
+   }
+  },
+  {
+   "ticker": "SND",
+   "name": "Smart Sand, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 5.635,
+   "final_score": 0.6087,
+   "composite": 0.5712,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.11,
+    "momentum": 0.487,
+    "relative_strength": 0.987,
+    "ml_outlier": 0.972
+   },
+   "stats": {
+    "ret_1d": 0.0171,
+    "ret_5d": 0.2984,
+    "ret_20d": 0.2494,
+    "gap_pct": 0.009,
+    "dist_52w_high": -0.0002,
+    "vol_z": -0.1156,
+    "dollar_vol_ratio": 1.1796,
+    "dollar_volume": 1231811.05
+   },
+   "options_flow": {
+    "call_volume": 76.0,
+    "put_volume": 6.0,
+    "call_vol_oi_ratio": 0.008,
+    "call_put_ratio": 12.667,
+    "otm_call_share": 0.211
+   }
+  },
+  {
+   "ticker": "KXIN",
+   "name": "Kaixin Holdings - Ordinary Shares",
+   "is_etf": false,
+   "close": 5.8,
+   "final_score": 0.6042,
+   "composite": 0.6042,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.374,
+    "momentum": 0.309,
+    "relative_strength": 0.998,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.2554,
+    "ret_5d": 0.3679,
+    "ret_20d": 0.9205,
+    "gap_pct": -0.0108,
+    "dist_52w_high": -0.9718,
+    "vol_z": 0.58,
+    "dollar_vol_ratio": 5.6657,
+    "dollar_volume": 3510740.1155
+   }
+  },
+  {
+   "ticker": "PSQO",
+   "name": "Palmer Square Credit Opportunities ETF",
+   "is_etf": true,
+   "close": 20.43,
+   "final_score": 0.5986,
+   "composite": 0.5986,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.819,
+    "momentum": 0.292,
+    "relative_strength": 0.371,
+    "ml_outlier": 0.955
+   },
+   "stats": {
+    "ret_1d": 0.0018,
+    "ret_5d": 0.0018,
+    "ret_20d": 0.0076,
+    "gap_pct": -0.0007,
+    "dist_52w_high": -0.0002,
+    "vol_z": 2.8143,
+    "dollar_vol_ratio": 25.1452,
+    "dollar_volume": 20893740.8821
+   }
+  },
+  {
+   "ticker": "MSTX",
+   "name": "Defiance Daily Target 2x Long MSTR ETF",
+   "is_etf": true,
+   "close": 2.54,
+   "final_score": 0.5975,
+   "composite": 0.575,
+   "options_bonus": 0.0225,
+   "signals": {
+    "volume": 0.199,
+    "momentum": 0.435,
+    "relative_strength": 0.928,
+    "ml_outlier": 0.996
+   },
+   "stats": {
+    "ret_1d": 0.139,
+    "ret_5d": 0.233,
+    "ret_20d": -0.4038,
+    "gap_pct": 0.0673,
+    "dist_52w_high": -0.9525,
+    "vol_z": 1.0712,
+    "dollar_vol_ratio": 0.7327,
+    "dollar_volume": 51771041.2225
+   },
+   "options_flow": {
+    "call_volume": 5990.0,
+    "put_volume": 3807.0,
+    "call_vol_oi_ratio": 0.165,
+    "call_put_ratio": 1.573,
+    "otm_call_share": 0.816
+   }
+  },
+  {
+   "ticker": "ZCSH",
+   "name": "The Zcash ETF Shares",
+   "is_etf": true,
+   "close": 20.85,
+   "final_score": 0.5964,
+   "composite": 0.5739,
+   "options_bonus": 0.0225,
+   "signals": {
+    "volume": 0.224,
+    "momentum": 0.404,
+    "relative_strength": 0.964,
+    "ml_outlier": 0.964
+   },
+   "stats": {
+    "ret_1d": 0.077,
+    "ret_5d": 0.15,
+    "ret_20d": 0.0286,
+    "gap_pct": 0.0356,
+    "dist_52w_high": -0.4984,
+    "vol_z": 1.002,
+    "dollar_vol_ratio": 1.3459,
+    "dollar_volume": 44439690.8131
+   },
+   "options_flow": {
+    "call_volume": 1338.0,
+    "put_volume": 921.0,
+    "call_vol_oi_ratio": 0.176,
+    "call_put_ratio": 1.453,
+    "otm_call_share": 0.907
+   }
+  },
+  {
+   "ticker": "EDOW",
+   "name": "First Trust Dow 30 Equal Weight ETF",
+   "is_etf": true,
+   "close": 45.82,
+   "final_score": 0.5908,
+   "composite": 0.5908,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.785,
+    "momentum": 0.159,
+    "relative_strength": 0.605,
+    "ml_outlier": 0.934
+   },
+   "stats": {
+    "ret_1d": 0.009,
+    "ret_5d": 0.0331,
+    "ret_20d": 0.0074,
+    "gap_pct": 0.0029,
+    "dist_52w_high": -0.0352,
+    "vol_z": 3.0071,
+    "dollar_vol_ratio": 6.2021,
+    "dollar_volume": 4279587.9715
+   }
+  },
+  {
+   "ticker": "MSTP",
+   "name": "GraniteShares 2x Long MSTR Daily ETF",
+   "is_etf": true,
+   "close": 4.035,
+   "final_score": 0.5897,
+   "composite": 0.5897,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.242,
+    "momentum": 0.437,
+    "relative_strength": 0.934,
+    "ml_outlier": 0.997
+   },
+   "stats": {
+    "ret_1d": 0.1398,
+    "ret_5d": 0.2355,
+    "ret_20d": -0.3951,
+    "gap_pct": 0.0565,
+    "dist_52w_high": -0.9469,
+    "vol_z": 1.147,
+    "dollar_vol_ratio": 1.2956,
+    "dollar_volume": 1161676.4561
+   }
+  },
+  {
+   "ticker": "MST",
+   "name": "Defiance Leveraged Long + Income MSTR ETF",
+   "is_etf": true,
+   "close": 2.134,
+   "final_score": 0.5781,
+   "composite": 0.5781,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.222,
+    "momentum": 0.434,
+    "relative_strength": 0.91,
+    "ml_outlier": 0.996
+   },
+   "stats": {
+    "ret_1d": 0.1232,
+    "ret_5d": 0.2089,
+    "ret_20d": -0.3695,
+    "gap_pct": 0.0526,
+    "dist_52w_high": -0.9331,
+    "vol_z": 1.1471,
+    "dollar_vol_ratio": 0.9643,
+    "dollar_volume": 893719.2264
+   },
+   "options_flow": {
+    "call_volume": 293.0,
+    "put_volume": 106.0,
+    "call_vol_oi_ratio": 0.272,
+    "call_put_ratio": 2.764,
+    "otm_call_share": 0.495
+   }
+  },
+  {
+   "ticker": "UUUG",
+   "name": "Leverage Shares 2X Long UUUU Daily ETF",
+   "is_etf": true,
+   "close": 16.168,
+   "final_score": 0.5747,
+   "composite": 0.5747,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.332,
+    "momentum": 0.255,
+    "relative_strength": 0.997,
+    "ml_outlier": 0.997
+   },
+   "stats": {
+    "ret_1d": 0.0729,
+    "ret_5d": 0.46,
+    "ret_20d": 0.5576,
+    "gap_pct": -0.0518,
+    "dist_52w_high": -0.9726,
+    "vol_z": 1.4691,
+    "dollar_vol_ratio": 1.878,
+    "dollar_volume": 1257870.343
+   },
+   "options_flow": {
+    "call_volume": 114.0,
+    "put_volume": 50.0,
+    "call_vol_oi_ratio": 0.078,
+    "call_put_ratio": 2.28,
+    "otm_call_share": 0.044
+   }
+  },
+  {
+   "ticker": "ILCV",
+   "name": "iShares Morningstar Large-Cap  Value ETF",
+   "is_etf": true,
+   "close": 107.98,
+   "final_score": 0.5711,
+   "composite": 0.5711,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.683,
+    "momentum": 0.158,
+    "relative_strength": 0.668,
+    "ml_outlier": 0.926
+   },
+   "stats": {
+    "ret_1d": 0.0093,
+    "ret_5d": 0.039,
+    "ret_20d": 0.0147,
+    "gap_pct": 0.0039,
+    "dist_52w_high": -0.0293,
+    "vol_z": 2.4214,
+    "dollar_vol_ratio": 5.8476,
+    "dollar_volume": 16909668.5257
+   }
+  },
+  {
+   "ticker": "PSQA",
+   "name": "Palmer Square CLO Senior Debt ETF",
+   "is_etf": true,
+   "close": 20.6,
+   "final_score": 0.5672,
+   "composite": 0.5672,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.668,
+    "momentum": 0.329,
+    "relative_strength": 0.394,
+    "ml_outlier": 0.948
+   },
+   "stats": {
+    "ret_1d": 0.0041,
+    "ret_5d": 0.0031,
+    "ret_20d": 0.0065,
+    "gap_pct": 0.0041,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.2315,
+    "dollar_vol_ratio": 7.0356,
+    "dollar_volume": 10637840.197
+   }
+  },
+  {
+   "ticker": "XPER",
+   "name": "Xperi Inc. Common Stock",
+   "is_etf": false,
+   "close": 6.03,
+   "final_score": 0.5635,
+   "composite": 0.5635,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.673,
+    "momentum": 0.007,
+    "relative_strength": 0.878,
+    "ml_outlier": 0.92
+   },
+   "stats": {
+    "ret_1d": 0.005,
+    "ret_5d": 0.056,
+    "ret_20d": 0.1085,
+    "gap_pct": 0.0017,
+    "dist_52w_high": -0.3021,
+    "vol_z": 2.8772,
+    "dollar_vol_ratio": 3.31,
+    "dollar_volume": 7307757.2543
+   },
+   "options_flow": {
+    "call_volume": 13.0,
+    "put_volume": 722.0,
+    "call_vol_oi_ratio": 0.017,
+    "call_put_ratio": 0.018,
+    "otm_call_share": 0.385
+   }
+  }
+ ]
+}
