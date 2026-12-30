@@ -1,0 +1,1011 @@
+{
+ "generated_at": "2026-12-30T02:47:49+00:00",
+ "asof": "2026-12-30",
+ "universe_size": 12086,
+ "scanned": 6729,
+ "candidates": 2410,
+ "flagged_options_flow": 0,
+ "disclaimer": "Statistical anomaly screen, not investment advice. Anomalies mark unusual behavior, not guaranteed appreciation. Do your own research.",
+ "results": [
+  {
+   "ticker": "CRMX",
+   "name": "Tradr 2X Long CRML Daily ETF",
+   "is_etf": true,
+   "close": 3.81,
+   "final_score": 0.7835,
+   "composite": 0.7835,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.893,
+    "momentum": 0.386,
+    "relative_strength": 1.0,
+    "ml_outlier": 1.0
+   },
+   "stats": {
+    "ret_1d": 0.3559,
+    "ret_5d": 1.8035,
+    "ret_20d": 0.5551,
+    "gap_pct": 0.1246,
+    "dist_52w_high": -0.9925,
+    "vol_z": 3.3607,
+    "dollar_vol_ratio": 38.2732,
+    "dollar_volume": 19319366.7099
+   }
+  },
+  {
+   "ticker": "CRML",
+   "name": "Critical Metals Corp. - Ordinary Shares",
+   "is_etf": false,
+   "close": 4.18,
+   "final_score": 0.7705,
+   "composite": 0.7705,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.898,
+    "momentum": 0.337,
+    "relative_strength": 0.999,
+    "ml_outlier": 1.0
+   },
+   "stats": {
+    "ret_1d": 0.1909,
+    "ret_5d": 0.7712,
+    "ret_20d": 0.3887,
+    "gap_pct": 0.0541,
+    "dist_52w_high": -0.7973,
+    "vol_z": 3.6017,
+    "dollar_vol_ratio": 11.6584,
+    "dollar_volume": 375738094.5694
+   }
+  },
+  {
+   "ticker": "USGG",
+   "name": "Leverage Shares 2X Long USAR Daily ETF",
+   "is_etf": true,
+   "close": 14.68,
+   "final_score": 0.7525,
+   "composite": 0.7525,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.904,
+    "momentum": 0.272,
+    "relative_strength": 0.998,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.1054,
+    "ret_5d": 0.8845,
+    "ret_20d": -0.0094,
+    "gap_pct": 0.0678,
+    "dist_52w_high": -0.977,
+    "vol_z": 3.5688,
+    "dollar_vol_ratio": 15.5242,
+    "dollar_volume": 17036140.3542
+   }
+  },
+  {
+   "ticker": "GEMI",
+   "name": "Gemini Space Station, Inc. - Class A Common Stock",
+   "is_etf": false,
+   "close": 1.56,
+   "final_score": 0.7512,
+   "composite": 0.7512,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.861,
+    "momentum": 0.312,
+    "relative_strength": 0.997,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.1685,
+    "ret_5d": 0.3565,
+    "ret_20d": 0.1223,
+    "gap_pct": 0.1311,
+    "dist_52w_high": -0.8712,
+    "vol_z": 4.9914,
+    "dollar_vol_ratio": 4.1438,
+    "dollar_volume": 19599059.2811
+   }
+  },
+  {
+   "ticker": "NFE",
+   "name": "New Fortress Energy Inc. - Class A Common Stock",
+   "is_etf": false,
+   "close": 6.75,
+   "final_score": 0.7482,
+   "composite": 0.7482,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.816,
+    "momentum": 0.346,
+    "relative_strength": 0.999,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.214,
+    "ret_5d": 0.5,
+    "ret_20d": 0.3366,
+    "gap_pct": -0.0108,
+    "dist_52w_high": -0.9224,
+    "vol_z": 2.976,
+    "dollar_vol_ratio": 9.2836,
+    "dollar_volume": 13711950.0
+   }
+  },
+  {
+   "ticker": "USAR",
+   "name": "USA Rare Earth, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 7.24,
+   "final_score": 0.7325,
+   "composite": 0.7325,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.864,
+    "momentum": 0.251,
+    "relative_strength": 0.995,
+    "ml_outlier": 0.996
+   },
+   "stats": {
+    "ret_1d": 0.05,
+    "ret_5d": 0.3923,
+    "ret_20d": 0.0726,
+    "gap_pct": 0.0239,
+    "dist_52w_high": -0.7642,
+    "vol_z": 3.4873,
+    "dollar_vol_ratio": 7.8072,
+    "dollar_volume": 1090535825.5243
+   }
+  },
+  {
+   "ticker": "USAX",
+   "name": "Tradr 2X Long USAR Daily ETF",
+   "is_etf": true,
+   "close": 19.8,
+   "final_score": 0.7098,
+   "composite": 0.7098,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.765,
+    "momentum": 0.27,
+    "relative_strength": 0.998,
+    "ml_outlier": 0.998
+   },
+   "stats": {
+    "ret_1d": 0.1,
+    "ret_5d": 0.8893,
+    "ret_20d": -0.0256,
+    "gap_pct": 0.0439,
+    "dist_52w_high": -0.9764,
+    "vol_z": 2.7115,
+    "dollar_vol_ratio": 8.0024,
+    "dollar_volume": 6454799.7513
+   }
+  },
+  {
+   "ticker": "REXC",
+   "name": "Sprott Rare Earths Ex-China ETF",
+   "is_etf": true,
+   "close": 13.87,
+   "final_score": 0.709,
+   "composite": 0.709,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.812,
+    "momentum": 0.234,
+    "relative_strength": 0.988,
+    "ml_outlier": 0.989
+   },
+   "stats": {
+    "ret_1d": 0.0358,
+    "ret_5d": 0.1675,
+    "ret_20d": 0.1754,
+    "gap_pct": 0.0112,
+    "dist_52w_high": -0.4153,
+    "vol_z": 2.8762,
+    "dollar_vol_ratio": 11.2986,
+    "dollar_volume": 17646800.8544
+   }
+  },
+  {
+   "ticker": "NCT",
+   "name": "Intercont (Cayman) Limited - Class A Ordinary shares",
+   "is_etf": false,
+   "close": 11.41,
+   "final_score": 0.6981,
+   "composite": 0.6981,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.489,
+    "momentum": 0.505,
+    "relative_strength": 0.999,
+    "ml_outlier": 1.0
+   },
+   "stats": {
+    "ret_1d": 0.3551,
+    "ret_5d": 0.4809,
+    "ret_20d": 0.8054,
+    "gap_pct": 0.0333,
+    "dist_52w_high": -0.9311,
+    "vol_z": 0.9454,
+    "dollar_vol_ratio": 22.4521,
+    "dollar_volume": 11795657.8423
+   }
+  },
+  {
+   "ticker": "CMRC",
+   "name": "Commerce.com, Inc. - Series 1 Common Stock",
+   "is_etf": false,
+   "close": 4.12,
+   "final_score": 0.6959,
+   "composite": 0.6959,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.792,
+    "momentum": 0.21,
+    "relative_strength": 0.991,
+    "ml_outlier": 0.986
+   },
+   "stats": {
+    "ret_1d": 0.0,
+    "ret_5d": 0.241,
+    "ret_20d": 0.2299,
+    "gap_pct": -0.0024,
+    "dist_52w_high": -0.0485,
+    "vol_z": 2.7842,
+    "dollar_vol_ratio": 10.0732,
+    "dollar_volume": 16901475.5305
+   }
+  },
+  {
+   "ticker": "BWLP",
+   "name": "BW LPG Limited Common Shares",
+   "is_etf": false,
+   "close": 24.41,
+   "final_score": 0.6952,
+   "composite": 0.6952,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.698,
+    "momentum": 0.328,
+    "relative_strength": 0.969,
+    "ml_outlier": 0.968
+   },
+   "stats": {
+    "ret_1d": 0.0432,
+    "ret_5d": 0.0567,
+    "ret_20d": 0.1055,
+    "gap_pct": 0.0162,
+    "dist_52w_high": -0.0184,
+    "vol_z": 3.0212,
+    "dollar_vol_ratio": 3.4046,
+    "dollar_volume": 40220356.7486
+   }
+  },
+  {
+   "ticker": "DIVN",
+   "name": "Horizon Dividend Income ETF",
+   "is_etf": true,
+   "close": 31.65,
+   "final_score": 0.6908,
+   "composite": 0.6908,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.844,
+    "momentum": 0.343,
+    "relative_strength": 0.8,
+    "ml_outlier": 0.874
+   },
+   "stats": {
+    "ret_1d": 0.0038,
+    "ret_5d": 0.0288,
+    "ret_20d": -0.0045,
+    "gap_pct": 0.0009,
+    "dist_52w_high": -0.0174,
+    "vol_z": 3.3041,
+    "dollar_vol_ratio": 7.6848,
+    "dollar_volume": 9294750.338
+   }
+  },
+  {
+   "ticker": "NMM",
+   "name": "Navios Maritime Partners LP Common Units Representing Limited Partner Interests",
+   "is_etf": false,
+   "close": 99.93,
+   "final_score": 0.6883,
+   "composite": 0.6883,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.619,
+    "momentum": 0.367,
+    "relative_strength": 0.984,
+    "ml_outlier": 0.979
+   },
+   "stats": {
+    "ret_1d": 0.053,
+    "ret_5d": 0.0881,
+    "ret_20d": 0.1756,
+    "gap_pct": 0.0011,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.4228,
+    "dollar_vol_ratio": 3.7673,
+    "dollar_volume": 49145574.1501
+   }
+  },
+  {
+   "ticker": "BEP",
+   "name": "Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares",
+   "is_etf": false,
+   "close": 37.07,
+   "final_score": 0.6836,
+   "composite": 0.6836,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.619,
+    "momentum": 0.366,
+    "relative_strength": 0.975,
+    "ml_outlier": 0.965
+   },
+   "stats": {
+    "ret_1d": 0.0692,
+    "ret_5d": 0.0215,
+    "ret_20d": 0.1407,
+    "gap_pct": 0.0023,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.3028,
+    "dollar_vol_ratio": 4.3525,
+    "dollar_volume": 159059954.6906
+   }
+  },
+  {
+   "ticker": "RC",
+   "name": "Ready Capital Corporation Common Stock",
+   "is_etf": false,
+   "close": 5.15,
+   "final_score": 0.6689,
+   "composite": 0.6689,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.633,
+    "momentum": 0.273,
+    "relative_strength": 0.995,
+    "ml_outlier": 0.991
+   },
+   "stats": {
+    "ret_1d": 0.2089,
+    "ret_5d": 0.2118,
+    "ret_20d": -0.0463,
+    "gap_pct": -0.0023,
+    "dist_52w_high": -0.7838,
+    "vol_z": 2.6165,
+    "dollar_vol_ratio": 3.3375,
+    "dollar_volume": 5691265.1054
+   }
+  },
+  {
+   "ticker": "OZ",
+   "name": "Belpointe PREP, LLC Class A Units",
+   "is_etf": false,
+   "close": 29.75,
+   "final_score": 0.6618,
+   "composite": 0.6618,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.666,
+    "momentum": 0.265,
+    "relative_strength": 0.948,
+    "ml_outlier": 0.966
+   },
+   "stats": {
+    "ret_1d": 0.0676,
+    "ret_5d": 0.0511,
+    "ret_20d": -0.0278,
+    "gap_pct": 0.0081,
+    "dist_52w_high": -0.5566,
+    "vol_z": 2.469,
+    "dollar_vol_ratio": 4.8249,
+    "dollar_volume": 3221925.0
+   }
+  },
+  {
+   "ticker": "MPG",
+   "name": "Leverage Shares 2X Long MP Daily ETF",
+   "is_etf": true,
+   "close": 26.03,
+   "final_score": 0.6614,
+   "composite": 0.6614,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.651,
+    "momentum": 0.227,
+    "relative_strength": 0.996,
+    "ml_outlier": 0.995
+   },
+   "stats": {
+    "ret_1d": 0.0302,
+    "ret_5d": 0.3893,
+    "ret_20d": 0.2532,
+    "gap_pct": 0.0286,
+    "dist_52w_high": -0.7871,
+    "vol_z": 2.1868,
+    "dollar_vol_ratio": 6.4737,
+    "dollar_volume": 4003414.1056
+   }
+  },
+  {
+   "ticker": "HAKY",
+   "name": "Amplify HACK Cybersecurity Covered Call ETF",
+   "is_etf": true,
+   "close": 37.1,
+   "final_score": 0.6589,
+   "composite": 0.6589,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.645,
+    "momentum": 0.282,
+    "relative_strength": 0.962,
+    "ml_outlier": 0.942
+   },
+   "stats": {
+    "ret_1d": 0.017,
+    "ret_5d": 0.0323,
+    "ret_20d": 0.1793,
+    "gap_pct": 0.0132,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.1482,
+    "dollar_vol_ratio": 6.5769,
+    "dollar_volume": 5008499.794
+   }
+  },
+  {
+   "ticker": "NLST",
+   "name": "Netlist, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 6.52,
+   "final_score": 0.6577,
+   "composite": 0.6577,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.697,
+    "momentum": 0.175,
+    "relative_strength": 0.99,
+    "ml_outlier": 0.99
+   },
+   "stats": {
+    "ret_1d": 0.0432,
+    "ret_5d": 0.1941,
+    "ret_20d": 0.1748,
+    "gap_pct": 0.048,
+    "dist_52w_high": -0.0672,
+    "vol_z": 2.5052,
+    "dollar_vol_ratio": 5.7803,
+    "dollar_volume": 49394215.8555
+   }
+  },
+  {
+   "ticker": "ALOY",
+   "name": "REalloys Inc. - Common Stock",
+   "is_etf": false,
+   "close": 5.34,
+   "final_score": 0.6531,
+   "composite": 0.6531,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.584,
+    "momentum": 0.265,
+    "relative_strength": 0.998,
+    "ml_outlier": 0.995
+   },
+   "stats": {
+    "ret_1d": 0.0574,
+    "ret_5d": 0.5569,
+    "ret_20d": 0.2654,
+    "gap_pct": 0.0178,
+    "dist_52w_high": -0.7937,
+    "vol_z": 2.4952,
+    "dollar_vol_ratio": 2.8188,
+    "dollar_volume": 27380850.7824
+   }
+  },
+  {
+   "ticker": "MOBX",
+   "name": "Mobix Labs, Inc. - Class A Common Stock",
+   "is_etf": false,
+   "close": 1.36,
+   "final_score": 0.6511,
+   "composite": 0.6511,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.654,
+    "momentum": 0.198,
+    "relative_strength": 0.979,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.2252,
+    "ret_5d": -0.1707,
+    "ret_20d": 0.0794,
+    "gap_pct": 0.1351,
+    "dist_52w_high": -0.9827,
+    "vol_z": 1.9119,
+    "dollar_vol_ratio": 22.6794,
+    "dollar_volume": 12651264.1331
+   }
+  },
+  {
+   "ticker": "FINW",
+   "name": "FinWise Bancorp - Common Stock",
+   "is_etf": false,
+   "close": 15.16,
+   "final_score": 0.6485,
+   "composite": 0.6485,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.584,
+    "momentum": 0.272,
+    "relative_strength": 0.978,
+    "ml_outlier": 0.981
+   },
+   "stats": {
+    "ret_1d": 0.0775,
+    "ret_5d": 0.0775,
+    "ret_20d": 0.0587,
+    "gap_pct": 0.0128,
+    "dist_52w_high": -0.1962,
+    "vol_z": 2.3239,
+    "dollar_vol_ratio": 3.425,
+    "dollar_volume": 1802523.9819
+   }
+  },
+  {
+   "ticker": "PFRL",
+   "name": "PGIM Floating Rate Income ETF",
+   "is_etf": true,
+   "close": 49.42,
+   "final_score": 0.6465,
+   "composite": 0.6465,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.835,
+    "momentum": 0.278,
+    "relative_strength": 0.676,
+    "ml_outlier": 0.886
+   },
+   "stats": {
+    "ret_1d": 0.0014,
+    "ret_5d": 0.0033,
+    "ret_20d": 0.007,
+    "gap_pct": 0.0,
+    "dist_52w_high": 0.0,
+    "vol_z": 3.1125,
+    "dollar_vol_ratio": 9.3989,
+    "dollar_volume": 8490355.6854
+   }
+  },
+  {
+   "ticker": "WCBR",
+   "name": "WisdomTree Cybersecurity Fund",
+   "is_etf": true,
+   "close": 59.87,
+   "final_score": 0.6357,
+   "composite": 0.6357,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.553,
+    "momentum": 0.288,
+    "relative_strength": 0.975,
+    "ml_outlier": 0.942
+   },
+   "stats": {
+    "ret_1d": 0.0218,
+    "ret_5d": 0.0433,
+    "ret_20d": 0.228,
+    "gap_pct": 0.0104,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.0662,
+    "dollar_vol_ratio": 3.8166,
+    "dollar_volume": 37364866.3334
+   }
+  },
+  {
+   "ticker": "SMC",
+   "name": "Summit Midstream Corporation Common Stock",
+   "is_etf": false,
+   "close": 38.34,
+   "final_score": 0.6335,
+   "composite": 0.6335,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.273,
+    "momentum": 0.556,
+    "relative_strength": 0.979,
+    "ml_outlier": 0.945
+   },
+   "stats": {
+    "ret_1d": 0.024,
+    "ret_5d": 0.0948,
+    "ret_20d": 0.1837,
+    "gap_pct": 0.0211,
+    "dist_52w_high": 0.0,
+    "vol_z": 1.0277,
+    "dollar_vol_ratio": 2.0605,
+    "dollar_volume": 9002232.0358
+   }
+  },
+  {
+   "ticker": "KDEF",
+   "name": "PLUS Korea Defense Industry Index ETF",
+   "is_etf": true,
+   "close": 36.93,
+   "final_score": 0.6324,
+   "composite": 0.6324,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.469,
+    "momentum": 0.356,
+    "relative_strength": 0.963,
+    "ml_outlier": 0.962
+   },
+   "stats": {
+    "ret_1d": 0.033,
+    "ret_5d": 0.0588,
+    "ret_20d": 0.1014,
+    "gap_pct": 0.0252,
+    "dist_52w_high": -0.4345,
+    "vol_z": 1.6971,
+    "dollar_vol_ratio": 3.5312,
+    "dollar_volume": 3825948.0316
+   }
+  },
+  {
+   "ticker": "IPAC",
+   "name": "iShares Core MSCI Pacific ETF",
+   "is_etf": true,
+   "close": 78.87,
+   "final_score": 0.628,
+   "composite": 0.628,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.986,
+    "momentum": 0.007,
+    "relative_strength": 0.691,
+    "ml_outlier": 0.959
+   },
+   "stats": {
+    "ret_1d": 0.0015,
+    "ret_5d": 0.0081,
+    "ret_20d": 0.0022,
+    "gap_pct": 0.0034,
+    "dist_52w_high": -0.0847,
+    "vol_z": 5.4414,
+    "dollar_vol_ratio": 24.3789,
+    "dollar_volume": 191882829.6822
+   }
+  },
+  {
+   "ticker": "ZCSH",
+   "name": "The Zcash ETF Shares",
+   "is_etf": true,
+   "close": 22.7,
+   "final_score": 0.6252,
+   "composite": 0.6252,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.494,
+    "momentum": 0.267,
+    "relative_strength": 0.995,
+    "ml_outlier": 0.989
+   },
+   "stats": {
+    "ret_1d": 0.0543,
+    "ret_5d": 0.3825,
+    "ret_20d": 0.0966,
+    "gap_pct": 0.0214,
+    "dist_52w_high": -0.4538,
+    "vol_z": 2.0479,
+    "dollar_vol_ratio": 2.7363,
+    "dollar_volume": 86691302.9137
+   }
+  },
+  {
+   "ticker": "GFUZ",
+   "name": "General Fusion Group Ltd. - Common Shares",
+   "is_etf": false,
+   "close": 5.45,
+   "final_score": 0.6217,
+   "composite": 0.6217,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.54,
+    "momentum": 0.215,
+    "relative_strength": 0.988,
+    "ml_outlier": 0.989
+   },
+   "stats": {
+    "ret_1d": -0.0055,
+    "ret_5d": 0.2302,
+    "ret_20d": 0.19,
+    "gap_pct": 0.0328,
+    "dist_52w_high": -0.6039,
+    "vol_z": 1.9456,
+    "dollar_vol_ratio": 4.079,
+    "dollar_volume": 2309164.9192
+   }
+  },
+  {
+   "ticker": "USDU",
+   "name": "WisdomTree Bloomberg U.S. Dollar Bullish Fund",
+   "is_etf": true,
+   "close": 27.64,
+   "final_score": 0.621,
+   "composite": 0.621,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.645,
+    "momentum": 0.321,
+    "relative_strength": 0.786,
+    "ml_outlier": 0.87
+   },
+   "stats": {
+    "ret_1d": 0.0055,
+    "ret_5d": 0.0052,
+    "ret_20d": 0.0222,
+    "gap_pct": 0.0025,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.1797,
+    "dollar_vol_ratio": 6.2496,
+    "dollar_volume": 47615426.9485
+   }
+  },
+  {
+   "ticker": "CSCL",
+   "name": "Direxion Daily CSCO Bull 2X ETF",
+   "is_etf": true,
+   "close": 71.84,
+   "final_score": 0.6194,
+   "composite": 0.6194,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.694,
+    "momentum": 0.047,
+    "relative_strength": 0.997,
+    "ml_outlier": 0.989
+   },
+   "stats": {
+    "ret_1d": 0.0422,
+    "ret_5d": 0.0547,
+    "ret_20d": 0.8497,
+    "gap_pct": 0.0044,
+    "dist_52w_high": -0.0618,
+    "vol_z": 2.1708,
+    "dollar_vol_ratio": 13.1692,
+    "dollar_volume": 8426831.5704
+   }
+  },
+  {
+   "ticker": "IONX",
+   "name": "Defiance Daily Target 2X Long IONQ ETF",
+   "is_etf": true,
+   "close": 10.12,
+   "final_score": 0.6183,
+   "composite": 0.6183,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.682,
+    "momentum": 0.059,
+    "relative_strength": 0.981,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.174,
+    "ret_5d": -0.2362,
+    "ret_20d": 0.3177,
+    "gap_pct": 0.1688,
+    "dist_52w_high": -0.9028,
+    "vol_z": 2.6353,
+    "dollar_vol_ratio": 4.4179,
+    "dollar_volume": 83923135.051
+   }
+  },
+  {
+   "ticker": "CYPH",
+   "name": "Cypherpunk Technologies Inc. - Common Stock",
+   "is_etf": false,
+   "close": 16.05,
+   "final_score": 0.6142,
+   "composite": 0.6142,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.394,
+    "momentum": 0.324,
+    "relative_strength": 0.998,
+    "ml_outlier": 0.996
+   },
+   "stats": {
+    "ret_1d": 0.169,
+    "ret_5d": 0.7221,
+    "ret_20d": -0.0776,
+    "gap_pct": 0.008,
+    "dist_52w_high": -0.6104,
+    "vol_z": 1.8349,
+    "dollar_vol_ratio": 1.7946,
+    "dollar_volume": 47479107.7431
+   }
+  },
+  {
+   "ticker": "MITT",
+   "name": "TPG Mortgage Investment Trust, Inc. Common Stock",
+   "is_etf": false,
+   "close": 4.47,
+   "final_score": 0.6102,
+   "composite": 0.6102,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.41,
+    "momentum": 0.314,
+    "relative_strength": 0.984,
+    "ml_outlier": 0.982
+   },
+   "stats": {
+    "ret_1d": 0.085,
+    "ret_5d": 0.0771,
+    "ret_20d": 0.1075,
+    "gap_pct": 0.0631,
+    "dist_52w_high": -0.4288,
+    "vol_z": 1.6771,
+    "dollar_vol_ratio": 2.5123,
+    "dollar_volume": 6135968.712
+   }
+  },
+  {
+   "ticker": "GRML",
+   "name": "Greenland Mines Ltd - Common Stock",
+   "is_etf": false,
+   "close": 4.52,
+   "final_score": 0.6076,
+   "composite": 0.6076,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.432,
+    "momentum": 0.267,
+    "relative_strength": 0.996,
+    "ml_outlier": 0.993
+   },
+   "stats": {
+    "ret_1d": 0.1133,
+    "ret_5d": 0.1926,
+    "ret_20d": 0.2452,
+    "gap_pct": 0.0099,
+    "dist_52w_high": -0.8601,
+    "vol_z": 1.2689,
+    "dollar_vol_ratio": 4.511,
+    "dollar_volume": 14776783.9376
+   }
+  },
+  {
+   "ticker": "FRPH",
+   "name": "FRP Holdings, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 18.52,
+   "final_score": 0.6065,
+   "composite": 0.6065,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.603,
+    "momentum": 0.202,
+    "relative_strength": 0.936,
+    "ml_outlier": 0.89
+   },
+   "stats": {
+    "ret_1d": 0.0232,
+    "ret_5d": 0.0736,
+    "ret_20d": 0.0109,
+    "gap_pct": -0.0011,
+    "dist_52w_high": -0.2754,
+    "vol_z": 2.6515,
+    "dollar_vol_ratio": 2.6834,
+    "dollar_volume": 6013444.1486
+   }
+  },
+  {
+   "ticker": "SGHT",
+   "name": "Sight Sciences, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 15.48,
+   "final_score": 0.6054,
+   "composite": 0.6054,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.343,
+    "momentum": 0.376,
+    "relative_strength": 0.99,
+    "ml_outlier": 0.959
+   },
+   "stats": {
+    "ret_1d": 0.0327,
+    "ret_5d": 0.081,
+    "ret_20d": 0.3651,
+    "gap_pct": 0.0007,
+    "dist_52w_high": 0.0,
+    "vol_z": 1.1015,
+    "dollar_vol_ratio": 3.0518,
+    "dollar_volume": 11182751.6693
+   }
+  },
+  {
+   "ticker": "UTI",
+   "name": "Universal Technical Institute Inc Common Stock",
+   "is_etf": false,
+   "close": 28.79,
+   "final_score": 0.6046,
+   "composite": 0.6046,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.343,
+    "momentum": 0.346,
+    "relative_strength": 0.996,
+    "ml_outlier": 0.993
+   },
+   "stats": {
+    "ret_1d": 0.0663,
+    "ret_5d": 0.1018,
+    "ret_20d": 0.5412,
+    "gap_pct": 0.0581,
+    "dist_52w_high": -0.4377,
+    "vol_z": 1.3867,
+    "dollar_vol_ratio": 2.2823,
+    "dollar_volume": 66136390.1031
+   }
+  },
+  {
+   "ticker": "NGL",
+   "name": "NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests",
+   "is_etf": false,
+   "close": 17.29,
+   "final_score": 0.6041,
+   "composite": 0.6041,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.395,
+    "momentum": 0.295,
+    "relative_strength": 0.993,
+    "ml_outlier": 0.993
+   },
+   "stats": {
+    "ret_1d": 0.1235,
+    "ret_5d": 0.1013,
+    "ret_20d": 0.2007,
+    "gap_pct": 0.0396,
+    "dist_52w_high": -0.0886,
+    "vol_z": 1.4016,
+    "dollar_vol_ratio": 3.1263,
+    "dollar_volume": 7640451.4046
+   }
+  },
+  {
+   "ticker": "MP",
+   "name": "MP Materials Corp. Common Stock",
+   "is_etf": false,
+   "close": 42.77,
+   "final_score": 0.6036,
+   "composite": 0.6036,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.512,
+    "momentum": 0.196,
+    "relative_strength": 0.986,
+    "ml_outlier": 0.969
+   },
+   "stats": {
+    "ret_1d": 0.0162,
+    "ret_5d": 0.1937,
+    "ret_20d": 0.1516,
+    "gap_pct": 0.0097,
+    "dist_52w_high": -0.4113,
+    "vol_z": 1.9563,
+    "dollar_vol_ratio": 3.3974,
+    "dollar_volume": 828827007.8709
+   }
+  }
+ ]
+}
