@@ -1,0 +1,1186 @@
+{
+ "generated_at": "2027-01-02T02:49:09+00:00",
+ "asof": "2027-01-02",
+ "universe_size": 12086,
+ "scanned": 6736,
+ "candidates": 1579,
+ "flagged_options_flow": 20,
+ "disclaimer": "Statistical anomaly screen, not investment advice. Anomalies mark unusual behavior, not guaranteed appreciation. Do your own research.",
+ "results": [
+  {
+   "ticker": "TGB",
+   "name": "Trekor Metals Limited Common Shares",
+   "is_etf": false,
+   "close": 7.19,
+   "final_score": 0.8995,
+   "composite": 0.862,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.912,
+    "momentum": 0.629,
+    "relative_strength": 0.998,
+    "ml_outlier": 1.0
+   },
+   "stats": {
+    "ret_1d": 0.2418,
+    "ret_5d": 0.1691,
+    "ret_20d": 0.113,
+    "gap_pct": 0.1848,
+    "dist_52w_high": -0.2572,
+    "vol_z": 4.4971,
+    "dollar_vol_ratio": 6.725,
+    "dollar_volume": 168462420.3407
+   },
+   "options_flow": {
+    "call_volume": 14525.0,
+    "put_volume": 2708.0,
+    "call_vol_oi_ratio": 0.29,
+    "call_put_ratio": 5.364,
+    "otm_call_share": 0.524
+   }
+  },
+  {
+   "ticker": "TONX",
+   "name": "TON Strategy Company - Common Stock",
+   "is_etf": false,
+   "close": 1.92,
+   "final_score": 0.8725,
+   "composite": 0.85,
+   "options_bonus": 0.0225,
+   "signals": {
+    "volume": 0.99,
+    "momentum": 0.511,
+    "relative_strength": 0.998,
+    "ml_outlier": 1.0
+   },
+   "stats": {
+    "ret_1d": 0.4118,
+    "ret_5d": 0.1327,
+    "ret_20d": -0.2471,
+    "gap_pct": 0.3456,
+    "dist_52w_high": -0.5461,
+    "vol_z": 5.5095,
+    "dollar_vol_ratio": 46.1535,
+    "dollar_volume": 31620479.2932
+   },
+   "options_flow": {
+    "call_volume": 53.0,
+    "put_volume": 226.0,
+    "call_vol_oi_ratio": 0.293,
+    "call_put_ratio": 0.235,
+    "otm_call_share": 1.0
+   }
+  },
+  {
+   "ticker": "CERY",
+   "name": "State Street SPDR Bloomberg Enhanced Roll Yield Commodity Strategy No K-1 ETF",
+   "is_etf": true,
+   "close": 26.32,
+   "final_score": 0.7959,
+   "composite": 0.6459,
+   "options_bonus": 0.15,
+   "signals": {
+    "volume": 0.835,
+    "momentum": 0.107,
+    "relative_strength": 0.842,
+    "ml_outlier": 0.974
+   },
+   "stats": {
+    "ret_1d": 0.0237,
+    "ret_5d": -0.0077,
+    "ret_20d": -0.0397,
+    "gap_pct": 0.0241,
+    "dist_52w_high": -0.1259,
+    "vol_z": 2.9111,
+    "dollar_vol_ratio": 34.424,
+    "dollar_volume": 88406246.9749
+   },
+   "options_flow": {
+    "call_volume": 6.0,
+    "put_volume": 1.0,
+    "call_vol_oi_ratio": 6000000000.0,
+    "call_put_ratio": 6.0,
+    "otm_call_share": 1.0
+   }
+  },
+  {
+   "ticker": "NRP",
+   "name": "Natural Resource Partners LP Limited Partnership",
+   "is_etf": false,
+   "close": 135.7,
+   "final_score": 0.7824,
+   "composite": 0.7824,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.808,
+    "momentum": 0.475,
+    "relative_strength": 0.994,
+    "ml_outlier": 0.994
+   },
+   "stats": {
+    "ret_1d": 0.0732,
+    "ret_5d": 0.11,
+    "ret_20d": 0.1611,
+    "gap_pct": -0.0004,
+    "dist_52w_high": 0.0,
+    "vol_z": 3.0754,
+    "dollar_vol_ratio": 7.057,
+    "dollar_volume": 14248499.6796
+   },
+   "options_flow": {
+    "call_volume": 279.0,
+    "put_volume": 238.0,
+    "call_vol_oi_ratio": 0.407,
+    "call_put_ratio": 1.172,
+    "otm_call_share": 0.036
+   }
+  },
+  {
+   "ticker": "FCX",
+   "name": "Freeport-McMoRan, Inc. Common Stock",
+   "is_etf": false,
+   "close": 56.3,
+   "final_score": 0.7591,
+   "composite": 0.6991,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.714,
+    "momentum": 0.288,
+    "relative_strength": 0.994,
+    "ml_outlier": 0.998
+   },
+   "stats": {
+    "ret_1d": 0.1253,
+    "ret_5d": 0.0926,
+    "ret_20d": 0.0605,
+    "gap_pct": 0.1153,
+    "dist_52w_high": -0.2939,
+    "vol_z": 3.1571,
+    "dollar_vol_ratio": 3.3673,
+    "dollar_volume": 2393740847.5616
+   },
+   "options_flow": {
+    "call_volume": 70840.0,
+    "put_volume": 15208.0,
+    "call_vol_oi_ratio": 0.305,
+    "call_put_ratio": 4.658,
+    "otm_call_share": 0.867
+   }
+  },
+  {
+   "ticker": "COPJ",
+   "name": "Sprott Junior Copper Miners ETF",
+   "is_etf": true,
+   "close": 28.61,
+   "final_score": 0.7326,
+   "composite": 0.7101,
+   "options_bonus": 0.0225,
+   "signals": {
+    "volume": 0.604,
+    "momentum": 0.465,
+    "relative_strength": 0.957,
+    "ml_outlier": 0.989
+   },
+   "stats": {
+    "ret_1d": 0.0891,
+    "ret_5d": 0.034,
+    "ret_20d": -0.1256,
+    "gap_pct": 0.0415,
+    "dist_52w_high": -0.4434,
+    "vol_z": 2.6574,
+    "dollar_vol_ratio": 2.6846,
+    "dollar_volume": 5444483.1161
+   },
+   "options_flow": {
+    "call_volume": 142.0,
+    "put_volume": 168.0,
+    "call_vol_oi_ratio": 0.252,
+    "call_put_ratio": 0.845,
+    "otm_call_share": 0.937
+   }
+  },
+  {
+   "ticker": "CMDY",
+   "name": "iShares Bloomberg Enhanced Roll Yield Commodity Strategy ETF",
+   "is_etf": true,
+   "close": 46.09,
+   "final_score": 0.7292,
+   "composite": 0.6167,
+   "options_bonus": 0.1125,
+   "signals": {
+    "volume": 0.724,
+    "momentum": 0.117,
+    "relative_strength": 0.866,
+    "ml_outlier": 0.955
+   },
+   "stats": {
+    "ret_1d": 0.0254,
+    "ret_5d": -0.0054,
+    "ret_20d": -0.0344,
+    "gap_pct": 0.0247,
+    "dist_52w_high": -0.1424,
+    "vol_z": 2.377,
+    "dollar_vol_ratio": 10.578,
+    "dollar_volume": 37932070.1256
+   },
+   "options_flow": {
+    "call_volume": 20.0,
+    "put_volume": 17.0,
+    "call_vol_oi_ratio": 10.0,
+    "call_put_ratio": 1.176,
+    "otm_call_share": 1.0
+   }
+  },
+  {
+   "ticker": "CPER",
+   "name": "United States Copper Index Fund ETV",
+   "is_etf": true,
+   "close": 35.84,
+   "final_score": 0.7213,
+   "composite": 0.6838,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.532,
+    "momentum": 0.421,
+    "relative_strength": 0.992,
+    "ml_outlier": 0.998
+   },
+   "stats": {
+    "ret_1d": 0.1011,
+    "ret_5d": 0.0987,
+    "ret_20d": 0.0651,
+    "gap_pct": 0.1014,
+    "dist_52w_high": -0.1349,
+    "vol_z": 2.1123,
+    "dollar_vol_ratio": 3.1899,
+    "dollar_volume": 40961536.1744
+   },
+   "options_flow": {
+    "call_volume": 3907.0,
+    "put_volume": 1013.0,
+    "call_vol_oi_ratio": 0.082,
+    "call_put_ratio": 3.857,
+    "otm_call_share": 0.591
+   }
+  },
+  {
+   "ticker": "CMRC",
+   "name": "Commerce.com, Inc. - Series 1 Common Stock",
+   "is_etf": false,
+   "close": 4.11,
+   "final_score": 0.7165,
+   "composite": 0.6565,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.655,
+    "momentum": 0.207,
+    "relative_strength": 0.995,
+    "ml_outlier": 0.995
+   },
+   "stats": {
+    "ret_1d": 0.0,
+    "ret_5d": 0.2646,
+    "ret_20d": 0.2053,
+    "gap_pct": 0.0,
+    "dist_52w_high": -0.0508,
+    "vol_z": 2.1468,
+    "dollar_vol_ratio": 7.3181,
+    "dollar_volume": 12566325.4082
+   },
+   "options_flow": {
+    "call_volume": 1971.0,
+    "put_volume": 22.0,
+    "call_vol_oi_ratio": 0.925,
+    "call_put_ratio": 89.591,
+    "otm_call_share": 0.979
+   }
+  },
+  {
+   "ticker": "HBM",
+   "name": "Hudbay Minerals Inc. Ordinary Shares (Canada)",
+   "is_etf": false,
+   "close": 20.44,
+   "final_score": 0.7057,
+   "composite": 0.6832,
+   "options_bonus": 0.0225,
+   "signals": {
+    "volume": 0.503,
+    "momentum": 0.448,
+    "relative_strength": 0.993,
+    "ml_outlier": 0.996
+   },
+   "stats": {
+    "ret_1d": 0.1305,
+    "ret_5d": 0.0896,
+    "ret_20d": 0.0455,
+    "gap_pct": 0.1034,
+    "dist_52w_high": -0.3581,
+    "vol_z": 2.2037,
+    "dollar_vol_ratio": 2.3828,
+    "dollar_volume": 233101854.0905
+   },
+   "options_flow": {
+    "call_volume": 2115.0,
+    "put_volume": 710.0,
+    "call_vol_oi_ratio": 0.146,
+    "call_put_ratio": 2.979,
+    "otm_call_share": 0.67
+   }
+  },
+  {
+   "ticker": "BCI",
+   "name": "abrdn Bloomberg All Commodity Strategy K-1 Free ETF",
+   "is_etf": true,
+   "close": 17.77,
+   "final_score": 0.6932,
+   "composite": 0.6332,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.822,
+    "momentum": 0.111,
+    "relative_strength": 0.812,
+    "ml_outlier": 0.954
+   },
+   "stats": {
+    "ret_1d": 0.0242,
+    "ret_5d": -0.0134,
+    "ret_20d": -0.0405,
+    "gap_pct": 0.0225,
+    "dist_52w_high": -0.1411,
+    "vol_z": 3.1202,
+    "dollar_vol_ratio": 7.7385,
+    "dollar_volume": 215345750.5474
+   },
+   "options_flow": {
+    "call_volume": 1336.0,
+    "put_volume": 29.0,
+    "call_vol_oi_ratio": 1.027,
+    "call_put_ratio": 46.069,
+    "otm_call_share": 0.999
+   }
+  },
+  {
+   "ticker": "PIT",
+   "name": "VanEck Commodity Strategy ETF",
+   "is_etf": true,
+   "close": 57.0,
+   "final_score": 0.6866,
+   "composite": 0.6641,
+   "options_bonus": 0.0225,
+   "signals": {
+    "volume": 0.869,
+    "momentum": 0.108,
+    "relative_strength": 0.881,
+    "ml_outlier": 0.974
+   },
+   "stats": {
+    "ret_1d": 0.0298,
+    "ret_5d": -0.0037,
+    "ret_20d": -0.0359,
+    "gap_pct": -0.0226,
+    "dist_52w_high": -0.1499,
+    "vol_z": 3.203,
+    "dollar_vol_ratio": 18.5313,
+    "dollar_volume": 38731500.0
+   },
+   "options_flow": {
+    "call_volume": 108.0,
+    "put_volume": 39.0,
+    "call_vol_oi_ratio": 0.219,
+    "call_put_ratio": 2.769,
+    "otm_call_share": 1.0
+   }
+  },
+  {
+   "ticker": "ZCSH",
+   "name": "The Zcash ETF Shares",
+   "is_etf": true,
+   "close": 27.61,
+   "final_score": 0.684,
+   "composite": 0.6465,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.388,
+    "momentum": 0.434,
+    "relative_strength": 0.999,
+    "ml_outlier": 0.999
+   },
+   "stats": {
+    "ret_1d": 0.0849,
+    "ret_5d": 0.4261,
+    "ret_20d": 0.3085,
+    "gap_pct": 0.1002,
+    "dist_52w_high": -0.3357,
+    "vol_z": 1.5367,
+    "dollar_vol_ratio": 2.5894,
+    "dollar_volume": 82037594.8135
+   },
+   "options_flow": {
+    "call_volume": 3307.0,
+    "put_volume": 270.0,
+    "call_vol_oi_ratio": 0.417,
+    "call_put_ratio": 12.248,
+    "otm_call_share": 0.148
+   }
+  },
+  {
+   "ticker": "BCD",
+   "name": "abrdn Bloomberg All Commodity Longer Dated Strategy K-1 Free ETF",
+   "is_etf": true,
+   "close": 26.52,
+   "final_score": 0.6839,
+   "composite": 0.6839,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.974,
+    "momentum": 0.104,
+    "relative_strength": 0.824,
+    "ml_outlier": 0.979
+   },
+   "stats": {
+    "ret_1d": 0.0216,
+    "ret_5d": -0.0101,
+    "ret_20d": -0.0356,
+    "gap_pct": 0.0196,
+    "dist_52w_high": -0.1287,
+    "vol_z": 4.7461,
+    "dollar_vol_ratio": 27.2639,
+    "dollar_volume": 28028988.4838
+   }
+  },
+  {
+   "ticker": "RBRK",
+   "name": "Rubrik, Inc. Class A Common Stock",
+   "is_etf": false,
+   "close": 167.97,
+   "final_score": 0.6829,
+   "composite": 0.6829,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.521,
+    "momentum": 0.425,
+    "relative_strength": 0.998,
+    "ml_outlier": 0.997
+   },
+   "stats": {
+    "ret_1d": 0.0203,
+    "ret_5d": 0.1892,
+    "ret_20d": 0.6466,
+    "gap_pct": 0.0312,
+    "dist_52w_high": 0.0,
+    "vol_z": 1.9373,
+    "dollar_vol_ratio": 3.6667,
+    "dollar_volume": 1292697129.3945
+   },
+   "options_flow": {
+    "call_volume": 3006.0,
+    "put_volume": 3033.0,
+    "call_vol_oi_ratio": 0.081,
+    "call_put_ratio": 0.991,
+    "otm_call_share": 0.379
+   }
+  },
+  {
+   "ticker": "IE",
+   "name": "Ivanhoe Electric Inc. Common Stock",
+   "is_etf": false,
+   "close": 6.16,
+   "final_score": 0.6824,
+   "composite": 0.6599,
+   "options_bonus": 0.0225,
+   "signals": {
+    "volume": 0.723,
+    "momentum": 0.149,
+    "relative_strength": 0.994,
+    "ml_outlier": 0.997
+   },
+   "stats": {
+    "ret_1d": 0.1667,
+    "ret_5d": 0.0903,
+    "ret_20d": -0.0128,
+    "gap_pct": 0.1553,
+    "dist_52w_high": -0.6908,
+    "vol_z": 3.4123,
+    "dollar_vol_ratio": 2.9716,
+    "dollar_volume": 49384102.7767
+   },
+   "options_flow": {
+    "call_volume": 1416.0,
+    "put_volume": 581.0,
+    "call_vol_oi_ratio": 0.064,
+    "call_put_ratio": 2.437,
+    "otm_call_share": 0.601
+   }
+  },
+  {
+   "ticker": "MBINL",
+   "name": "Merchants Bancorp - Depositary Shares, Each Representing a 1/40th Interest in a Share of 7.625% Fixed Rate Series E Non-Cumulative Perpetual Preferred Stock, without par value",
+   "is_etf": false,
+   "close": 20.77,
+   "final_score": 0.6763,
+   "composite": 0.6763,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.907,
+    "momentum": 0.132,
+    "relative_strength": 0.872,
+    "ml_outlier": 0.95
+   },
+   "stats": {
+    "ret_1d": 0.0176,
+    "ret_5d": 0.0166,
+    "ret_20d": -0.0438,
+    "gap_pct": -0.0054,
+    "dist_52w_high": -0.137,
+    "vol_z": 3.6867,
+    "dollar_vol_ratio": 12.1479,
+    "dollar_volume": 5751213.1268
+   }
+  },
+  {
+   "ticker": "COMT",
+   "name": "iShares GSCI Commodity Dynamic Roll Strategy ETF",
+   "is_etf": true,
+   "close": 21.28,
+   "final_score": 0.6707,
+   "composite": 0.6482,
+   "options_bonus": 0.0225,
+   "signals": {
+    "volume": 0.691,
+    "momentum": 0.254,
+    "relative_strength": 0.869,
+    "ml_outlier": 0.955
+   },
+   "stats": {
+    "ret_1d": 0.031,
+    "ret_5d": -0.0047,
+    "ret_20d": -0.0473,
+    "gap_pct": 0.0257,
+    "dist_52w_high": -0.1545,
+    "vol_z": 2.2047,
+    "dollar_vol_ratio": 10.3868,
+    "dollar_volume": 44745457.4438
+   },
+   "options_flow": {
+    "call_volume": 8.0,
+    "put_volume": 8.0,
+    "call_vol_oi_ratio": 0.471,
+    "call_put_ratio": 1.0,
+    "otm_call_share": 1.0
+   }
+  },
+  {
+   "ticker": "OLN",
+   "name": "Olin Corporation Common Stock",
+   "is_etf": false,
+   "close": 14.71,
+   "final_score": 0.67,
+   "composite": 0.6475,
+   "options_bonus": 0.0225,
+   "signals": {
+    "volume": 0.842,
+    "momentum": 0.073,
+    "relative_strength": 0.903,
+    "ml_outlier": 0.962
+   },
+   "stats": {
+    "ret_1d": 0.0598,
+    "ret_5d": 0.0152,
+    "ret_20d": -0.1165,
+    "gap_pct": 0.0079,
+    "dist_52w_high": -0.4968,
+    "vol_z": 3.8376,
+    "dollar_vol_ratio": 5.0022,
+    "dollar_volume": 260046322.6744
+   },
+   "options_flow": {
+    "call_volume": 1028.0,
+    "put_volume": 1075.0,
+    "call_vol_oi_ratio": 0.082,
+    "call_put_ratio": 0.956,
+    "otm_call_share": 0.983
+   }
+  },
+  {
+   "ticker": "TMQ",
+   "name": "Trilogy Metals Inc. Common Stock",
+   "is_etf": false,
+   "close": 1.44,
+   "final_score": 0.6615,
+   "composite": 0.6015,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.432,
+    "momentum": 0.254,
+    "relative_strength": 0.987,
+    "ml_outlier": 0.993
+   },
+   "stats": {
+    "ret_1d": 0.1339,
+    "ret_5d": 0.1163,
+    "ret_20d": -0.1325,
+    "gap_pct": 0.063,
+    "dist_52w_high": -0.791,
+    "vol_z": 1.9902,
+    "dollar_vol_ratio": 1.9065,
+    "dollar_volume": 5236128.2081
+   },
+   "options_flow": {
+    "call_volume": 1136.0,
+    "put_volume": 197.0,
+    "call_vol_oi_ratio": 0.102,
+    "call_put_ratio": 5.766,
+    "otm_call_share": 0.872
+   }
+  },
+  {
+   "ticker": "PPLT",
+   "name": "abrdn Physical Platinum Shares ETF",
+   "is_etf": true,
+   "close": 13.05,
+   "final_score": 0.6559,
+   "composite": 0.5959,
+   "options_bonus": 0.06,
+   "signals": {
+    "volume": 0.49,
+    "momentum": 0.189,
+    "relative_strength": 0.983,
+    "ml_outlier": 0.977
+   },
+   "stats": {
+    "ret_1d": 0.0507,
+    "ret_5d": 0.0697,
+    "ret_20d": 0.0767,
+    "gap_pct": 0.0676,
+    "dist_52w_high": -0.4827,
+    "vol_z": 2.1662,
+    "dollar_vol_ratio": 2.2855,
+    "dollar_volume": 67153995.9815
+   },
+   "options_flow": {
+    "call_volume": 15151.0,
+    "put_volume": 3076.0,
+    "call_vol_oi_ratio": 0.077,
+    "call_put_ratio": 4.926,
+    "otm_call_share": 0.916
+   }
+  },
+  {
+   "ticker": "PML",
+   "name": "Pimco Municipal Income Fund II Common Shares of Beneficial Interest",
+   "is_etf": false,
+   "close": 6.5,
+   "final_score": 0.6553,
+   "composite": 0.6553,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.851,
+    "momentum": 0.138,
+    "relative_strength": 0.883,
+    "ml_outlier": 0.911
+   },
+   "stats": {
+    "ret_1d": 0.0125,
+    "ret_5d": 0.0204,
+    "ret_20d": -0.0267,
+    "gap_pct": -0.0062,
+    "dist_52w_high": -0.129,
+    "vol_z": 3.8698,
+    "dollar_vol_ratio": 5.2231,
+    "dollar_volume": 30344600.0
+   }
+  },
+  {
+   "ticker": "EGG",
+   "name": "Enigmatig Limited Class A Ordinary Shares",
+   "is_etf": false,
+   "close": 13.74,
+   "final_score": 0.6481,
+   "composite": 0.6481,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.475,
+    "momentum": 0.375,
+    "relative_strength": 0.986,
+    "ml_outlier": 0.98
+   },
+   "stats": {
+    "ret_1d": 0.014,
+    "ret_5d": 0.0701,
+    "ret_20d": 0.2127,
+    "gap_pct": 0.0,
+    "dist_52w_high": 0.0,
+    "vol_z": 0.8623,
+    "dollar_vol_ratio": 17.8688,
+    "dollar_volume": 8079119.8654
+   }
+  },
+  {
+   "ticker": "RVNU",
+   "name": "Xtrackers Municipal Infrastructure Revenue Bond Active ETF",
+   "is_etf": true,
+   "close": 23.46,
+   "final_score": 0.6474,
+   "composite": 0.6474,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.821,
+    "momentum": 0.119,
+    "relative_strength": 0.887,
+    "ml_outlier": 0.939
+   },
+   "stats": {
+    "ret_1d": 0.0116,
+    "ret_5d": 0.0077,
+    "ret_20d": -0.0021,
+    "gap_pct": 0.0082,
+    "dist_52w_high": -0.056,
+    "vol_z": 2.8938,
+    "dollar_vol_ratio": 13.6177,
+    "dollar_volume": 8081969.6846
+   }
+  },
+  {
+   "ticker": "DTB",
+   "name": "DTE Energy Company 2020 Series G 4.375% Junior Subordinated Debentures due 2080",
+   "is_etf": false,
+   "close": 14.67,
+   "final_score": 0.6451,
+   "composite": 0.6451,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.836,
+    "momentum": 0.11,
+    "relative_strength": 0.899,
+    "ml_outlier": 0.909
+   },
+   "stats": {
+    "ret_1d": 0.0147,
+    "ret_5d": 0.0217,
+    "ret_20d": -0.0192,
+    "gap_pct": 0.0023,
+    "dist_52w_high": -0.1159,
+    "vol_z": 3.537,
+    "dollar_vol_ratio": 5.7145,
+    "dollar_volume": 3319821.0173
+   }
+  },
+  {
+   "ticker": "HUN",
+   "name": "Huntsman Corporation Common Stock",
+   "is_etf": false,
+   "close": 8.09,
+   "final_score": 0.6425,
+   "composite": 0.605,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.685,
+    "momentum": 0.079,
+    "relative_strength": 0.927,
+    "ml_outlier": 0.953
+   },
+   "stats": {
+    "ret_1d": 0.0659,
+    "ret_5d": 0.0202,
+    "ret_20d": -0.1129,
+    "gap_pct": 0.0145,
+    "dist_52w_high": -0.4811,
+    "vol_z": 2.9738,
+    "dollar_vol_ratio": 3.2639,
+    "dollar_volume": 73873027.3933
+   },
+   "options_flow": {
+    "call_volume": 1123.0,
+    "put_volume": 347.0,
+    "call_vol_oi_ratio": 0.078,
+    "call_put_ratio": 3.236,
+    "otm_call_share": 0.464
+   }
+  },
+  {
+   "ticker": "SKRE",
+   "name": "Tuttle Capital Daily 2X Inverse Regional Banks ETF",
+   "is_etf": true,
+   "close": 9.332,
+   "final_score": 0.6424,
+   "composite": 0.6049,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.335,
+    "momentum": 0.402,
+    "relative_strength": 0.986,
+    "ml_outlier": 0.934
+   },
+   "stats": {
+    "ret_1d": 0.0055,
+    "ret_5d": 0.0369,
+    "ret_20d": 0.2792,
+    "gap_pct": -0.0001,
+    "dist_52w_high": -0.0114,
+    "vol_z": 0.9616,
+    "dollar_vol_ratio": 3.2715,
+    "dollar_volume": 3961433.9061
+   },
+   "options_flow": {
+    "call_volume": 222.0,
+    "put_volume": 5.0,
+    "call_vol_oi_ratio": 0.784,
+    "call_put_ratio": 44.4,
+    "otm_call_share": 0.0
+   }
+  },
+  {
+   "ticker": "TMV",
+   "name": "Direxion Daily 20-Year Treasury Bear 3X",
+   "is_etf": true,
+   "close": 48.43,
+   "final_score": 0.6409,
+   "composite": 0.6034,
+   "options_bonus": 0.0375,
+   "signals": {
+    "volume": 0.31,
+    "momentum": 0.392,
+    "relative_strength": 0.984,
+    "ml_outlier": 0.979
+   },
+   "stats": {
+    "ret_1d": 0.0515,
+    "ret_5d": 0.0824,
+    "ret_20d": 0.0731,
+    "gap_pct": 0.036,
+    "dist_52w_high": -0.0445,
+    "vol_z": 1.2468,
+    "dollar_vol_ratio": 2.1313,
+    "dollar_volume": 97765641.6161
+   },
+   "options_flow": {
+    "call_volume": 3245.0,
+    "put_volume": 228.0,
+    "call_vol_oi_ratio": 0.65,
+    "call_put_ratio": 14.232,
+    "otm_call_share": 0.174
+   }
+  },
+  {
+   "ticker": "ZALT",
+   "name": "Innovator U.S. Equity 10 Buffer ETF - Quarterly",
+   "is_etf": true,
+   "close": 34.49,
+   "final_score": 0.6354,
+   "composite": 0.6354,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.704,
+    "momentum": 0.288,
+    "relative_strength": 0.852,
+    "ml_outlier": 0.837
+   },
+   "stats": {
+    "ret_1d": 0.0023,
+    "ret_5d": 0.002,
+    "ret_20d": 0.0035,
+    "gap_pct": 0.0012,
+    "dist_52w_high": -0.0098,
+    "vol_z": 2.4362,
+    "dollar_vol_ratio": 6.8777,
+    "dollar_volume": 20969921.0205
+   }
+  },
+  {
+   "ticker": "ELOG",
+   "name": "Eastern International Ltd. - Ordinary Shares",
+   "is_etf": false,
+   "close": 2.96,
+   "final_score": 0.6171,
+   "composite": 0.6171,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.511,
+    "momentum": 0.257,
+    "relative_strength": 0.978,
+    "ml_outlier": 0.955
+   },
+   "stats": {
+    "ret_1d": 0.0068,
+    "ret_5d": 0.0172,
+    "ret_20d": 0.2206,
+    "gap_pct": 0.0,
+    "dist_52w_high": 0.0,
+    "vol_z": 1.1818,
+    "dollar_vol_ratio": 12.5477,
+    "dollar_volume": 14220136.1833
+   }
+  },
+  {
+   "ticker": "AVPT",
+   "name": "AvePoint, Inc. - Class A Common Stock",
+   "is_etf": false,
+   "close": 22.17,
+   "final_score": 0.6138,
+   "composite": 0.6138,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.29,
+    "momentum": 0.445,
+    "relative_strength": 0.992,
+    "ml_outlier": 0.974
+   },
+   "stats": {
+    "ret_1d": 0.0059,
+    "ret_5d": 0.1644,
+    "ret_20d": 0.2255,
+    "gap_pct": -0.0018,
+    "dist_52w_high": 0.0,
+    "vol_z": 0.9541,
+    "dollar_vol_ratio": 2.4928,
+    "dollar_volume": 88057023.303
+   },
+   "options_flow": {
+    "call_volume": 1178.0,
+    "put_volume": 402.0,
+    "call_vol_oi_ratio": 0.098,
+    "call_put_ratio": 2.93,
+    "otm_call_share": 0.004
+   }
+  },
+  {
+   "ticker": "EAI",
+   "name": "Entergy Arkansas, LLC First Mortgage Bonds, 4.875% Series Due September 1, 2066",
+   "is_etf": false,
+   "close": 18.55,
+   "final_score": 0.6119,
+   "composite": 0.6119,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.67,
+    "momentum": 0.162,
+    "relative_strength": 0.925,
+    "ml_outlier": 0.886
+   },
+   "stats": {
+    "ret_1d": 0.0148,
+    "ret_5d": 0.022,
+    "ret_20d": 0.0098,
+    "gap_pct": 0.0,
+    "dist_52w_high": -0.0888,
+    "vol_z": 2.5509,
+    "dollar_vol_ratio": 4.5144,
+    "dollar_volume": 2765804.8862
+   }
+  },
+  {
+   "ticker": "SLGL",
+   "name": "Sol-Gel Therapeutics Ltd. - Ordinary Shares",
+   "is_etf": false,
+   "close": 267.96,
+   "final_score": 0.6039,
+   "composite": 0.6039,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.241,
+    "momentum": 0.473,
+    "relative_strength": 0.985,
+    "ml_outlier": 0.963
+   },
+   "stats": {
+    "ret_1d": 0.0711,
+    "ret_5d": 0.0386,
+    "ret_20d": 0.1075,
+    "gap_pct": 0.0267,
+    "dist_52w_high": 0.0,
+    "vol_z": -0.214,
+    "dollar_vol_ratio": 3.4531,
+    "dollar_volume": 11468687.6343
+   }
+  },
+  {
+   "ticker": "CVLT",
+   "name": "Commvault Systems, Inc. - Common Stock",
+   "is_etf": false,
+   "close": 200.12,
+   "final_score": 0.6022,
+   "composite": 0.6022,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.325,
+    "momentum": 0.387,
+    "relative_strength": 0.99,
+    "ml_outlier": 0.952
+   },
+   "stats": {
+    "ret_1d": 0.0089,
+    "ret_5d": 0.0992,
+    "ret_20d": 0.2331,
+    "gap_pct": 0.0155,
+    "dist_52w_high": 0.0,
+    "vol_z": 1.3835,
+    "dollar_vol_ratio": 2.0128,
+    "dollar_volume": 210786390.8569
+   },
+   "options_flow": {
+    "call_volume": 384.0,
+    "put_volume": 133.0,
+    "call_vol_oi_ratio": 0.241,
+    "call_put_ratio": 2.887,
+    "otm_call_share": 0.443
+   }
+  },
+  {
+   "ticker": "BEPJ",
+   "name": "Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes",
+   "is_etf": false,
+   "close": 21.06,
+   "final_score": 0.5952,
+   "composite": 0.5952,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.65,
+    "momentum": 0.157,
+    "relative_strength": 0.88,
+    "ml_outlier": 0.885
+   },
+   "stats": {
+    "ret_1d": 0.0077,
+    "ret_5d": 0.04,
+    "ret_20d": -0.0466,
+    "gap_pct": -0.0024,
+    "dist_52w_high": -0.147,
+    "vol_z": 2.2981,
+    "dollar_vol_ratio": 5.3933,
+    "dollar_volume": 3363281.9147
+   }
+  },
+  {
+   "ticker": "BKMS",
+   "name": "BNY Mellon Municipal Short Duration ETF",
+   "is_etf": true,
+   "close": 25.168,
+   "final_score": 0.5932,
+   "composite": 0.5932,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.582,
+    "momentum": 0.275,
+    "relative_strength": 0.835,
+    "ml_outlier": 0.847
+   },
+   "stats": {
+    "ret_1d": 0.0001,
+    "ret_5d": 0.0031,
+    "ret_20d": 0.001,
+    "gap_pct": 0.0002,
+    "dist_52w_high": -0.003,
+    "vol_z": 1.7278,
+    "dollar_vol_ratio": 8.0,
+    "dollar_volume": 14881837.9669
+   }
+  },
+  {
+   "ticker": "GCO",
+   "name": "Genesco Inc. Common Stock",
+   "is_etf": false,
+   "close": 30.72,
+   "final_score": 0.592,
+   "composite": 0.592,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.523,
+    "momentum": 0.157,
+    "relative_strength": 0.984,
+    "ml_outlier": 0.957
+   },
+   "stats": {
+    "ret_1d": 0.0223,
+    "ret_5d": 0.1216,
+    "ret_20d": 0.0798,
+    "gap_pct": 0.0023,
+    "dist_52w_high": -0.2809,
+    "vol_z": 1.9535,
+    "dollar_vol_ratio": 3.648,
+    "dollar_volume": 18247679.5921
+   },
+   "options_flow": {
+    "call_volume": 137.0,
+    "put_volume": 357.0,
+    "call_vol_oi_ratio": 0.152,
+    "call_put_ratio": 0.384,
+    "otm_call_share": 0.248
+   }
+  },
+  {
+   "ticker": "FLUD",
+   "name": "Franklin Ultra Short Bond ETF",
+   "is_etf": true,
+   "close": 24.89,
+   "final_score": 0.5915,
+   "composite": 0.5915,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.641,
+    "momentum": 0.263,
+    "relative_strength": 0.839,
+    "ml_outlier": 0.762
+   },
+   "stats": {
+    "ret_1d": 0.0004,
+    "ret_5d": 0.0012,
+    "ret_20d": 0.0045,
+    "gap_pct": 0.0004,
+    "dist_52w_high": 0.0,
+    "vol_z": 2.3133,
+    "dollar_vol_ratio": 4.9683,
+    "dollar_volume": 26599942.3477
+   }
+  },
+  {
+   "ticker": "BRW",
+   "name": "Saba Capital Income & Opportunities Fund SBI",
+   "is_etf": false,
+   "close": 5.63,
+   "final_score": 0.5913,
+   "composite": 0.5913,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.786,
+    "momentum": 0.019,
+    "relative_strength": 0.898,
+    "ml_outlier": 0.852
+   },
+   "stats": {
+    "ret_1d": 0.0054,
+    "ret_5d": 0.0142,
+    "ret_20d": 0.0153,
+    "gap_pct": 0.0018,
+    "dist_52w_high": -0.079,
+    "vol_z": 3.4676,
+    "dollar_vol_ratio": 4.2188,
+    "dollar_volume": 5566944.1132
+   }
+  },
+  {
+   "ticker": "AGMB",
+   "name": "AgomAb Therapeutics NV - ADRs representing one common share.",
+   "is_etf": false,
+   "close": 5.73,
+   "final_score": 0.5906,
+   "composite": 0.5906,
+   "options_bonus": 0.0,
+   "signals": {
+    "volume": 0.287,
+    "momentum": 0.387,
+    "relative_strength": 0.962,
+    "ml_outlier": 0.978
+   },
+   "stats": {
+    "ret_1d": 0.1257,
+    "ret_5d": 0.0456,
+    "ret_20d": -0.214,
+    "gap_pct": 0.0255,
+    "dist_52w_high": -0.6785,
+    "vol_z": 1.0396,
+    "dollar_vol_ratio": 2.261,
+    "dollar_volume": 1767705.0059
+   }
+  }
+ ]
+}
